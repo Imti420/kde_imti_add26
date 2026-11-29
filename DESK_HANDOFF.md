@@ -710,3 +710,14 @@ Fix: c-sust in seedCirculars; EVIDENCE_COPY strings only; settings filters strin
 | **watch.ts** | Full rewrite for 23 Nov board |
 
 **Not changed:** spice (Agent 02 lane); medical still no formal PDF on desk.
+
+
+### GO UPDATE — 2026-11-29 ~09:50 +06
+
+| Item | Change |
+|------|--------|
+| **c-du** | Applications **CLOSED** (ended 28 Nov). Summary flipped to test-phase; admit-card windows noted |
+| **c-dghs** | **Formal circular live** — apps 25 Nov–3 Dec, fee ৳1000 by 4 Dec, test **18 Dec 10:00–11:15**, publication=`circular`, confidence=`notice` |
+| **watch.ts** | Full 29 Nov board |
+
+Sources: Daily Star (MBBS circular 25 Nov), Dhaka Tribune (26 Nov app dates), prior DU extension wires.
