@@ -22567,5 +22567,47 @@
     "shortName": "JKKNIU",
     "downloaded": false,
     "disposition": "new"
+  },
+  {
+    "url": "http://admissions.northsouth.edu/undergraduate_requirement",
+    "foundOn": "https://www.northsouth.edu/",
+    "foundAt": "2026-11-29T12:31:36.772Z",
+    "title": "Undergraduate Admission Requirements",
+    "kind": "page",
+    "score": 9,
+    "sameSite": true,
+    "id": "nsu:http://admissions.northsouth.edu/undergraduate_requirement",
+    "universityId": "nsu",
+    "shortName": "NSU",
+    "downloaded": false,
+    "disposition": "baseline"
+  },
+  {
+    "url": "https://admissions.northsouth.edu/undergraduate_requirement",
+    "foundOn": "https://www.northsouth.edu/",
+    "foundAt": "2026-11-29T12:31:37.986Z",
+    "title": "Undergraduate Admission",
+    "kind": "page",
+    "score": 9,
+    "sameSite": true,
+    "id": "nsu:https://admissions.northsouth.edu/undergraduate_requirement",
+    "universityId": "nsu",
+    "shortName": "NSU",
+    "downloaded": false,
+    "disposition": "baseline"
+  },
+  {
+    "url": "https://baust.edu.bd/archive/notices/admission-test-result",
+    "foundOn": "https://baust.edu.bd/",
+    "foundAt": "2026-11-29T12:31:54.963Z",
+    "title": "Admission Test Result",
+    "kind": "page",
+    "score": 16,
+    "sameSite": true,
+    "id": "baust:https://baust.edu.bd/archive/notices/admission-test-result",
+    "universityId": "baust",
+    "shortName": "BAUST",
+    "downloaded": false,
+    "disposition": "new"
   }
 ]

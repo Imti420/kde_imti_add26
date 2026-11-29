@@ -325,6 +325,11 @@
       "origin": "https://www.uftb.ac.bd",
       "fetchedAt": "2026-11-28T22:51:30.918Z",
       "body": "User-agent: *\nDisallow:\n\nSitemap: https://uftb.ac.bd/sitemap.xml\n"
+    },
+    {
+      "origin": "https://www.northsouth.edu",
+      "fetchedAt": "2026-11-29T12:31:29.747Z",
+      "body": null
     }
   ]
 }
