@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T20:54:32.421Z",
+  "generatedAt": "2026-11-29T21:52:54.681Z",
   "status": "completed",
   "runner": "github-actions",
   "intervalMinutes": 45,
-  "cycleId": "cyc-2026-11-29T20:51:45.796Z",
-  "startedAt": "2026-11-29T20:51:45.796Z",
-  "completedAt": "2026-11-29T20:54:32.421Z",
-  "durationMs": 166625,
+  "cycleId": "cyc-2026-11-29T21:49:59.254Z",
+  "startedAt": "2026-11-29T21:49:59.254Z",
+  "completedAt": "2026-11-29T21:52:54.681Z",
+  "durationMs": 175427,
   "note": "Discovery only. No admission date was extracted or published by this cycle.",
   "counts": {
     "universities": 84,
@@ -15,7 +15,7 @@
     "sources": 292,
     "checked": 285,
     "reached": 254,
-    "unchanged": 227,
+    "unchanged": 238,
     "failed": 31,
     "skipped": 7,
     "notChecked": 0,
@@ -30,7 +30,7 @@
       "sourceId": null,
       "url": null,
       "message": "Starting discovery cycle. No date will be published.",
-      "at": "2026-11-29T20:51:45.796Z"
+      "at": "2026-11-29T21:49:59.254Z"
     },
     {
       "level": "info",
@@ -39,7 +39,7 @@
       "sourceId": "home-du-https-www-du-ac-bd",
       "url": "https://www.du.ac.bd/",
       "message": "Connecting to University of Dhaka official homepage.",
-      "at": "2026-11-29T20:51:45.806Z"
+      "at": "2026-11-29T21:49:59.261Z"
     },
     {
       "level": "info",
@@ -48,7 +48,7 @@
       "sourceId": "home-cu-https-www-cu-ac-bd",
       "url": "https://www.cu.ac.bd/",
       "message": "Connecting to University of Chittagong official homepage.",
-      "at": "2026-11-29T20:51:45.807Z"
+      "at": "2026-11-29T21:49:59.261Z"
     },
     {
       "level": "info",
@@ -57,7 +57,7 @@
       "sourceId": "home-ju-https-www-juniv-edu",
       "url": "https://www.juniv.edu/",
       "message": "Connecting to Jahangirnagar University official homepage.",
-      "at": "2026-11-29T20:51:45.807Z"
+      "at": "2026-11-29T21:49:59.261Z"
     },
     {
       "level": "info",
@@ -66,25 +66,7 @@
       "sourceId": "home-ju-https-www-juniv-edu",
       "url": "https://www.juniv.edu/",
       "message": "JU homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:51:47.109Z"
-    },
-    {
-      "level": "info",
-      "type": "no_change",
-      "universityId": "du",
-      "sourceId": "home-du-https-www-du-ac-bd",
-      "url": "https://www.du.ac.bd/",
-      "message": "DU homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:51:47.777Z"
-    },
-    {
-      "level": "info",
-      "type": "no_change",
-      "universityId": "ju",
-      "sourceId": "found-ju-https-www-juniv-edu-discussion-18679",
-      "url": "https://www.juniv.edu/discussion/18679",
-      "message": "JU linked page is unchanged.",
-      "at": "2026-11-29T20:51:48.148Z"
+      "at": "2026-11-29T21:50:00.502Z"
     },
     {
       "level": "info",
@@ -93,25 +75,25 @@
       "sourceId": "home-iu-https-www-iu-ac-bd",
       "url": "https://www.iu.ac.bd/",
       "message": "Connecting to Islamic University, Bangladesh official homepage.",
-      "at": "2026-11-29T20:51:48.161Z"
+      "at": "2026-11-29T21:50:00.515Z"
     },
     {
       "level": "info",
       "type": "no_change",
-      "universityId": "cu",
-      "sourceId": "home-cu-https-www-cu-ac-bd",
-      "url": "https://www.cu.ac.bd/",
-      "message": "CU homepage is unchanged (304).",
-      "at": "2026-11-29T20:51:48.322Z"
+      "universityId": "du",
+      "sourceId": "home-du-https-www-du-ac-bd",
+      "url": "https://www.du.ac.bd/",
+      "message": "DU homepage matches the stored link fingerprint.",
+      "at": "2026-11-29T21:50:01.296Z"
     },
     {
       "level": "info",
       "type": "no_change",
-      "universityId": "ru",
-      "sourceId": "found-ru--be-e0-a6-a8-e0-a7-a8-e0-a7-af-e0-a6-a4-e0-a6-ae",
-      "url": "https://www.ru.ac.bd/blog/notice/%e0%a6%aa%e0%a6%bf%e0%a6%9c%e0%a6%bf%e0%a6%a1%e0%a6%bf%e0%a6%8f%e0%a6%a1-%e0%a6%ac%e0%a6%bf-%e0%a6%8f%e0%a6%a1-%e0%a6%b8%e0%a6%ae%e0%a6%ae%e0%a6%be%e0%a6%a8-%e0%a7%a8%e0%a7%af-%e0%a6%a4%e0%a6%ae",
-      "message": "RU linked page is unchanged.",
-      "at": "2026-11-29T20:51:50.101Z"
+      "universityId": "du",
+      "sourceId": "found-du-https-www-du-ac-bd-du-post-details-notice-29088",
+      "url": "https://www.du.ac.bd/du_post_details/notice/29088",
+      "message": "DU linked page is unchanged.",
+      "at": "2026-11-29T21:50:02.743Z"
     },
     {
       "level": "info",
@@ -120,7 +102,7 @@
       "sourceId": "home-iu-https-www-iu-ac-bd",
       "url": "https://www.iu.ac.bd/",
       "message": "IU homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:51:50.276Z"
+      "at": "2026-11-29T21:50:02.756Z"
     },
     {
       "level": "info",
@@ -129,7 +111,16 @@
       "sourceId": "home-ku-https-www-ku-ac-bd",
       "url": "https://www.ku.ac.bd/",
       "message": "Connecting to Khulna University official homepage.",
-      "at": "2026-11-29T20:51:50.289Z"
+      "at": "2026-11-29T21:50:02.875Z"
+    },
+    {
+      "level": "info",
+      "type": "no_change",
+      "universityId": "ru",
+      "sourceId": "found-ru--be-e0-a6-a8-e0-a7-a8-e0-a7-af-e0-a6-a4-e0-a6-ae",
+      "url": "https://www.ru.ac.bd/blog/notice/%e0%a6%aa%e0%a6%bf%e0%a6%9c%e0%a6%bf%e0%a6%a1%e0%a6%bf%e0%a6%8f%e0%a6%a1-%e0%a6%ac%e0%a6%bf-%e0%a6%8f%e0%a6%a1-%e0%a6%b8%e0%a6%ae%e0%a6%ae%e0%a6%be%e0%a6%a8-%e0%a7%a8%e0%a7%af-%e0%a6%a4%e0%a6%ae",
+      "message": "RU linked page is unchanged.",
+      "at": "2026-11-29T21:50:02.900Z"
     },
     {
       "level": "error",
@@ -138,7 +129,7 @@
       "sourceId": "home-ku-https-www-ku-ac-bd",
       "url": "https://www.ku.ac.bd/",
       "message": "KU homepage failed: HTTP 403. A response that is not a readable document is not a successful check.",
-      "at": "2026-11-29T20:51:51.039Z"
+      "at": "2026-11-29T21:50:03.604Z"
     },
     {
       "level": "info",
@@ -147,7 +138,16 @@
       "sourceId": "home-jnu-https-www-jnu-ac-bd",
       "url": "https://www.jnu.ac.bd/",
       "message": "Connecting to Jagannath University official homepage.",
-      "at": "2026-11-29T20:51:51.051Z"
+      "at": "2026-11-29T21:50:03.764Z"
+    },
+    {
+      "level": "info",
+      "type": "no_change",
+      "universityId": "du",
+      "sourceId": "found-du-https-www-du-ac-bd-du-post-details-notice-29067",
+      "url": "https://www.du.ac.bd/du_post_details/notice/29067",
+      "message": "DU linked page is unchanged.",
+      "at": "2026-11-29T21:50:04.315Z"
     },
     {
       "level": "info",
@@ -156,7 +156,7 @@
       "sourceId": "found-ru-0-e0-a7-8d-e0-a6-b7-e0-a7-87-e0-a6-a8-e0-a6-bf-3",
       "url": "https://www.ru.ac.bd/blog/notice/%e0%a7%a8%e0%a7%a6%e0%a7%a8%e0%a7%ab-%e0%a7%a8%e0%a7%a6%e0%a7%a8%e0%a7%ac-%e0%a6%b6%e0%a6%bf%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a6%be%e0%a6%ac%e0%a6%b0%e0%a7%8d%e0%a6%b7%e0%a7%87-%e0%a6%a8%e0%a6%bf-3",
       "message": "RU linked page is unchanged.",
-      "at": "2026-11-29T20:51:52.040Z"
+      "at": "2026-11-29T21:50:04.887Z"
     },
     {
       "level": "info",
@@ -165,16 +165,16 @@
       "sourceId": "home-cou-https-www-cou-ac-bd",
       "url": "https://www.cou.ac.bd/",
       "message": "Connecting to Comilla University official homepage.",
-      "at": "2026-11-29T20:51:52.052Z"
+      "at": "2026-11-29T21:50:04.977Z"
     },
     {
       "level": "info",
       "type": "no_change",
-      "universityId": "cu",
-      "sourceId": "found-cu-https-cu-ac-bd-notice-board",
-      "url": "https://cu.ac.bd/notice-board",
-      "message": "CU linked page is unchanged.",
-      "at": "2026-11-29T20:51:52.422Z"
+      "universityId": "du",
+      "sourceId": "found-du-https-www-du-ac-bd-du-post-details-notice-29105",
+      "url": "https://www.du.ac.bd/du_post_details/notice/29105",
+      "message": "DU linked page is unchanged.",
+      "at": "2026-11-29T21:50:05.761Z"
     },
     {
       "level": "info",
@@ -183,16 +183,16 @@
       "sourceId": "home-jnu-https-www-jnu-ac-bd",
       "url": "https://www.jnu.ac.bd/",
       "message": "JnU homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:51:54.045Z"
+      "at": "2026-11-29T21:50:06.243Z"
     },
     {
-      "level": "error",
-      "type": "fail",
-      "universityId": "cu",
-      "sourceId": "found-cu-https-admission-cu-ac-bd",
-      "url": "https://admission.cu.ac.bd/",
-      "message": "CU linked page failed: HTTP 403. A response that is not a readable document is not a successful check.",
-      "at": "2026-11-29T20:51:54.058Z"
+      "level": "info",
+      "type": "no_change",
+      "universityId": "du",
+      "sourceId": "found-du-https-www-du-ac-bd-du-post-details-notice-29111",
+      "url": "https://www.du.ac.bd/du_post_details/notice/29111",
+      "message": "DU linked page is unchanged.",
+      "at": "2026-11-29T21:50:07.211Z"
     },
     {
       "level": "info",
@@ -201,7 +201,7 @@
       "sourceId": "home-cou-https-www-cou-ac-bd",
       "url": "https://www.cou.ac.bd/",
       "message": "CoU homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:51:54.186Z"
+      "at": "2026-11-29T21:50:07.379Z"
     },
     {
       "level": "info",
@@ -210,7 +210,7 @@
       "sourceId": "found-jnu-https-jnu-ac-bd-sitemap-xml",
       "url": "https://jnu.ac.bd/sitemap.xml",
       "message": "JnU linked page is unchanged.",
-      "at": "2026-11-29T20:51:54.989Z"
+      "at": "2026-11-29T21:50:07.769Z"
     },
     {
       "level": "info",
@@ -219,16 +219,16 @@
       "sourceId": "found-cou-https-www-cou-ac-bd-news-events-notices-639",
       "url": "https://www.cou.ac.bd/news-events-notices/639",
       "message": "CoU linked page is unchanged.",
-      "at": "2026-11-29T20:51:55.319Z"
+      "at": "2026-11-29T21:50:08.522Z"
     },
     {
       "level": "info",
       "type": "no_change",
-      "universityId": "cu",
-      "sourceId": "found-cu-https-cu-ac-bd-feed",
-      "url": "https://cu.ac.bd/feed",
-      "message": "CU linked page is unchanged.",
-      "at": "2026-11-29T20:51:56.030Z"
+      "universityId": "du",
+      "sourceId": "found-du-https-www-du-ac-bd-du-post-details-notice-29148",
+      "url": "https://www.du.ac.bd/du_post_details/notice/29148",
+      "message": "DU linked page is unchanged.",
+      "at": "2026-11-29T21:50:08.653Z"
     },
     {
       "level": "info",
@@ -237,7 +237,7 @@
       "sourceId": "found-jnu-https-jnu-ac-bd-newsite-newsdetails-139385",
       "url": "https://jnu.ac.bd/newsite/newsdetails/139385",
       "message": "JnU linked page is unchanged.",
-      "at": "2026-11-29T20:51:56.127Z"
+      "at": "2026-11-29T21:50:08.915Z"
     },
     {
       "level": "info",
@@ -246,7 +246,7 @@
       "sourceId": "home-jkkniu-https-www-jkkniu-edu-bd",
       "url": "https://www.jkkniu.edu.bd/",
       "message": "Connecting to Jatiya Kabi Kazi Nazrul Islam University official homepage.",
-      "at": "2026-11-29T20:51:56.140Z"
+      "at": "2026-11-29T21:50:08.926Z"
     },
     {
       "level": "info",
@@ -255,7 +255,7 @@
       "sourceId": "found-cou-https-www-cou-ac-bd-news-events-notices-666",
       "url": "https://www.cou.ac.bd/news-events-notices/666",
       "message": "CoU linked page is unchanged.",
-      "at": "2026-11-29T20:51:56.452Z"
+      "at": "2026-11-29T21:50:09.665Z"
     },
     {
       "level": "info",
@@ -264,7 +264,16 @@
       "sourceId": "home-brur-https-www-brur-ac-bd",
       "url": "https://www.brur.ac.bd/",
       "message": "Connecting to Begum Rokeya University, Rangpur official homepage.",
-      "at": "2026-11-29T20:51:56.463Z"
+      "at": "2026-11-29T21:50:09.676Z"
+    },
+    {
+      "level": "info",
+      "type": "no_change",
+      "universityId": "du",
+      "sourceId": "found-du-https-www-du-ac-bd-du-post-details-notice-29161",
+      "url": "https://www.du.ac.bd/du_post_details/notice/29161",
+      "message": "DU linked page is unchanged.",
+      "at": "2026-11-29T21:50:10.098Z"
     },
     {
       "level": "info",
@@ -273,7 +282,7 @@
       "sourceId": "home-jkkniu-https-www-jkkniu-edu-bd",
       "url": "https://www.jkkniu.edu.bd/",
       "message": "JKKNIU homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:51:57.816Z"
+      "at": "2026-11-29T21:50:10.933Z"
     },
     {
       "level": "info",
@@ -282,7 +291,7 @@
       "sourceId": "home-brur-https-www-brur-ac-bd",
       "url": "https://www.brur.ac.bd/",
       "message": "BRUR homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:51:58.115Z"
+      "at": "2026-11-29T21:50:11.425Z"
     },
     {
       "level": "info",
@@ -291,25 +300,16 @@
       "sourceId": "home-bu-https-www-bu-ac-bd",
       "url": "https://www.bu.ac.bd/",
       "message": "Connecting to University of Barishal official homepage.",
-      "at": "2026-11-29T20:51:58.126Z"
-    },
-    {
-      "level": "error",
-      "type": "fail",
-      "universityId": "cu",
-      "sourceId": "found-cu-https-cu-ac-bd-wp-sitemap-xml",
-      "url": "https://cu.ac.bd/wp-sitemap.xml",
-      "message": "CU linked page failed: HTTP 404. The registered URL looks broken.",
-      "at": "2026-11-29T20:51:58.169Z"
+      "at": "2026-11-29T21:50:11.436Z"
     },
     {
       "level": "info",
-      "type": "connect",
-      "universityId": "rub",
-      "sourceId": "home-rub-https-www-rub-ac-bd",
-      "url": "https://www.rub.ac.bd/",
-      "message": "Connecting to Rabindra University, Bangladesh official homepage.",
-      "at": "2026-11-29T20:51:58.181Z"
+      "type": "no_change",
+      "universityId": "du",
+      "sourceId": "found-du-https-www-du-ac-bd-du-post-details-notice-29205",
+      "url": "https://www.du.ac.bd/du_post_details/notice/29205",
+      "message": "DU linked page is unchanged.",
+      "at": "2026-11-29T21:50:11.544Z"
     },
     {
       "level": "info",
@@ -318,34 +318,25 @@
       "sourceId": "found-jkkniu-otice-weekend-mba-admission-notice-6b0bb7d08bc38",
       "url": "https://www.jkkniu.edu.bd/notice/weekend-mba-admission-notice-6b0bb7d08bc38",
       "message": "JKKNIU linked page is unchanged.",
-      "at": "2026-11-29T20:51:58.951Z"
+      "at": "2026-11-29T21:50:12.078Z"
     },
     {
       "level": "info",
       "type": "connect",
-      "universityId": "neu",
-      "sourceId": "home-neu-https-neu-ac-bd",
-      "url": "https://neu.ac.bd/",
-      "message": "Connecting to Netrokona University official homepage.",
-      "at": "2026-11-29T20:51:58.962Z"
+      "universityId": "rub",
+      "sourceId": "home-rub-https-www-rub-ac-bd",
+      "url": "https://www.rub.ac.bd/",
+      "message": "Connecting to Rabindra University, Bangladesh official homepage.",
+      "at": "2026-11-29T21:50:12.089Z"
     },
     {
       "level": "info",
       "type": "no_change",
-      "universityId": "rub",
-      "sourceId": "home-rub-https-www-rub-ac-bd",
-      "url": "https://www.rub.ac.bd/",
-      "message": "RUB homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:51:59.814Z"
-    },
-    {
-      "level": "info",
-      "type": "connect",
-      "universityId": "kiu",
-      "sourceId": "home-kiu-https-bsmru-ac-bd",
-      "url": "https://bsmru.ac.bd/",
-      "message": "Connecting to Kishoreganj University official homepage.",
-      "at": "2026-11-29T20:51:59.827Z"
+      "universityId": "du",
+      "sourceId": "found-du-https-www-du-ac-bd-du-post-details-notice-29265",
+      "url": "https://www.du.ac.bd/du_post_details/notice/29265",
+      "message": "DU linked page is unchanged.",
+      "at": "2026-11-29T21:50:12.994Z"
     },
     {
       "level": "info",
@@ -354,52 +345,34 @@
       "sourceId": "home-bu-https-www-bu-ac-bd",
       "url": "https://www.bu.ac.bd/",
       "message": "BU homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:52:00.036Z"
-    },
-    {
-      "level": "warn",
-      "type": "skip",
-      "universityId": "nau",
-      "sourceId": "missing-nau",
-      "url": null,
-      "message": "Naogaon University has no official website on file. Skipped. Not marked unchanged.",
-      "at": "2026-11-29T20:52:00.048Z"
-    },
-    {
-      "level": "warn",
-      "type": "skip",
-      "universityId": "meu",
-      "sourceId": "missing-meu",
-      "url": null,
-      "message": "Meherpur University has no official website on file. Skipped. Not marked unchanged.",
-      "at": "2026-11-29T20:52:00.060Z"
-    },
-    {
-      "level": "warn",
-      "type": "skip",
-      "universityId": "thu",
-      "sourceId": "missing-thu",
-      "url": null,
-      "message": "Thakurgaon University has no official website on file. Skipped. Not marked unchanged.",
-      "at": "2026-11-29T20:52:00.070Z"
+      "at": "2026-11-29T21:50:13.423Z"
     },
     {
       "level": "info",
-      "type": "skip",
-      "universityId": "ub",
-      "sourceId": "home-ub-https-www-ub-ac-bd",
-      "url": "https://www.ub.ac.bd/",
-      "message": "Skipping UB: last check is still inside its revisit window.",
-      "at": "2026-11-29T20:52:00.082Z"
+      "type": "connect",
+      "universityId": "neu",
+      "sourceId": "home-neu-https-neu-ac-bd",
+      "url": "https://neu.ac.bd/",
+      "message": "Connecting to Netrokona University official homepage.",
+      "at": "2026-11-29T21:50:13.434Z"
     },
     {
       "level": "info",
       "type": "no_change",
-      "universityId": "neu",
-      "sourceId": "home-neu-https-neu-ac-bd",
-      "url": "https://neu.ac.bd/",
-      "message": "NeU homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:52:00.178Z"
+      "universityId": "rub",
+      "sourceId": "home-rub-https-www-rub-ac-bd",
+      "url": "https://www.rub.ac.bd/",
+      "message": "RUB homepage matches the stored link fingerprint.",
+      "at": "2026-11-29T21:50:13.829Z"
+    },
+    {
+      "level": "info",
+      "type": "connect",
+      "universityId": "kiu",
+      "sourceId": "home-kiu-https-bsmru-ac-bd",
+      "url": "https://bsmru.ac.bd/",
+      "message": "Connecting to Kishoreganj University official homepage.",
+      "at": "2026-11-29T21:50:13.839Z"
     },
     {
       "level": "info",
@@ -408,43 +381,16 @@
       "sourceId": "found-du-https-www-du-ac-bd-du-post-details-notice-29288",
       "url": "https://www.du.ac.bd/du_post_details/notice/29288",
       "message": "DU linked page is unchanged.",
-      "at": "2026-11-29T20:52:00.524Z"
-    },
-    {
-      "level": "info",
-      "type": "skip",
-      "universityId": "buet",
-      "sourceId": "home-buet-https-www-buet-ac-bd",
-      "url": "https://www.buet.ac.bd/",
-      "message": "Skipping BUET: last check is still inside its revisit window.",
-      "at": "2026-11-29T20:52:01.048Z"
-    },
-    {
-      "level": "info",
-      "type": "skip",
-      "universityId": "cuet",
-      "sourceId": "home-cuet-https-www-cuet-ac-bd",
-      "url": "https://www.cuet.ac.bd/",
-      "message": "Skipping CUET: last check is still inside its revisit window.",
-      "at": "2026-11-29T20:52:01.060Z"
-    },
-    {
-      "level": "info",
-      "type": "connect",
-      "universityId": "kuet",
-      "sourceId": "home-kuet-https-www-kuet-ac-bd",
-      "url": "https://www.kuet.ac.bd/",
-      "message": "Connecting to Khulna University of Engineering & Technology official homepage.",
-      "at": "2026-11-29T20:52:01.070Z"
+      "at": "2026-11-29T21:50:14.441Z"
     },
     {
       "level": "info",
       "type": "no_change",
       "universityId": "neu",
-      "sourceId": "found-neu-https-neu-ac-bd-feed",
-      "url": "https://neu.ac.bd/feed",
-      "message": "NeU linked page is unchanged.",
-      "at": "2026-11-29T20:52:01.335Z"
+      "sourceId": "home-neu-https-neu-ac-bd",
+      "url": "https://neu.ac.bd/",
+      "message": "NeU homepage matches the stored link fingerprint.",
+      "at": "2026-11-29T21:50:15.004Z"
     },
     {
       "level": "info",
@@ -453,16 +399,79 @@
       "sourceId": "found-du-https-www-du-ac-bd-du-post-details-notice-29287",
       "url": "https://www.du.ac.bd/du_post_details/notice/29287",
       "message": "DU linked page is unchanged.",
-      "at": "2026-11-29T20:52:01.942Z"
+      "at": "2026-11-29T21:50:15.886Z"
+    },
+    {
+      "level": "warn",
+      "type": "skip",
+      "universityId": "nau",
+      "sourceId": "missing-nau",
+      "url": null,
+      "message": "Naogaon University has no official website on file. Skipped. Not marked unchanged.",
+      "at": "2026-11-29T21:50:15.897Z"
+    },
+    {
+      "level": "warn",
+      "type": "skip",
+      "universityId": "meu",
+      "sourceId": "missing-meu",
+      "url": null,
+      "message": "Meherpur University has no official website on file. Skipped. Not marked unchanged.",
+      "at": "2026-11-29T21:50:15.919Z"
+    },
+    {
+      "level": "warn",
+      "type": "skip",
+      "universityId": "thu",
+      "sourceId": "missing-thu",
+      "url": null,
+      "message": "Thakurgaon University has no official website on file. Skipped. Not marked unchanged.",
+      "at": "2026-11-29T21:50:15.928Z"
+    },
+    {
+      "level": "info",
+      "type": "skip",
+      "universityId": "ub",
+      "sourceId": "home-ub-https-www-ub-ac-bd",
+      "url": "https://www.ub.ac.bd/",
+      "message": "Skipping UB: last check is still inside its revisit window.",
+      "at": "2026-11-29T21:50:15.938Z"
+    },
+    {
+      "level": "info",
+      "type": "no_change",
+      "universityId": "neu",
+      "sourceId": "found-neu-https-neu-ac-bd-feed",
+      "url": "https://neu.ac.bd/feed",
+      "message": "NeU linked page is unchanged.",
+      "at": "2026-11-29T21:50:16.273Z"
+    },
+    {
+      "level": "info",
+      "type": "skip",
+      "universityId": "buet",
+      "sourceId": "home-buet-https-www-buet-ac-bd",
+      "url": "https://www.buet.ac.bd/",
+      "message": "Skipping BUET: last check is still inside its revisit window.",
+      "at": "2026-11-29T21:50:16.984Z"
+    },
+    {
+      "level": "info",
+      "type": "skip",
+      "universityId": "cuet",
+      "sourceId": "home-cuet-https-www-cuet-ac-bd",
+      "url": "https://www.cuet.ac.bd/",
+      "message": "Skipping CUET: last check is still inside its revisit window.",
+      "at": "2026-11-29T21:50:16.995Z"
     },
     {
       "level": "info",
       "type": "connect",
-      "universityId": "ruet",
-      "sourceId": "home-ruet-https-www-ruet-ac-bd",
-      "url": "https://www.ruet.ac.bd/",
-      "message": "Connecting to Rajshahi University of Engineering & Technology official homepage.",
-      "at": "2026-11-29T20:52:01.955Z"
+      "universityId": "kuet",
+      "sourceId": "home-kuet-https-www-kuet-ac-bd",
+      "url": "https://www.kuet.ac.bd/",
+      "message": "Connecting to Khulna University of Engineering & Technology official homepage.",
+      "at": "2026-11-29T21:50:17.004Z"
     },
     {
       "level": "info",
@@ -471,16 +480,16 @@
       "sourceId": "found-neu-https-neu-ac-bd-sitemap-index-xml",
       "url": "https://neu.ac.bd/sitemap_index.xml",
       "message": "NeU linked page is unchanged.",
-      "at": "2026-11-29T20:52:02.495Z"
+      "at": "2026-11-29T21:50:17.499Z"
     },
     {
       "level": "info",
       "type": "connect",
-      "universityId": "duet",
-      "sourceId": "home-duet-https-www-duet-ac-bd",
-      "url": "https://www.duet.ac.bd/",
-      "message": "Connecting to Dhaka University of Engineering & Technology official homepage.",
-      "at": "2026-11-29T20:52:02.506Z"
+      "universityId": "ruet",
+      "sourceId": "home-ruet-https-www-ruet-ac-bd",
+      "url": "https://www.ruet.ac.bd/",
+      "message": "Connecting to Rajshahi University of Engineering & Technology official homepage.",
+      "at": "2026-11-29T21:50:17.510Z"
     },
     {
       "level": "info",
@@ -489,16 +498,7 @@
       "sourceId": "home-ruet-https-www-ruet-ac-bd",
       "url": "https://www.ruet.ac.bd/",
       "message": "RUET homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:52:03.901Z"
-    },
-    {
-      "level": "info",
-      "type": "no_change",
-      "universityId": "duet",
-      "sourceId": "home-duet-https-www-duet-ac-bd",
-      "url": "https://www.duet.ac.bd/",
-      "message": "DUET homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:52:04.163Z"
+      "at": "2026-11-29T21:50:19.233Z"
     },
     {
       "level": "info",
@@ -507,16 +507,7 @@
       "sourceId": "found-ruet-ls-of-postgraduate-programs-of-2026-2027-session",
       "url": "https://www.ruet.ac.bd/notice/admission-notice-for-foreign-nationals-of-postgraduate-programs-of-2026-2027-session",
       "message": "RUET linked page is unchanged.",
-      "at": "2026-11-29T20:52:05.035Z"
-    },
-    {
-      "level": "info",
-      "type": "no_change",
-      "universityId": "duet",
-      "sourceId": "found-duet-https-www-duet-ac-bd-notice-admission-notices",
-      "url": "https://www.duet.ac.bd/notice/admission-notices",
-      "message": "DUET linked page is unchanged.",
-      "at": "2026-11-29T20:52:05.294Z"
+      "at": "2026-11-29T21:50:20.375Z"
     },
     {
       "level": "info",
@@ -525,25 +516,7 @@
       "sourceId": "found-ruet--notice-for-phd-msc-engg-m-engg-and-pgd-programs",
       "url": "https://www.ruet.ac.bd/notice/admission-notice-for-phd-msc-engg-m-engg-and-pgd-programs",
       "message": "RUET linked page is unchanged.",
-      "at": "2026-11-29T20:52:06.168Z"
-    },
-    {
-      "level": "info",
-      "type": "no_change",
-      "universityId": "duet",
-      "sourceId": "found-duet-w-duet-ac-bd-admission-undergraduate-at-a-glance",
-      "url": "https://www.duet.ac.bd/admission/undergraduate/at-a-glance",
-      "message": "DUET linked page is unchanged.",
-      "at": "2026-11-29T20:52:06.426Z"
-    },
-    {
-      "level": "info",
-      "type": "connect",
-      "universityId": "sust",
-      "sourceId": "home-sust-https-www-sust-edu",
-      "url": "https://www.sust.edu/",
-      "message": "Connecting to Shahjalal University of Science & Technology official homepage.",
-      "at": "2026-11-29T20:52:06.439Z"
+      "at": "2026-11-29T21:50:21.524Z"
     },
     {
       "level": "info",
@@ -552,7 +525,7 @@
       "sourceId": "found-ruet--pgd-programs-for-the-fall-semester-2026-at-iict",
       "url": "https://www.ruet.ac.bd/notice/list-of-eligible-candidates-for-the-admission-test-of-phd-msc-m-engineering-pgd-programs-for-the-fall-semester-2026-at-iict",
       "message": "RUET linked page is unchanged.",
-      "at": "2026-11-29T20:52:07.302Z"
+      "at": "2026-11-29T21:50:22.666Z"
     },
     {
       "level": "info",
@@ -561,43 +534,16 @@
       "sourceId": "found-ruet-http-admission-ruet-ac-bd",
       "url": "http://admission.ruet.ac.bd/",
       "message": "RUET linked page is unchanged.",
-      "at": "2026-11-29T20:52:08.014Z"
-    },
-    {
-      "level": "info",
-      "type": "no_change",
-      "universityId": "hstu",
-      "sourceId": "found-hstu-http-hstu-ac-bd-admission-postgraduat",
-      "url": "http://hstu.ac.bd/admission/postgraduat",
-      "message": "HSTU linked page is unchanged.",
-      "at": "2026-11-29T20:52:08.948Z"
+      "at": "2026-11-29T21:50:23.669Z"
     },
     {
       "level": "info",
       "type": "connect",
-      "universityId": "mbstu",
-      "sourceId": "home-mbstu-https-www-mbstu-ac-bd",
-      "url": "https://www.mbstu.ac.bd/",
-      "message": "Connecting to Mawlana Bhashani Science & Technology University official homepage.",
-      "at": "2026-11-29T20:52:08.961Z"
-    },
-    {
-      "level": "error",
-      "type": "fail",
-      "universityId": "sust",
-      "sourceId": "home-sust-https-www-sust-edu",
-      "url": "https://www.sust.edu/",
-      "message": "SUST homepage failed: HTTP 403. A response that is not a readable document is not a successful check.",
-      "at": "2026-11-29T20:52:09.497Z"
-    },
-    {
-      "level": "info",
-      "type": "connect",
-      "universityId": "pstu",
-      "sourceId": "home-pstu-https-www-pstu-ac-bd",
-      "url": "https://www.pstu.ac.bd/",
-      "message": "Connecting to Patuakhali Science and Technology University official homepage.",
-      "at": "2026-11-29T20:52:09.510Z"
+      "universityId": "duet",
+      "sourceId": "home-duet-https-www-duet-ac-bd",
+      "url": "https://www.duet.ac.bd/",
+      "message": "Connecting to Dhaka University of Engineering & Technology official homepage.",
+      "at": "2026-11-29T21:50:23.681Z"
     },
     {
       "level": "error",
@@ -606,34 +552,79 @@
       "sourceId": "home-kuet-https-www-kuet-ac-bd",
       "url": "https://www.kuet.ac.bd/",
       "message": "KUET homepage failed: fetch failed. Will try again next cycle. This is not an unchanged page.",
-      "at": "2026-11-29T20:52:09.929Z"
-    },
-    {
-      "level": "info",
-      "type": "skip",
-      "universityId": "nstu",
-      "sourceId": "home-nstu-https-www-nstu-edu-bd",
-      "url": "https://www.nstu.edu.bd/",
-      "message": "Skipping NSTU: last check is still inside its revisit window.",
-      "at": "2026-11-29T20:52:09.942Z"
-    },
-    {
-      "level": "info",
-      "type": "skip",
-      "universityId": "just",
-      "sourceId": "home-just-https-www-just-edu-bd",
-      "url": "https://www.just.edu.bd/",
-      "message": "Skipping JUST: last check is still inside its revisit window.",
-      "at": "2026-11-29T20:52:09.953Z"
+      "at": "2026-11-29T21:50:24.708Z"
     },
     {
       "level": "info",
       "type": "connect",
-      "universityId": "pust",
-      "sourceId": "home-pust-https-www-pust-ac-bd",
-      "url": "https://www.pust.ac.bd/",
-      "message": "Connecting to Pabna University of Science and Technology official homepage.",
-      "at": "2026-11-29T20:52:09.964Z"
+      "universityId": "sust",
+      "sourceId": "home-sust-https-www-sust-edu",
+      "url": "https://www.sust.edu/",
+      "message": "Connecting to Shahjalal University of Science & Technology official homepage.",
+      "at": "2026-11-29T21:50:24.719Z"
+    },
+    {
+      "level": "info",
+      "type": "no_change",
+      "universityId": "duet",
+      "sourceId": "home-duet-https-www-duet-ac-bd",
+      "url": "https://www.duet.ac.bd/",
+      "message": "DUET homepage matches the stored link fingerprint.",
+      "at": "2026-11-29T21:50:24.910Z"
+    },
+    {
+      "level": "info",
+      "type": "no_change",
+      "universityId": "duet",
+      "sourceId": "found-duet-https-www-duet-ac-bd-notice-admission-notices",
+      "url": "https://www.duet.ac.bd/notice/admission-notices",
+      "message": "DUET linked page is unchanged.",
+      "at": "2026-11-29T21:50:26.055Z"
+    },
+    {
+      "level": "error",
+      "type": "fail",
+      "universityId": "sust",
+      "sourceId": "home-sust-https-www-sust-edu",
+      "url": "https://www.sust.edu/",
+      "message": "SUST homepage failed: HTTP 403. A response that is not a readable document is not a successful check.",
+      "at": "2026-11-29T21:50:27.023Z"
+    },
+    {
+      "level": "info",
+      "type": "no_change",
+      "universityId": "duet",
+      "sourceId": "found-duet-w-duet-ac-bd-admission-undergraduate-at-a-glance",
+      "url": "https://www.duet.ac.bd/admission/undergraduate/at-a-glance",
+      "message": "DUET linked page is unchanged.",
+      "at": "2026-11-29T21:50:27.197Z"
+    },
+    {
+      "level": "info",
+      "type": "connect",
+      "universityId": "mbstu",
+      "sourceId": "home-mbstu-https-www-mbstu-ac-bd",
+      "url": "https://www.mbstu.ac.bd/",
+      "message": "Connecting to Mawlana Bhashani Science & Technology University official homepage.",
+      "at": "2026-11-29T21:50:27.208Z"
+    },
+    {
+      "level": "info",
+      "type": "no_change",
+      "universityId": "hstu",
+      "sourceId": "found-hstu-http-hstu-ac-bd-admission-postgraduat",
+      "url": "http://hstu.ac.bd/admission/postgraduat",
+      "message": "HSTU linked page is unchanged.",
+      "at": "2026-11-29T21:50:28.037Z"
+    },
+    {
+      "level": "info",
+      "type": "connect",
+      "universityId": "pstu",
+      "sourceId": "home-pstu-https-www-pstu-ac-bd",
+      "url": "https://www.pstu.ac.bd/",
+      "message": "Connecting to Patuakhali Science and Technology University official homepage.",
+      "at": "2026-11-29T21:50:28.048Z"
     },
     {
       "level": "info",
@@ -642,7 +633,16 @@
       "sourceId": "home-pstu-https-www-pstu-ac-bd",
       "url": "https://www.pstu.ac.bd/",
       "message": "PSTU homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:52:10.451Z"
+      "at": "2026-11-29T21:50:29.295Z"
+    },
+    {
+      "level": "info",
+      "type": "no_change",
+      "universityId": "cu",
+      "sourceId": "home-cu-https-www-cu-ac-bd",
+      "url": "https://www.cu.ac.bd/",
+      "message": "CU homepage is unchanged (304).",
+      "at": "2026-11-29T21:50:29.993Z"
     },
     {
       "level": "info",
@@ -651,7 +651,16 @@
       "sourceId": "found-pstu--www-pstu-ac-bd-page-view-phd-admission-circular",
       "url": "https://www.pstu.ac.bd/page-view/phd-admission-circular",
       "message": "PSTU linked page is unchanged.",
-      "at": "2026-11-29T20:52:11.581Z"
+      "at": "2026-11-29T21:50:30.438Z"
+    },
+    {
+      "level": "error",
+      "type": "fail",
+      "universityId": "cu",
+      "sourceId": "found-cu-https-admission-cu-ac-bd",
+      "url": "https://admission.cu.ac.bd/",
+      "message": "CU linked page failed: HTTP 403. A response that is not a readable document is not a successful check.",
+      "at": "2026-11-29T21:50:30.694Z"
     },
     {
       "level": "info",
@@ -660,43 +669,25 @@
       "sourceId": "found-pstu-w-pstu-ac-bd-page-view-pmbaemba-admission-notice",
       "url": "https://www.pstu.ac.bd/page-view/pmbaemba-admission-notice",
       "message": "PSTU linked page is unchanged.",
-      "at": "2026-11-29T20:52:12.710Z"
+      "at": "2026-11-29T21:50:31.582Z"
     },
     {
       "level": "info",
-      "type": "connect",
-      "universityId": "gstu",
-      "sourceId": "home-gstu-https-www-gstu-edu-bd",
-      "url": "https://www.gstu.edu.bd/",
-      "message": "Connecting to Gopalganj Science & Technology University official homepage.",
-      "at": "2026-11-29T20:52:12.722Z"
+      "type": "skip",
+      "universityId": "nstu",
+      "sourceId": "home-nstu-https-www-nstu-edu-bd",
+      "url": "https://www.nstu.edu.bd/",
+      "message": "Skipping NSTU: last check is still inside its revisit window.",
+      "at": "2026-11-29T21:50:31.602Z"
     },
     {
       "level": "info",
-      "type": "no_change",
-      "universityId": "pust",
-      "sourceId": "home-pust-https-www-pust-ac-bd",
-      "url": "https://www.pust.ac.bd/",
-      "message": "PUST homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:52:14.340Z"
-    },
-    {
-      "level": "info",
-      "type": "no_change",
-      "universityId": "gstu",
-      "sourceId": "home-gstu-https-www-gstu-edu-bd",
-      "url": "https://www.gstu.edu.bd/",
-      "message": "GSTU homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:52:14.599Z"
-    },
-    {
-      "level": "info",
-      "type": "connect",
-      "universityId": "rmstu",
-      "sourceId": "home-rmstu-https-www-rmstu-edu-bd",
-      "url": "https://www.rmstu.edu.bd/",
-      "message": "Connecting to Rangamati Science and Technology University official homepage.",
-      "at": "2026-11-29T20:52:14.611Z"
+      "type": "skip",
+      "universityId": "just",
+      "sourceId": "home-just-https-www-just-edu-bd",
+      "url": "https://www.just.edu.bd/",
+      "message": "Skipping JUST: last check is still inside its revisit window.",
+      "at": "2026-11-29T21:50:31.620Z"
     },
     {
       "level": "error",
@@ -705,61 +696,34 @@
       "sourceId": "found-pust-0circular-20-20under-20the-20-20prime-20minister",
       "url": "https://pust.ac.bd/includes/images/notices/PhD%20Fellowship%202025%20circular%20%20under%20the%20%20Prime%20Minister&",
       "message": "PUST linked page failed: HTTP 404. The registered URL looks broken.",
-      "at": "2026-11-29T20:52:14.613Z"
+      "at": "2026-11-29T21:50:32.944Z"
     },
     {
       "level": "info",
-      "type": "skip",
-      "universityId": "jstu",
-      "sourceId": "home-jstu-https-bsfmstu-ac-bd",
-      "url": "https://bsfmstu.ac.bd/",
-      "message": "Skipping JSTU: last check is still inside its revisit window.",
-      "at": "2026-11-29T20:52:14.624Z"
-    },
-    {
-      "level": "error",
-      "type": "fail",
-      "universityId": "cstu",
-      "sourceId": "found-cstu-https-admission-cstu-ac-bd-notice-list",
-      "url": "https://admission.cstu.ac.bd/notice/list",
-      "message": "CSTU linked page failed: HTTP 502. Will try again next cycle. This is not an unchanged page.",
-      "at": "2026-11-29T20:52:17.831Z"
+      "type": "connect",
+      "universityId": "gstu",
+      "sourceId": "home-gstu-https-www-gstu-edu-bd",
+      "url": "https://www.gstu.edu.bd/",
+      "message": "Connecting to Gopalganj Science & Technology University official homepage.",
+      "at": "2026-11-29T21:50:32.954Z"
     },
     {
       "level": "info",
-      "type": "skip",
-      "universityId": "sstu",
-      "sourceId": "home-sstu-https-www-sstu-ac-bd",
-      "url": "https://www.sstu.ac.bd/",
-      "message": "Skipping SSTU: last check is still inside its revisit window.",
-      "at": "2026-11-29T20:52:17.844Z"
+      "type": "no_change",
+      "universityId": "gstu",
+      "sourceId": "home-gstu-https-www-gstu-edu-bd",
+      "url": "https://www.gstu.edu.bd/",
+      "message": "GSTU homepage matches the stored link fingerprint.",
+      "at": "2026-11-29T21:50:34.682Z"
     },
     {
       "level": "info",
-      "type": "skip",
-      "universityId": "prstu",
-      "sourceId": "home-prstu-https-www-prstu-ac-bd",
-      "url": "https://www.prstu.ac.bd/",
-      "message": "Skipping PRSTU: last check is still inside its revisit window.",
-      "at": "2026-11-29T20:52:17.856Z"
-    },
-    {
-      "level": "warn",
-      "type": "skip",
-      "universityId": "lstu",
-      "sourceId": "missing-lstu",
-      "url": null,
-      "message": "Lakshmipur Science & Technology University has no official website on file. Skipped. Not marked unchanged.",
-      "at": "2026-11-29T20:52:17.867Z"
-    },
-    {
-      "level": "warn",
-      "type": "skip",
-      "universityId": "nrstu",
-      "sourceId": "missing-nrstu",
-      "url": null,
-      "message": "Narayanganj Science and Technology University has no official website on file. Skipped. Not marked unchanged.",
-      "at": "2026-11-29T20:52:17.878Z"
+      "type": "connect",
+      "universityId": "rmstu",
+      "sourceId": "home-rmstu-https-www-rmstu-edu-bd",
+      "url": "https://www.rmstu.edu.bd/",
+      "message": "Connecting to Rangamati Science and Technology University official homepage.",
+      "at": "2026-11-29T21:50:34.696Z"
     },
     {
       "level": "error",
@@ -768,34 +732,61 @@
       "sourceId": "home-mbstu-https-www-mbstu-ac-bd",
       "url": "https://www.mbstu.ac.bd/",
       "message": "MBSTU homepage failed: fetch failed. Will try again next cycle. This is not an unchanged page.",
-      "at": "2026-11-29T20:52:19.164Z"
+      "at": "2026-11-29T21:50:37.081Z"
     },
     {
       "level": "info",
-      "type": "connect",
-      "universityId": "bau",
-      "sourceId": "home-bau-https-www-bau-edu-bd",
-      "url": "https://www.bau.edu.bd/",
-      "message": "Connecting to Bangladesh Agricultural University official homepage.",
-      "at": "2026-11-29T20:52:19.176Z"
+      "type": "skip",
+      "universityId": "jstu",
+      "sourceId": "home-jstu-https-bsfmstu-ac-bd",
+      "url": "https://bsfmstu.ac.bd/",
+      "message": "Skipping JSTU: last check is still inside its revisit window.",
+      "at": "2026-11-29T21:50:37.092Z"
+    },
+    {
+      "level": "error",
+      "type": "fail",
+      "universityId": "cu",
+      "sourceId": "found-cu-https-cu-ac-bd-wp-sitemap-xml",
+      "url": "https://cu.ac.bd/wp-sitemap.xml",
+      "message": "CU linked page failed: HTTP 404. The registered URL looks broken.",
+      "at": "2026-11-29T21:50:39.033Z"
     },
     {
       "level": "info",
-      "type": "no_change",
-      "universityId": "uftb",
-      "sourceId": "found-uftb-https-www-uftb-ac-bd-notice",
-      "url": "https://www.uftb.ac.bd/notice",
-      "message": "UFTB linked page is unchanged.",
-      "at": "2026-11-29T20:52:19.596Z"
+      "type": "skip",
+      "universityId": "sstu",
+      "sourceId": "home-sstu-https-www-sstu-ac-bd",
+      "url": "https://www.sstu.ac.bd/",
+      "message": "Skipping SSTU: last check is still inside its revisit window.",
+      "at": "2026-11-29T21:50:39.044Z"
     },
     {
       "level": "info",
-      "type": "connect",
-      "universityId": "gau",
-      "sourceId": "home-gau-https-gau-edu-bd",
-      "url": "https://gau.edu.bd/",
-      "message": "Connecting to Gazipur Agricultural University official homepage.",
-      "at": "2026-11-29T20:52:19.608Z"
+      "type": "skip",
+      "universityId": "prstu",
+      "sourceId": "home-prstu-https-www-prstu-ac-bd",
+      "url": "https://www.prstu.ac.bd/",
+      "message": "Skipping PRSTU: last check is still inside its revisit window.",
+      "at": "2026-11-29T21:50:39.064Z"
+    },
+    {
+      "level": "warn",
+      "type": "skip",
+      "universityId": "lstu",
+      "sourceId": "missing-lstu",
+      "url": null,
+      "message": "Lakshmipur Science & Technology University has no official website on file. Skipped. Not marked unchanged.",
+      "at": "2026-11-29T21:50:39.074Z"
+    },
+    {
+      "level": "warn",
+      "type": "skip",
+      "universityId": "nrstu",
+      "sourceId": "missing-nrstu",
+      "url": null,
+      "message": "Narayanganj Science and Technology University has no official website on file. Skipped. Not marked unchanged.",
+      "at": "2026-11-29T21:50:39.084Z"
     },
     {
       "level": "error",
@@ -804,7 +795,43 @@
       "sourceId": "home-rmstu-https-www-rmstu-edu-bd",
       "url": "https://www.rmstu.edu.bd/",
       "message": "RMSTU homepage failed: fetch failed. Will try again next cycle. This is not an unchanged page.",
-      "at": "2026-11-29T20:52:19.865Z"
+      "at": "2026-11-29T21:50:40.117Z"
+    },
+    {
+      "level": "info",
+      "type": "connect",
+      "universityId": "bau",
+      "sourceId": "home-bau-https-www-bau-edu-bd",
+      "url": "https://www.bau.edu.bd/",
+      "message": "Connecting to Bangladesh Agricultural University official homepage.",
+      "at": "2026-11-29T21:50:40.128Z"
+    },
+    {
+      "level": "error",
+      "type": "fail",
+      "universityId": "cstu",
+      "sourceId": "found-cstu-https-admission-cstu-ac-bd-notice-list",
+      "url": "https://admission.cstu.ac.bd/notice/list",
+      "message": "CSTU linked page failed: HTTP 502. Will try again next cycle. This is not an unchanged page.",
+      "at": "2026-11-29T21:50:40.681Z"
+    },
+    {
+      "level": "info",
+      "type": "connect",
+      "universityId": "gau",
+      "sourceId": "home-gau-https-gau-edu-bd",
+      "url": "https://gau.edu.bd/",
+      "message": "Connecting to Gazipur Agricultural University official homepage.",
+      "at": "2026-11-29T21:50:40.692Z"
+    },
+    {
+      "level": "info",
+      "type": "no_change",
+      "universityId": "uftb",
+      "sourceId": "found-uftb-https-www-uftb-ac-bd-notice",
+      "url": "https://www.uftb.ac.bd/notice",
+      "message": "UFTB linked page is unchanged.",
+      "at": "2026-11-29T21:50:41.054Z"
     },
     {
       "level": "info",
@@ -813,7 +840,7 @@
       "sourceId": "home-sau-https-www-sau-edu-bd",
       "url": "https://www.sau.edu.bd/",
       "message": "Connecting to Sher-e-Bangla Agricultural University official homepage.",
-      "at": "2026-11-29T20:52:19.879Z"
+      "at": "2026-11-29T21:50:41.065Z"
     },
     {
       "level": "info",
@@ -822,7 +849,7 @@
       "sourceId": "home-gau-https-gau-edu-bd",
       "url": "https://gau.edu.bd/",
       "message": "GAU homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:52:20.776Z"
+      "at": "2026-11-29T21:50:41.921Z"
     },
     {
       "level": "info",
@@ -831,25 +858,7 @@
       "sourceId": "home-sau-https-www-sau-edu-bd",
       "url": "https://www.sau.edu.bd/",
       "message": "SAU homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:52:21.531Z"
-    },
-    {
-      "level": "info",
-      "type": "no_change",
-      "universityId": "sylau",
-      "sourceId": "found-sylau-https-sau-ac-bd-notice-view-all-notice",
-      "url": "https://sau.ac.bd/notice/view_all/notice",
-      "message": "SylAU linked page is unchanged.",
-      "at": "2026-11-29T20:52:21.957Z"
-    },
-    {
-      "level": "info",
-      "type": "connect",
-      "universityId": "kau",
-      "sourceId": "home-kau-https-www-kau-edu-bd",
-      "url": "https://www.kau.edu.bd/",
-      "message": "Connecting to Khulna Agricultural University official homepage.",
-      "at": "2026-11-29T20:52:21.970Z"
+      "at": "2026-11-29T21:50:42.826Z"
     },
     {
       "level": "info",
@@ -858,7 +867,25 @@
       "sourceId": "home-bau-https-www-bau-edu-bd",
       "url": "https://www.bau.edu.bd/",
       "message": "BAU homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:52:22.597Z"
+      "at": "2026-11-29T21:50:43.386Z"
+    },
+    {
+      "level": "info",
+      "type": "no_change",
+      "universityId": "sylau",
+      "sourceId": "found-sylau-https-sau-ac-bd-notice-view-all-notice",
+      "url": "https://sau.ac.bd/notice/view_all/notice",
+      "message": "SylAU linked page is unchanged.",
+      "at": "2026-11-29T21:50:43.395Z"
+    },
+    {
+      "level": "info",
+      "type": "connect",
+      "universityId": "kau",
+      "sourceId": "home-kau-https-www-kau-edu-bd",
+      "url": "https://www.kau.edu.bd/",
+      "message": "Connecting to Khulna Agricultural University official homepage.",
+      "at": "2026-11-29T21:50:43.405Z"
     },
     {
       "level": "info",
@@ -867,7 +894,7 @@
       "sourceId": "found-sau-https-www-sau-edu-bd-home-notice-detail-1091",
       "url": "https://www.sau.edu.bd/home/notice-detail/1091",
       "message": "SAU linked page is unchanged.",
-      "at": "2026-11-29T20:52:22.666Z"
+      "at": "2026-11-29T21:50:43.968Z"
     },
     {
       "level": "info",
@@ -876,7 +903,7 @@
       "sourceId": "found-sau-https-www-sau-edu-bd-home-notice-detail-1092",
       "url": "https://www.sau.edu.bd/home/notice-detail/1092",
       "message": "SAU linked page is unchanged.",
-      "at": "2026-11-29T20:52:23.805Z"
+      "at": "2026-11-29T21:50:45.113Z"
     },
     {
       "level": "info",
@@ -885,7 +912,7 @@
       "sourceId": "found-bau-https-www-bau-edu-bd-notice-board-type-notices",
       "url": "https://www.bau.edu.bd/notice-board?type=notices",
       "message": "BAU linked page is unchanged.",
-      "at": "2026-11-29T20:52:24.447Z"
+      "at": "2026-11-29T21:50:45.373Z"
     },
     {
       "level": "info",
@@ -894,7 +921,7 @@
       "sourceId": "home-hau-https-www-hau-ac-bd",
       "url": "https://www.hau.ac.bd/",
       "message": "Connecting to Hobiganj Agricultural University official homepage.",
-      "at": "2026-11-29T20:52:24.460Z"
+      "at": "2026-11-29T21:50:45.385Z"
     },
     {
       "level": "info",
@@ -903,7 +930,7 @@
       "sourceId": "found-sau-https-www-sau-edu-bd-admission",
       "url": "https://www.sau.edu.bd/admission",
       "message": "SAU linked page is unchanged.",
-      "at": "2026-11-29T20:52:24.950Z"
+      "at": "2026-11-29T21:50:46.256Z"
     },
     {
       "level": "info",
@@ -912,7 +939,7 @@
       "sourceId": "found-sau-https-www-sau-edu-bd-home-notices",
       "url": "https://www.sau.edu.bd/home/notices",
       "message": "SAU linked page is unchanged.",
-      "at": "2026-11-29T20:52:26.086Z"
+      "at": "2026-11-29T21:50:47.400Z"
     },
     {
       "level": "info",
@@ -921,7 +948,7 @@
       "sourceId": "home-kurau-https-www-kuriau-edu-bd",
       "url": "https://www.kuriau.edu.bd/",
       "message": "Connecting to Kurigram Agricultural University official homepage.",
-      "at": "2026-11-29T20:52:26.099Z"
+      "at": "2026-11-29T21:50:47.410Z"
     },
     {
       "level": "info",
@@ -930,7 +957,7 @@
       "sourceId": "home-hau-https-www-hau-ac-bd",
       "url": "https://www.hau.ac.bd/",
       "message": "HAU homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:52:26.489Z"
+      "at": "2026-11-29T21:50:47.517Z"
     },
     {
       "level": "warn",
@@ -939,7 +966,7 @@
       "sourceId": "missing-shau",
       "url": null,
       "message": "Shariatpur Agricultural University has no official website on file. Skipped. Not marked unchanged.",
-      "at": "2026-11-29T20:52:26.502Z"
+      "at": "2026-11-29T21:50:47.528Z"
     },
     {
       "level": "info",
@@ -948,7 +975,7 @@
       "sourceId": "home-cvasu-https-www-cvasu-ac-bd",
       "url": "https://www.cvasu.ac.bd/",
       "message": "Connecting to Chittagong Veterinary and Animal Sciences University official homepage.",
-      "at": "2026-11-29T20:52:26.512Z"
+      "at": "2026-11-29T21:50:47.542Z"
     },
     {
       "level": "error",
@@ -957,7 +984,7 @@
       "sourceId": "home-kurau-https-www-kuriau-edu-bd",
       "url": "https://www.kuriau.edu.bd/",
       "message": "KurAU homepage failed: HTTP 403. A response that is not a readable document is not a successful check.",
-      "at": "2026-11-29T20:52:29.106Z"
+      "at": "2026-11-29T21:50:50.125Z"
     },
     {
       "level": "info",
@@ -966,7 +993,7 @@
       "sourceId": "home-bmu-med-https-www-bmu-ac-bd",
       "url": "https://www.bmu.ac.bd/",
       "message": "Connecting to Bangladesh Medical University official homepage.",
-      "at": "2026-11-29T20:52:29.119Z"
+      "at": "2026-11-29T21:50:50.136Z"
     },
     {
       "level": "info",
@@ -975,7 +1002,7 @@
       "sourceId": "home-bmu-med-https-www-bmu-ac-bd",
       "url": "https://www.bmu.ac.bd/",
       "message": "BMU homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:52:30.639Z"
+      "at": "2026-11-29T21:50:51.822Z"
     },
     {
       "level": "error",
@@ -984,7 +1011,7 @@
       "sourceId": "home-kau-https-www-kau-edu-bd",
       "url": "https://www.kau.edu.bd/",
       "message": "KAU homepage failed: fetch failed. Will try again next cycle. This is not an unchanged page.",
-      "at": "2026-11-29T20:52:32.977Z"
+      "at": "2026-11-29T21:50:54.800Z"
     },
     {
       "level": "info",
@@ -993,7 +1020,7 @@
       "sourceId": "home-cmu-https-www-cmu-edu-bd",
       "url": "https://www.cmu.edu.bd/",
       "message": "Skipping CMU: last check is still inside its revisit window.",
-      "at": "2026-11-29T20:52:32.990Z"
+      "at": "2026-11-29T21:50:54.810Z"
     },
     {
       "level": "info",
@@ -1002,25 +1029,7 @@
       "sourceId": "home-rmu-https-www-rmu-ac-bd",
       "url": "https://www.rmu.ac.bd/",
       "message": "Connecting to Rajshahi Medical University official homepage.",
-      "at": "2026-11-29T20:52:33.004Z"
-    },
-    {
-      "level": "info",
-      "type": "no_change",
-      "universityId": "rmu",
-      "sourceId": "home-rmu-https-www-rmu-ac-bd",
-      "url": "https://www.rmu.ac.bd/",
-      "message": "RMU homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:52:35.111Z"
-    },
-    {
-      "level": "info",
-      "type": "no_change",
-      "universityId": "rmu",
-      "sourceId": "found-rmu-https-rmu-ac-bd-feed",
-      "url": "https://rmu.ac.bd/feed",
-      "message": "RMU linked page is unchanged.",
-      "at": "2026-11-29T20:52:36.279Z"
+      "at": "2026-11-29T21:50:54.820Z"
     },
     {
       "level": "error",
@@ -1029,7 +1038,7 @@
       "sourceId": "home-cvasu-https-www-cvasu-ac-bd",
       "url": "https://www.cvasu.ac.bd/",
       "message": "CVASU homepage failed: fetch failed. Will try again next cycle. This is not an unchanged page.",
-      "at": "2026-11-29T20:52:36.512Z"
+      "at": "2026-11-29T21:50:56.083Z"
     },
     {
       "level": "info",
@@ -1038,7 +1047,25 @@
       "sourceId": "home-smu-https-www-bsfmmu-edu-bd",
       "url": "https://www.bsfmmu.edu.bd/",
       "message": "Connecting to Sylhet Medical University official homepage.",
-      "at": "2026-11-29T20:52:36.523Z"
+      "at": "2026-11-29T21:50:56.093Z"
+    },
+    {
+      "level": "info",
+      "type": "no_change",
+      "universityId": "rmu",
+      "sourceId": "home-rmu-https-www-rmu-ac-bd",
+      "url": "https://www.rmu.ac.bd/",
+      "message": "RMU homepage matches the stored link fingerprint.",
+      "at": "2026-11-29T21:50:56.557Z"
+    },
+    {
+      "level": "info",
+      "type": "no_change",
+      "universityId": "rmu",
+      "sourceId": "found-rmu-https-rmu-ac-bd-feed",
+      "url": "https://rmu.ac.bd/feed",
+      "message": "RMU linked page is unchanged.",
+      "at": "2026-11-29T21:50:58.072Z"
     },
     {
       "level": "error",
@@ -1047,7 +1074,7 @@
       "sourceId": "found-bmu-med--bd-bmu-residency-2027-local-admission-index-php",
       "url": "https://forms.bmu.ac.bd/bmu_residency_2027/local/admission/index.php",
       "message": "BMU linked page failed: HTTP 503. Will try again next cycle. This is not an unchanged page.",
-      "at": "2026-11-29T20:52:37.108Z"
+      "at": "2026-11-29T21:50:58.436Z"
     },
     {
       "level": "info",
@@ -1056,7 +1083,7 @@
       "sourceId": "found-rmu-https-rmu-ac-bd-sitemap-index-xml",
       "url": "https://rmu.ac.bd/sitemap_index.xml",
       "message": "RMU linked page is unchanged.",
-      "at": "2026-11-29T20:52:37.413Z"
+      "at": "2026-11-29T21:50:59.214Z"
     },
     {
       "level": "info",
@@ -1065,7 +1092,7 @@
       "sourceId": "home-kmu-https-www-shmu-ac-bd",
       "url": "https://www.shmu.ac.bd/",
       "message": "Connecting to Khulna Medical University official homepage.",
-      "at": "2026-11-29T20:52:37.426Z"
+      "at": "2026-11-29T21:50:59.225Z"
     },
     {
       "level": "info",
@@ -1074,7 +1101,7 @@
       "sourceId": "found-bmu-med-https-www-bmu-ac-bd-notice-1993-from-all",
       "url": "https://www.bmu.ac.bd/notice/1993?from=all",
       "message": "BMU linked page is unchanged.",
-      "at": "2026-11-29T20:52:38.359Z"
+      "at": "2026-11-29T21:50:59.748Z"
     },
     {
       "level": "info",
@@ -1083,34 +1110,7 @@
       "sourceId": "found-bmu-med-https-www-bmu-ac-bd-notice-1996-from-all",
       "url": "https://www.bmu.ac.bd/notice/1996?from=all",
       "message": "BMU linked page is unchanged.",
-      "at": "2026-11-29T20:52:42.234Z"
-    },
-    {
-      "level": "info",
-      "type": "no_change",
-      "universityId": "bmu-med",
-      "sourceId": "found-bmu-med-https-www-bmu-ac-bd-notice-2009-from-all",
-      "url": "https://www.bmu.ac.bd/notice/2009?from=all",
-      "message": "BMU linked page is unchanged.",
-      "at": "2026-11-29T20:52:49.866Z"
-    },
-    {
-      "level": "info",
-      "type": "no_change",
-      "universityId": "bmu-med",
-      "sourceId": "found-bmu-med-https-www-bmu-ac-bd-notice-2014-from-all",
-      "url": "https://www.bmu.ac.bd/notice/2014?from=all",
-      "message": "BMU linked page is unchanged.",
-      "at": "2026-11-29T20:52:52.599Z"
-    },
-    {
-      "level": "info",
-      "type": "connect",
-      "universityId": "bup",
-      "sourceId": "home-bup-https-www-bup-edu-bd",
-      "url": "https://www.bup.edu.bd/",
-      "message": "Connecting to Bangladesh University of Professionals official homepage.",
-      "at": "2026-11-29T20:52:52.612Z"
+      "at": "2026-11-29T21:51:06.581Z"
     },
     {
       "level": "error",
@@ -1119,34 +1119,25 @@
       "sourceId": "home-smu-https-www-bsfmmu-edu-bd",
       "url": "https://www.bsfmmu.edu.bd/",
       "message": "SMU homepage failed: fetch failed. Will try again next cycle. This is not an unchanged page.",
-      "at": "2026-11-29T20:52:58.889Z"
+      "at": "2026-11-29T21:51:08.980Z"
     },
     {
       "level": "info",
       "type": "connect",
-      "universityId": "mist",
-      "sourceId": "home-mist-https-mist-ac-bd",
-      "url": "https://mist.ac.bd/",
-      "message": "Connecting to Military Institute of Science and Technology official homepage.",
-      "at": "2026-11-29T20:52:58.902Z"
-    },
-    {
-      "level": "error",
-      "type": "fail",
-      "universityId": "kiu",
-      "sourceId": "home-kiu-https-bsmru-ac-bd",
-      "url": "https://bsmru.ac.bd/",
-      "message": "KiU homepage failed: fetch failed. Will try again next cycle. This is not an unchanged page.",
-      "at": "2026-11-29T20:53:00.382Z"
+      "universityId": "bup",
+      "sourceId": "home-bup-https-www-bup-edu-bd",
+      "url": "https://www.bup.edu.bd/",
+      "message": "Connecting to Bangladesh University of Professionals official homepage.",
+      "at": "2026-11-29T21:51:08.992Z"
     },
     {
       "level": "info",
-      "type": "connect",
-      "universityId": "butex",
-      "sourceId": "home-butex-https-www-butex-edu-bd",
-      "url": "https://www.butex.edu.bd/",
-      "message": "Connecting to Bangladesh University of Textiles official homepage.",
-      "at": "2026-11-29T20:53:00.398Z"
+      "type": "no_change",
+      "universityId": "bmu-med",
+      "sourceId": "found-bmu-med-https-www-bmu-ac-bd-notice-2009-from-all",
+      "url": "https://www.bmu.ac.bd/notice/2009?from=all",
+      "message": "BMU linked page is unchanged.",
+      "at": "2026-11-29T21:51:10.586Z"
     },
     {
       "level": "info",
@@ -1155,16 +1146,7 @@
       "sourceId": "home-bup-https-www-bup-edu-bd",
       "url": "https://www.bup.edu.bd/",
       "message": "BUP homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:53:01.426Z"
-    },
-    {
-      "level": "info",
-      "type": "no_change",
-      "universityId": "butex",
-      "sourceId": "home-butex-https-www-butex-edu-bd",
-      "url": "https://www.butex.edu.bd/",
-      "message": "BUTEX homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:53:01.798Z"
+      "at": "2026-11-29T21:51:11.414Z"
     },
     {
       "level": "error",
@@ -1173,25 +1155,52 @@
       "sourceId": "found-bup-https-www-bup-edu-bd-22-22",
       "url": "https://www.bup.edu.bd/%22%22",
       "message": "BUP linked page failed: HTTP 404. The registered URL looks broken.",
-      "at": "2026-11-29T20:53:02.687Z"
+      "at": "2026-11-29T21:51:12.602Z"
+    },
+    {
+      "level": "info",
+      "type": "connect",
+      "universityId": "mist",
+      "sourceId": "home-mist-https-mist-ac-bd",
+      "url": "https://mist.ac.bd/",
+      "message": "Connecting to Military Institute of Science and Technology official homepage.",
+      "at": "2026-11-29T21:51:12.613Z"
+    },
+    {
+      "level": "error",
+      "type": "fail",
+      "universityId": "kiu",
+      "sourceId": "home-kiu-https-bsmru-ac-bd",
+      "url": "https://bsmru.ac.bd/",
+      "message": "KiU homepage failed: timeout. Will try again next cycle. This is not an unchanged page.",
+      "at": "2026-11-29T21:51:16.051Z"
+    },
+    {
+      "level": "info",
+      "type": "connect",
+      "universityId": "butex",
+      "sourceId": "home-butex-https-www-butex-edu-bd",
+      "url": "https://www.butex.edu.bd/",
+      "message": "Connecting to Bangladesh University of Textiles official homepage.",
+      "at": "2026-11-29T21:51:16.063Z"
+    },
+    {
+      "level": "info",
+      "type": "no_change",
+      "universityId": "bmu-med",
+      "sourceId": "found-bmu-med-https-www-bmu-ac-bd-notice-2014-from-all",
+      "url": "https://www.bmu.ac.bd/notice/2014?from=all",
+      "message": "BMU linked page is unchanged.",
+      "at": "2026-11-29T21:51:17.748Z"
     },
     {
       "level": "info",
       "type": "no_change",
       "universityId": "butex",
-      "sourceId": "found-butex-https-www-butex-edu-bd-admissions",
-      "url": "https://www.butex.edu.bd/admissions",
-      "message": "BUTEX linked page is unchanged.",
-      "at": "2026-11-29T20:53:02.936Z"
-    },
-    {
-      "level": "info",
-      "type": "no_change",
-      "universityId": "butex",
-      "sourceId": "found-butex-https-www-butex-edu-bd-feed",
-      "url": "https://www.butex.edu.bd/feed",
-      "message": "BUTEX linked page is unchanged.",
-      "at": "2026-11-29T20:53:04.071Z"
+      "sourceId": "home-butex-https-www-butex-edu-bd",
+      "url": "https://www.butex.edu.bd/",
+      "message": "BUTEX homepage matches the stored link fingerprint.",
+      "at": "2026-11-29T21:51:18.403Z"
     },
     {
       "level": "info",
@@ -1200,16 +1209,16 @@
       "sourceId": "found-maru-https-bmu-edu-bd-sitemap-xml",
       "url": "https://bmu.edu.bd/sitemap.xml",
       "message": "MarU linked page is unchanged.",
-      "at": "2026-11-29T20:53:04.103Z"
+      "at": "2026-11-29T21:51:19.234Z"
     },
     {
       "level": "info",
       "type": "no_change",
       "universityId": "butex",
-      "sourceId": "found-butex-g-undergraduate-admission-l1-t1-2026-27-circular",
-      "url": "https://www.butex.edu.bd/bsc-in-textile-engineering-undergraduate-admission-l1-t1-2026-27-circular",
+      "sourceId": "found-butex-https-www-butex-edu-bd-admissions",
+      "url": "https://www.butex.edu.bd/admissions",
       "message": "BUTEX linked page is unchanged.",
-      "at": "2026-11-29T20:53:05.206Z"
+      "at": "2026-11-29T21:51:19.547Z"
     },
     {
       "level": "info",
@@ -1218,34 +1227,16 @@
       "sourceId": "found-aaub-der-ooriyentesn-klase-ongsgrhn-sngkrant-bijngpti",
       "url": "https://aaub.edu.bd/notice-details/2025-26-sikshabrshe-snatk-srenite-vrtikrrit-sikshartheeder-ooriyentesn-klase-ongsgrhn-sngkrant-bijngpti",
       "message": "AAUB linked page is unchanged.",
-      "at": "2026-11-29T20:53:05.279Z"
+      "at": "2026-11-29T21:51:20.472Z"
     },
     {
       "level": "info",
       "type": "no_change",
       "universityId": "butex",
-      "sourceId": "found-butex-cancellation-notice-bsc-in-textile-engineering-7",
-      "url": "https://www.butex.edu.bd/admission-cancellation-notice-bsc-in-textile-engineering-7",
+      "sourceId": "found-butex-https-www-butex-edu-bd-feed",
+      "url": "https://www.butex.edu.bd/feed",
       "message": "BUTEX linked page is unchanged.",
-      "at": "2026-11-29T20:53:06.339Z"
-    },
-    {
-      "level": "info",
-      "type": "skip",
-      "universityId": "iut",
-      "sourceId": "home-iut-https-www-iutoic-dhaka-edu",
-      "url": "https://www.iutoic-dhaka.edu/",
-      "message": "Skipping IUT: last check is still inside its revisit window.",
-      "at": "2026-11-29T20:53:06.353Z"
-    },
-    {
-      "level": "info",
-      "type": "connect",
-      "universityId": "nu",
-      "sourceId": "home-nu-https-www-nu-edu-bd",
-      "url": "https://www.nu.edu.bd/",
-      "message": "Connecting to National University official homepage.",
-      "at": "2026-11-29T20:53:06.364Z"
+      "at": "2026-11-29T21:51:20.690Z"
     },
     {
       "level": "info",
@@ -1254,7 +1245,43 @@
       "sourceId": "found-aaub-https-aaub-edu-bd-content-admission-info",
       "url": "https://aaub.edu.bd/content/admission-info",
       "message": "AAUB linked page is unchanged.",
-      "at": "2026-11-29T20:53:06.411Z"
+      "at": "2026-11-29T21:51:21.615Z"
+    },
+    {
+      "level": "info",
+      "type": "skip",
+      "universityId": "iut",
+      "sourceId": "home-iut-https-www-iutoic-dhaka-edu",
+      "url": "https://www.iutoic-dhaka.edu/",
+      "message": "Skipping IUT: last check is still inside its revisit window.",
+      "at": "2026-11-29T21:51:21.626Z"
+    },
+    {
+      "level": "info",
+      "type": "connect",
+      "universityId": "nu",
+      "sourceId": "home-nu-https-www-nu-edu-bd",
+      "url": "https://www.nu.edu.bd/",
+      "message": "Connecting to National University official homepage.",
+      "at": "2026-11-29T21:51:21.636Z"
+    },
+    {
+      "level": "info",
+      "type": "no_change",
+      "universityId": "butex",
+      "sourceId": "found-butex-g-undergraduate-admission-l1-t1-2026-27-circular",
+      "url": "https://www.butex.edu.bd/bsc-in-textile-engineering-undergraduate-admission-l1-t1-2026-27-circular",
+      "message": "BUTEX linked page is unchanged.",
+      "at": "2026-11-29T21:51:21.835Z"
+    },
+    {
+      "level": "info",
+      "type": "no_change",
+      "universityId": "butex",
+      "sourceId": "found-butex-cancellation-notice-bsc-in-textile-engineering-7",
+      "url": "https://www.butex.edu.bd/admission-cancellation-notice-bsc-in-textile-engineering-7",
+      "message": "BUTEX linked page is unchanged.",
+      "at": "2026-11-29T21:51:22.979Z"
     },
     {
       "level": "info",
@@ -1263,25 +1290,7 @@
       "sourceId": "home-bou-https-www-bou-ac-bd",
       "url": "https://www.bou.ac.bd/",
       "message": "Connecting to Bangladesh Open University official homepage.",
-      "at": "2026-11-29T20:53:06.423Z"
-    },
-    {
-      "level": "error",
-      "type": "fail",
-      "universityId": "mist",
-      "sourceId": "home-mist-https-mist-ac-bd",
-      "url": "https://mist.ac.bd/",
-      "message": "MIST homepage failed: fetch failed. Will try again next cycle. This is not an unchanged page.",
-      "at": "2026-11-29T20:53:11.638Z"
-    },
-    {
-      "level": "info",
-      "type": "connect",
-      "universityId": "iau",
-      "sourceId": "home-iau-https-www-iau-edu-bd",
-      "url": "https://www.iau.edu.bd/",
-      "message": "Connecting to Islamic Arabic University official homepage.",
-      "at": "2026-11-29T20:53:11.651Z"
+      "at": "2026-11-29T21:51:22.989Z"
     },
     {
       "level": "info",
@@ -1290,7 +1299,43 @@
       "sourceId": "home-bou-https-www-bou-ac-bd",
       "url": "https://www.bou.ac.bd/",
       "message": "BOU homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:53:11.984Z"
+      "at": "2026-11-29T21:51:30.319Z"
+    },
+    {
+      "level": "info",
+      "type": "no_change",
+      "universityId": "bou",
+      "sourceId": "found-bou-https-www-bou-ac-bd-noticeboard-admission",
+      "url": "https://www.bou.ac.bd/NoticeBoard/Admission",
+      "message": "BOU linked page is unchanged.",
+      "at": "2026-11-29T21:51:31.465Z"
+    },
+    {
+      "level": "error",
+      "type": "fail",
+      "universityId": "mist",
+      "sourceId": "home-mist-https-mist-ac-bd",
+      "url": "https://mist.ac.bd/",
+      "message": "MIST homepage failed: fetch failed. Will try again next cycle. This is not an unchanged page.",
+      "at": "2026-11-29T21:51:32.179Z"
+    },
+    {
+      "level": "info",
+      "type": "connect",
+      "universityId": "iau",
+      "sourceId": "home-iau-https-www-iau-edu-bd",
+      "url": "https://www.iau.edu.bd/",
+      "message": "Connecting to Islamic Arabic University official homepage.",
+      "at": "2026-11-29T21:51:32.190Z"
+    },
+    {
+      "level": "info",
+      "type": "no_change",
+      "universityId": "bou",
+      "sourceId": "found-bou-https-www-bou-ac-bd-bou-admission",
+      "url": "https://www.bou.ac.bd/BOU/Admission",
+      "message": "BOU linked page is unchanged.",
+      "at": "2026-11-29T21:51:32.606Z"
     },
     {
       "level": "info",
@@ -1299,7 +1344,7 @@
       "sourceId": "home-nsu-https-www-northsouth-edu",
       "url": "https://www.northsouth.edu/",
       "message": "Connecting to North South University official homepage.",
-      "at": "2026-11-29T20:53:14.265Z"
+      "at": "2026-11-29T21:51:32.617Z"
     },
     {
       "level": "info",
@@ -1308,7 +1353,7 @@
       "sourceId": "home-nsu-https-www-northsouth-edu",
       "url": "https://www.northsouth.edu/",
       "message": "NSU homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:53:17.742Z"
+      "at": "2026-11-29T21:51:39.785Z"
     },
     {
       "level": "info",
@@ -1317,7 +1362,7 @@
       "sourceId": "found-nsu-issions-northsouth-edu-undergraduate-requirement",
       "url": "https://admissions.northsouth.edu/undergraduate_requirement",
       "message": "NSU linked page is unchanged.",
-      "at": "2026-11-29T20:53:22.011Z"
+      "at": "2026-11-29T21:51:40.916Z"
     },
     {
       "level": "info",
@@ -1326,7 +1371,7 @@
       "sourceId": "home-bracu-https-www-bracu-ac-bd",
       "url": "https://www.bracu.ac.bd/",
       "message": "Connecting to BRAC University official homepage.",
-      "at": "2026-11-29T20:53:22.024Z"
+      "at": "2026-11-29T21:51:40.931Z"
     },
     {
       "level": "error",
@@ -1335,7 +1380,7 @@
       "sourceId": "home-bracu-https-www-bracu-ac-bd",
       "url": "https://www.bracu.ac.bd/",
       "message": "BRACU homepage failed: HTTP 403. A response that is not a readable document is not a successful check.",
-      "at": "2026-11-29T20:53:27.889Z"
+      "at": "2026-11-29T21:51:50.156Z"
     },
     {
       "level": "info",
@@ -1344,7 +1389,7 @@
       "sourceId": "home-iub-https-www-iub-edu-bd",
       "url": "https://www.iub.edu.bd/",
       "message": "Connecting to Independent University, Bangladesh official homepage.",
-      "at": "2026-11-29T20:53:27.902Z"
+      "at": "2026-11-29T21:51:50.167Z"
     },
     {
       "level": "error",
@@ -1353,7 +1398,7 @@
       "sourceId": "home-kmu-https-www-shmu-ac-bd",
       "url": "https://www.shmu.ac.bd/",
       "message": "KMU homepage failed: timeout. Will try again next cycle. This is not an unchanged page.",
-      "at": "2026-11-29T20:53:41.931Z"
+      "at": "2026-11-29T21:52:01.303Z"
     },
     {
       "level": "info",
@@ -1362,7 +1407,7 @@
       "sourceId": "home-aust-https-www-aust-edu",
       "url": "https://www.aust.edu/",
       "message": "Connecting to Ahsanullah University of Science and Technology official homepage.",
-      "at": "2026-11-29T20:53:41.946Z"
+      "at": "2026-11-29T21:52:01.314Z"
     },
     {
       "level": "error",
@@ -1371,7 +1416,7 @@
       "sourceId": "home-iau-https-www-iau-edu-bd",
       "url": "https://www.iau.edu.bd/",
       "message": "IAU homepage failed: fetch failed. Will try again next cycle. This is not an unchanged page.",
-      "at": "2026-11-29T20:53:42.175Z"
+      "at": "2026-11-29T21:52:01.817Z"
     },
     {
       "level": "info",
@@ -1380,7 +1425,7 @@
       "sourceId": "home-aiub-https-www-aiub-edu",
       "url": "https://www.aiub.edu/",
       "message": "Connecting to American International University-Bangladesh official homepage.",
-      "at": "2026-11-29T20:53:42.187Z"
+      "at": "2026-11-29T21:52:01.829Z"
     },
     {
       "level": "info",
@@ -1389,7 +1434,7 @@
       "sourceId": "home-aust-https-www-aust-edu",
       "url": "https://www.aust.edu/",
       "message": "AUST homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:53:42.932Z"
+      "at": "2026-11-29T21:52:02.613Z"
     },
     {
       "level": "info",
@@ -1398,7 +1443,7 @@
       "sourceId": "found-aust-us-of-undergraduate-admission-test-for-fall-2022",
       "url": "http://admission.aust.edu/syllabus-of-undergraduate-admission-test-for-fall-2022",
       "message": "AUST linked page is unchanged.",
-      "at": "2026-11-29T20:53:43.446Z"
+      "at": "2026-11-29T21:52:03.137Z"
     },
     {
       "level": "info",
@@ -1407,7 +1452,7 @@
       "sourceId": "home-aiub-https-www-aiub-edu",
       "url": "https://www.aiub.edu/",
       "message": "AIUB homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:53:44.265Z"
+      "at": "2026-11-29T21:52:03.883Z"
     },
     {
       "level": "info",
@@ -1416,7 +1461,16 @@
       "sourceId": "found-aust-https-aust-edu-sitemap-xml",
       "url": "https://aust.edu/sitemap.xml",
       "message": "AUST linked page is unchanged.",
-      "at": "2026-11-29T20:53:44.416Z"
+      "at": "2026-11-29T21:52:04.161Z"
+    },
+    {
+      "level": "info",
+      "type": "no_change",
+      "universityId": "aiub",
+      "sourceId": "found-aiub-exam-except-llb-b-pharm-of-spring-2026-27-slot-1",
+      "url": "https://www.aiub.edu/admission-test-written-exam-except-llb--b-pharm-of-spring-2026-27-slot-1",
+      "message": "AIUB linked page is unchanged.",
+      "at": "2026-11-29T21:52:05.129Z"
     },
     {
       "level": "info",
@@ -1425,7 +1479,7 @@
       "sourceId": "home-ewu-https-www-ewubd-edu",
       "url": "https://www.ewubd.edu/",
       "message": "Skipping EWU: last check is still inside its revisit window.",
-      "at": "2026-11-29T20:53:45.519Z"
+      "at": "2026-11-29T21:52:05.140Z"
     },
     {
       "level": "info",
@@ -1434,7 +1488,7 @@
       "sourceId": "home-uiu-https-www-uiu-ac-bd",
       "url": "https://www.uiu.ac.bd/",
       "message": "Connecting to United International University official homepage.",
-      "at": "2026-11-29T20:53:45.530Z"
+      "at": "2026-11-29T21:52:05.150Z"
     },
     {
       "level": "info",
@@ -1443,7 +1497,7 @@
       "sourceId": "found-aust-https-aust-edu-notice-3488",
       "url": "https://aust.edu/notice/3488",
       "message": "AUST linked page is unchanged.",
-      "at": "2026-11-29T20:53:45.549Z"
+      "at": "2026-11-29T21:52:05.304Z"
     },
     {
       "level": "info",
@@ -1452,7 +1506,7 @@
       "sourceId": "home-uiu-https-www-uiu-ac-bd",
       "url": "https://www.uiu.ac.bd/",
       "message": "UIU homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:53:46.558Z"
+      "at": "2026-11-29T21:52:05.938Z"
     },
     {
       "level": "info",
@@ -1461,7 +1515,7 @@
       "sourceId": "found-diu-https-daffodilvarsity-edu-bd-sitemap-xml",
       "url": "https://daffodilvarsity.edu.bd/sitemap.xml",
       "message": "DIU linked page is unchanged.",
-      "at": "2026-11-29T20:53:47.184Z"
+      "at": "2026-11-29T21:52:06.487Z"
     },
     {
       "level": "info",
@@ -1470,7 +1524,7 @@
       "sourceId": "home-uap-https-www-uap-bd-edu",
       "url": "https://www.uap-bd.edu/",
       "message": "Skipping UAP: last check is still inside its revisit window.",
-      "at": "2026-11-29T20:53:47.197Z"
+      "at": "2026-11-29T21:52:06.498Z"
     },
     {
       "level": "info",
@@ -1479,7 +1533,7 @@
       "sourceId": "home-ulab-https-ulab-edu-bd",
       "url": "https://ulab.edu.bd/",
       "message": "Connecting to University of Liberal Arts Bangladesh official homepage.",
-      "at": "2026-11-29T20:53:47.207Z"
+      "at": "2026-11-29T21:52:06.508Z"
     },
     {
       "level": "info",
@@ -1488,7 +1542,7 @@
       "sourceId": "home-ulab-https-ulab-edu-bd",
       "url": "https://ulab.edu.bd/",
       "message": "ULAB homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:53:48.074Z"
+      "at": "2026-11-29T21:52:07.133Z"
     },
     {
       "level": "info",
@@ -1497,7 +1551,7 @@
       "sourceId": "found-uiu-https-www-uiu-ac-bd-admission-admission-notice",
       "url": "https://www.uiu.ac.bd/admission/admission-notice",
       "message": "UIU linked page is unchanged.",
-      "at": "2026-11-29T20:53:48.267Z"
+      "at": "2026-11-29T21:52:07.595Z"
     },
     {
       "level": "info",
@@ -1506,7 +1560,7 @@
       "sourceId": "found-ulab-https-ulab-edu-bd-notice-board",
       "url": "https://ulab.edu.bd/notice-board",
       "message": "ULAB linked page is unchanged.",
-      "at": "2026-11-29T20:53:49.316Z"
+      "at": "2026-11-29T21:52:08.391Z"
     },
     {
       "level": "info",
@@ -1515,7 +1569,7 @@
       "sourceId": "home-iubat-https-www-iubat-edu",
       "url": "https://www.iubat.edu/",
       "message": "Skipping IUBAT: last check is still inside its revisit window.",
-      "at": "2026-11-29T20:53:49.328Z"
+      "at": "2026-11-29T21:52:08.402Z"
     },
     {
       "level": "info",
@@ -1524,7 +1578,7 @@
       "sourceId": "home-bubt-https-www-bubt-edu-bd",
       "url": "https://www.bubt.edu.bd/",
       "message": "Connecting to Bangladesh University of Business and Technology official homepage.",
-      "at": "2026-11-29T20:53:49.339Z"
+      "at": "2026-11-29T21:52:08.412Z"
     },
     {
       "level": "info",
@@ -1533,7 +1587,7 @@
       "sourceId": "found-uiu-www-uiu-ac-bd-admission-admission-test-procedure",
       "url": "https://www.uiu.ac.bd/admission/admission-test-procedure",
       "message": "UIU linked page is unchanged.",
-      "at": "2026-11-29T20:53:49.971Z"
+      "at": "2026-11-29T21:52:09.274Z"
     },
     {
       "level": "info",
@@ -1542,7 +1596,7 @@
       "sourceId": "home-bubt-https-www-bubt-edu-bd",
       "url": "https://www.bubt.edu.bd/",
       "message": "BUBT homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:53:50.980Z"
+      "at": "2026-11-29T21:52:09.996Z"
     },
     {
       "level": "info",
@@ -1551,7 +1605,7 @@
       "sourceId": "home-green-https-green-edu-bd",
       "url": "https://green.edu.bd/",
       "message": "Connecting to Green University of Bangladesh official homepage.",
-      "at": "2026-11-29T20:53:50.992Z"
+      "at": "2026-11-29T21:52:10.008Z"
     },
     {
       "level": "info",
@@ -1560,7 +1614,7 @@
       "sourceId": "found-uiu-https-www-uiu-ac-bd-sitemap-xml",
       "url": "https://www.uiu.ac.bd/sitemap.xml",
       "message": "UIU linked page is unchanged.",
-      "at": "2026-11-29T20:53:51.683Z"
+      "at": "2026-11-29T21:52:11.017Z"
     },
     {
       "level": "info",
@@ -1569,7 +1623,7 @@
       "sourceId": "home-seu-https-www-seu-edu-bd",
       "url": "https://www.seu.edu.bd/",
       "message": "Connecting to Southeast University official homepage.",
-      "at": "2026-11-29T20:53:51.696Z"
+      "at": "2026-11-29T21:52:11.028Z"
     },
     {
       "level": "info",
@@ -1578,7 +1632,7 @@
       "sourceId": "home-green-https-green-edu-bd",
       "url": "https://green.edu.bd/",
       "message": "GUB homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:53:52.161Z"
+      "at": "2026-11-29T21:52:11.230Z"
     },
     {
       "level": "error",
@@ -1587,7 +1641,7 @@
       "sourceId": "home-seu-https-www-seu-edu-bd",
       "url": "https://www.seu.edu.bd/",
       "message": "SEU homepage failed: HTTP 403. A response that is not a readable document is not a successful check.",
-      "at": "2026-11-29T20:53:52.664Z"
+      "at": "2026-11-29T21:52:11.946Z"
     },
     {
       "level": "info",
@@ -1596,7 +1650,7 @@
       "sourceId": "found-green-https-green-edu-bd-sitemap-xml",
       "url": "https://green.edu.bd/sitemap.xml",
       "message": "GUB linked page is unchanged.",
-      "at": "2026-11-29T20:53:53.299Z"
+      "at": "2026-11-29T21:52:12.372Z"
     },
     {
       "level": "info",
@@ -1605,43 +1659,16 @@
       "sourceId": "home-uits-https-www-uits-edu-bd",
       "url": "https://www.uits.edu.bd/",
       "message": "Skipping UITS: last check is still inside its revisit window.",
-      "at": "2026-11-29T20:53:53.312Z"
+      "at": "2026-11-29T21:52:12.384Z"
     },
     {
       "level": "info",
-      "type": "connect",
+      "type": "skip",
       "universityId": "puc",
       "sourceId": "home-puc-https-www-puc-ac-bd",
       "url": "https://www.puc.ac.bd/",
-      "message": "Connecting to Premier University official homepage.",
-      "at": "2026-11-29T20:53:53.322Z"
-    },
-    {
-      "level": "error",
-      "type": "fail",
-      "universityId": "iiuc",
-      "sourceId": "found-iiuc-https-www-iiuc-ac-bd-home-notice-1149",
-      "url": "https://www.iiuc.ac.bd/home/notice/1149",
-      "message": "IIUC linked page failed: HTTP 404. The registered URL looks broken.",
-      "at": "2026-11-29T20:53:53.534Z"
-    },
-    {
-      "level": "error",
-      "type": "fail",
-      "universityId": "iiuc",
-      "sourceId": "found-iiuc-https-www-iiuc-ac-bd-web-notice-1440",
-      "url": "https://www.iiuc.ac.bd/web/notice/1440",
-      "message": "IIUC linked page failed: HTTP 500. A response that is not a readable document is not a successful check.",
-      "at": "2026-11-29T20:53:54.759Z"
-    },
-    {
-      "level": "error",
-      "type": "fail",
-      "universityId": "iiuc",
-      "sourceId": "found-iiuc-https-www-iiuc-ac-bd-web-notice-1442",
-      "url": "https://www.iiuc.ac.bd/web/notice/1442",
-      "message": "IIUC linked page failed: HTTP 500. A response that is not a readable document is not a successful check.",
-      "at": "2026-11-29T20:53:55.972Z"
+      "message": "Skipping PUC: last check is still inside its revisit window.",
+      "at": "2026-11-29T21:52:12.418Z"
     },
     {
       "level": "info",
@@ -1650,16 +1677,25 @@
       "sourceId": "home-lus-https-www-lus-ac-bd",
       "url": "https://www.lus.ac.bd/",
       "message": "Connecting to Leading University official homepage.",
-      "at": "2026-11-29T20:53:55.986Z"
+      "at": "2026-11-29T21:52:12.428Z"
     },
     {
-      "level": "info",
-      "type": "no_change",
-      "universityId": "puc",
-      "sourceId": "home-puc-https-www-puc-ac-bd",
-      "url": "https://www.puc.ac.bd/",
-      "message": "PUC homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:53:56.443Z"
+      "level": "error",
+      "type": "fail",
+      "universityId": "iiuc",
+      "sourceId": "found-iiuc-https-www-iiuc-ac-bd-home-notice-1149",
+      "url": "https://www.iiuc.ac.bd/home/notice/1149",
+      "message": "IIUC linked page failed: HTTP 404. The registered URL looks broken.",
+      "at": "2026-11-29T21:52:13.005Z"
+    },
+    {
+      "level": "error",
+      "type": "fail",
+      "universityId": "iiuc",
+      "sourceId": "found-iiuc-https-www-iiuc-ac-bd-web-notice-1440",
+      "url": "https://www.iiuc.ac.bd/web/notice/1440",
+      "message": "IIUC linked page failed: HTTP 500. A response that is not a readable document is not a successful check.",
+      "at": "2026-11-29T21:52:14.311Z"
     },
     {
       "level": "error",
@@ -1668,7 +1704,16 @@
       "sourceId": "home-lus-https-www-lus-ac-bd",
       "url": "https://www.lus.ac.bd/",
       "message": "LUS homepage failed: HTTP 403. A response that is not a readable document is not a successful check.",
-      "at": "2026-11-29T20:53:58.096Z"
+      "at": "2026-11-29T21:52:14.552Z"
+    },
+    {
+      "level": "error",
+      "type": "fail",
+      "universityId": "iiuc",
+      "sourceId": "found-iiuc-https-www-iiuc-ac-bd-web-notice-1442",
+      "url": "https://www.iiuc.ac.bd/web/notice/1442",
+      "message": "IIUC linked page failed: HTTP 500. A response that is not a readable document is not a successful check.",
+      "at": "2026-11-29T21:52:15.591Z"
     },
     {
       "level": "info",
@@ -1677,106 +1722,7 @@
       "sourceId": "home-baust-https-www-baust-edu-bd",
       "url": "https://www.baust.edu.bd/",
       "message": "Connecting to Bangladesh Army University of Science and Technology official homepage.",
-      "at": "2026-11-29T20:53:58.107Z"
-    },
-    {
-      "level": "info",
-      "type": "no_change",
-      "universityId": "eastern",
-      "sourceId": "found-eastern-https-www-easternuni-edu-bd-notices",
-      "url": "https://www.easternuni.edu.bd/notices",
-      "message": "EU linked page is unchanged.",
-      "at": "2026-11-29T20:53:58.472Z"
-    },
-    {
-      "level": "info",
-      "type": "no_change",
-      "universityId": "eastern",
-      "sourceId": "found-eastern-https-www-easternuni-edu-bd-sitemap-xml",
-      "url": "https://www.easternuni.edu.bd/sitemap.xml",
-      "message": "EU linked page is unchanged.",
-      "at": "2026-11-29T20:53:59.612Z"
-    },
-    {
-      "level": "info",
-      "type": "skip",
-      "universityId": "stamford",
-      "sourceId": "home-stamford-https-www-stamforduniversity-edu-bd",
-      "url": "https://www.stamforduniversity.edu.bd/",
-      "message": "Skipping SUB: last check is still inside its revisit window.",
-      "at": "2026-11-29T20:53:59.625Z"
-    },
-    {
-      "level": "warn",
-      "type": "skip",
-      "universityId": "gst",
-      "sourceId": "missing-gst",
-      "url": null,
-      "message": "GST Cluster — General, Science and Technology has no official website on file. Skipped. Not marked unchanged.",
-      "at": "2026-11-29T20:53:59.636Z"
-    },
-    {
-      "level": "info",
-      "type": "connect",
-      "universityId": "agri",
-      "sourceId": "home-agri-https-www-sau-edu-bd",
-      "url": "https://www.sau.edu.bd/",
-      "message": "Connecting to Agricultural Cluster — nine universities official homepage.",
-      "at": "2026-11-29T20:53:59.647Z"
-    },
-    {
-      "level": "info",
-      "type": "no_change",
-      "universityId": "agri",
-      "sourceId": "home-agri-https-www-sau-edu-bd",
-      "url": "https://www.sau.edu.bd/",
-      "message": "AGRI homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:53:59.647Z"
-    },
-    {
-      "level": "info",
-      "type": "no_change",
-      "universityId": "agri",
-      "sourceId": "found-agri-https-www-sau-edu-bd-home-notice-detail-1091",
-      "url": "https://www.sau.edu.bd/home/notice-detail/1091",
-      "message": "AGRI linked page is unchanged.",
-      "at": "2026-11-29T20:53:59.647Z"
-    },
-    {
-      "level": "info",
-      "type": "no_change",
-      "universityId": "agri",
-      "sourceId": "found-agri-https-www-sau-edu-bd-home-notice-detail-1092",
-      "url": "https://www.sau.edu.bd/home/notice-detail/1092",
-      "message": "AGRI linked page is unchanged.",
-      "at": "2026-11-29T20:53:59.647Z"
-    },
-    {
-      "level": "info",
-      "type": "no_change",
-      "universityId": "agri",
-      "sourceId": "found-agri-https-www-sau-edu-bd-admission",
-      "url": "https://www.sau.edu.bd/admission",
-      "message": "AGRI linked page is unchanged.",
-      "at": "2026-11-29T20:53:59.647Z"
-    },
-    {
-      "level": "info",
-      "type": "no_change",
-      "universityId": "agri",
-      "sourceId": "found-agri-https-www-sau-edu-bd-home-notices",
-      "url": "https://www.sau.edu.bd/home/notices",
-      "message": "AGRI linked page is unchanged.",
-      "at": "2026-11-29T20:53:59.647Z"
-    },
-    {
-      "level": "info",
-      "type": "connect",
-      "universityId": "dghs",
-      "sourceId": "home-dghs-https-www-dghs-gov-bd",
-      "url": "https://www.dghs.gov.bd/",
-      "message": "Connecting to Medical and Dental Admission — DGHS official homepage.",
-      "at": "2026-11-29T20:53:59.659Z"
+      "at": "2026-11-29T21:52:15.602Z"
     },
     {
       "level": "info",
@@ -1785,7 +1731,7 @@
       "sourceId": "home-baust-https-www-baust-edu-bd",
       "url": "https://baust.edu.bd/",
       "message": "Retrieved BAUST homepage.",
-      "at": "2026-11-29T20:53:59.725Z"
+      "at": "2026-11-29T21:52:16.534Z"
     },
     {
       "level": "info",
@@ -1794,7 +1740,7 @@
       "sourceId": "home-baust-https-www-baust-edu-bd",
       "url": "https://www.baust.edu.bd/",
       "message": "No new documents on BAUST.",
-      "at": "2026-11-29T20:53:59.728Z"
+      "at": "2026-11-29T21:52:16.538Z"
     },
     {
       "level": "info",
@@ -1803,7 +1749,88 @@
       "sourceId": "found-baust-ust-edu-bd-archive-notices-admission-test-result",
       "url": "https://baust.edu.bd/archive/notices/admission-test-result",
       "message": "Opening linked page for BAUST: Admission Test Result",
-      "at": "2026-11-29T20:53:59.731Z"
+      "at": "2026-11-29T21:52:16.540Z"
+    },
+    {
+      "level": "info",
+      "type": "no_change",
+      "universityId": "eastern",
+      "sourceId": "found-eastern-https-www-easternuni-edu-bd-notices",
+      "url": "https://www.easternuni.edu.bd/notices",
+      "message": "EU linked page is unchanged.",
+      "at": "2026-11-29T21:52:16.563Z"
+    },
+    {
+      "level": "info",
+      "type": "skip",
+      "universityId": "stamford",
+      "sourceId": "home-stamford-https-www-stamforduniversity-edu-bd",
+      "url": "https://www.stamforduniversity.edu.bd/",
+      "message": "Skipping SUB: last check is still inside its revisit window.",
+      "at": "2026-11-29T21:52:16.573Z"
+    },
+    {
+      "level": "warn",
+      "type": "skip",
+      "universityId": "gst",
+      "sourceId": "missing-gst",
+      "url": null,
+      "message": "GST Cluster — General, Science and Technology has no official website on file. Skipped. Not marked unchanged.",
+      "at": "2026-11-29T21:52:16.582Z"
+    },
+    {
+      "level": "info",
+      "type": "connect",
+      "universityId": "agri",
+      "sourceId": "home-agri-https-www-sau-edu-bd",
+      "url": "https://www.sau.edu.bd/",
+      "message": "Connecting to Agricultural Cluster — nine universities official homepage.",
+      "at": "2026-11-29T21:52:16.592Z"
+    },
+    {
+      "level": "info",
+      "type": "no_change",
+      "universityId": "agri",
+      "sourceId": "home-agri-https-www-sau-edu-bd",
+      "url": "https://www.sau.edu.bd/",
+      "message": "AGRI homepage matches the stored link fingerprint.",
+      "at": "2026-11-29T21:52:16.592Z"
+    },
+    {
+      "level": "info",
+      "type": "no_change",
+      "universityId": "agri",
+      "sourceId": "found-agri-https-www-sau-edu-bd-home-notice-detail-1091",
+      "url": "https://www.sau.edu.bd/home/notice-detail/1091",
+      "message": "AGRI linked page is unchanged.",
+      "at": "2026-11-29T21:52:16.592Z"
+    },
+    {
+      "level": "info",
+      "type": "no_change",
+      "universityId": "agri",
+      "sourceId": "found-agri-https-www-sau-edu-bd-home-notice-detail-1092",
+      "url": "https://www.sau.edu.bd/home/notice-detail/1092",
+      "message": "AGRI linked page is unchanged.",
+      "at": "2026-11-29T21:52:16.592Z"
+    },
+    {
+      "level": "info",
+      "type": "no_change",
+      "universityId": "agri",
+      "sourceId": "found-agri-https-www-sau-edu-bd-admission",
+      "url": "https://www.sau.edu.bd/admission",
+      "message": "AGRI linked page is unchanged.",
+      "at": "2026-11-29T21:52:16.592Z"
+    },
+    {
+      "level": "info",
+      "type": "no_change",
+      "universityId": "agri",
+      "sourceId": "found-agri-https-www-sau-edu-bd-home-notices",
+      "url": "https://www.sau.edu.bd/home/notices",
+      "message": "AGRI linked page is unchanged.",
+      "at": "2026-11-29T21:52:16.592Z"
     },
     {
       "level": "info",
@@ -1812,16 +1839,16 @@
       "sourceId": "found-baust-edu-bd-archive-notices-category-admission-notice",
       "url": "https://baust.edu.bd/archive/notices?category=admission-notice",
       "message": "Opening linked page for BAUST: Admission Notice",
-      "at": "2026-11-29T20:54:00.000Z"
+      "at": "2026-11-29T21:52:16.780Z"
     },
     {
-      "level": "info",
-      "type": "no_change",
-      "universityId": "dghs",
-      "sourceId": "home-dghs-https-www-dghs-gov-bd",
-      "url": "https://www.dghs.gov.bd/",
-      "message": "DGHS homepage matches the stored link fingerprint.",
-      "at": "2026-11-29T20:54:01.999Z"
+      "level": "error",
+      "type": "fail",
+      "universityId": "nu",
+      "sourceId": "home-nu-https-www-nu-edu-bd",
+      "url": "https://www.nu.edu.bd/",
+      "message": "NU homepage failed: fetch failed. Will try again next cycle. This is not an unchanged page.",
+      "at": "2026-11-29T21:52:18.059Z"
     },
     {
       "level": "error",
@@ -1830,16 +1857,7 @@
       "sourceId": "found-dghs-https-csc-dghs-gov-bd-acr-notices",
       "url": "https://csc.dghs.gov.bd/acr/notices",
       "message": "DGHS linked page failed: HTTP 403. A response that is not a readable document is not a successful check.",
-      "at": "2026-11-29T20:54:03.569Z"
-    },
-    {
-      "level": "error",
-      "type": "fail",
-      "universityId": "nu",
-      "sourceId": "home-nu-https-www-nu-edu-bd",
-      "url": "https://www.nu.edu.bd/",
-      "message": "NU homepage failed: timeout. Will try again next cycle. This is not an unchanged page.",
-      "at": "2026-11-29T20:54:08.244Z"
+      "at": "2026-11-29T21:52:18.211Z"
     },
     {
       "level": "error",
@@ -1848,7 +1866,7 @@
       "sourceId": "home-iub-https-www-iub-edu-bd",
       "url": "https://www.iub.edu.bd/",
       "message": "IUB homepage failed: timeout. Will try again next cycle. This is not an unchanged page.",
-      "at": "2026-11-29T20:54:32.408Z"
+      "at": "2026-11-29T21:52:54.670Z"
     },
     {
       "level": "info",
@@ -1857,7 +1875,7 @@
       "sourceId": null,
       "url": null,
       "message": "Discovery cycle finished. Checked 285, reached 254, failed 31. No admission date was published.",
-      "at": "2026-11-29T20:54:32.421Z"
+      "at": "2026-11-29T21:52:54.681Z"
     }
   ],
   "sources": [
@@ -1873,9 +1891,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:51:47.777Z",
+      "lastSuccessAt": "2026-11-29T21:50:01.296Z",
       "lastFailureAt": "2026-11-09T06:55:02.759Z",
-      "lastCheckedAt": "2026-11-29T20:51:47.777Z",
+      "lastCheckedAt": "2026-11-29T21:50:01.296Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -1885,7 +1903,7 @@
       "contentHash": "links:43a56444a488808b",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -1927,9 +1945,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:51:48.322Z",
+      "lastSuccessAt": "2026-11-29T21:50:29.993Z",
       "lastFailureAt": "2026-11-17T22:11:32.374Z",
-      "lastCheckedAt": "2026-11-29T20:51:48.322Z",
+      "lastCheckedAt": "2026-11-29T21:50:29.993Z",
       "lastDiscoveredDocument": "https://cu.ac.bd/wp-content/uploads/2026/11/Notice_Academic_29.11.26.pdf",
       "documentsFound": 100,
       "reachability": "no_change",
@@ -1939,7 +1957,7 @@
       "contentHash": "links:2fe49a0cc19c9081",
       "error": null,
       "note": "The server reported the page unchanged (304). Links were not re-read.",
-      "unchangedStreak": 4,
+      "unchangedStreak": 5,
       "lastNewDocumentAt": "2026-11-29T08:37:16.662Z"
     },
     {
@@ -1954,9 +1972,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:51:47.109Z",
+      "lastSuccessAt": "2026-11-29T21:50:00.501Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:51:47.109Z",
+      "lastCheckedAt": "2026-11-29T21:50:00.501Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -1966,7 +1984,7 @@
       "contentHash": "links:a967fecf9f4f5557",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 3,
+      "unchangedStreak": 4,
       "lastNewDocumentAt": null
     },
     {
@@ -1981,9 +1999,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:51:50.276Z",
+      "lastSuccessAt": "2026-11-29T21:50:02.756Z",
       "lastFailureAt": "2026-11-09T00:44:54.283Z",
-      "lastCheckedAt": "2026-11-29T20:51:50.276Z",
+      "lastCheckedAt": "2026-11-29T21:50:02.756Z",
       "lastDiscoveredDocument": "https://www.iu.ac.bd/public/images/notice/fe64e468ab878e864a4ce96ff3d00a4d.pdf",
       "documentsFound": 7,
       "reachability": "no_change",
@@ -1993,7 +2011,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": "2026-11-17T13:06:39.814Z"
     },
     {
@@ -2009,8 +2027,8 @@
       "extraction": "html-links",
       "origin": "seed",
       "lastSuccessAt": null,
-      "lastFailureAt": "2026-11-29T20:51:51.039Z",
-      "lastCheckedAt": "2026-11-29T20:51:51.039Z",
+      "lastFailureAt": "2026-11-29T21:50:03.604Z",
+      "lastCheckedAt": "2026-11-29T21:50:03.604Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "unreachable",
@@ -2035,9 +2053,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:51:54.045Z",
+      "lastSuccessAt": "2026-11-29T21:50:06.243Z",
       "lastFailureAt": "2026-11-25T12:35:56.155Z",
-      "lastCheckedAt": "2026-11-29T20:51:54.045Z",
+      "lastCheckedAt": "2026-11-29T21:50:06.243Z",
       "lastDiscoveredDocument": "https://jnu.ac.bd/assets/notice/ce093b46b5d7cc6abf47b653313ce01d.pdf",
       "documentsFound": 14,
       "reachability": "no_change",
@@ -2047,7 +2065,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": "2026-11-25T08:50:24.199Z"
     },
     {
@@ -2062,9 +2080,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:51:54.186Z",
+      "lastSuccessAt": "2026-11-29T21:50:07.379Z",
       "lastFailureAt": "2026-11-09T00:44:56.241Z",
-      "lastCheckedAt": "2026-11-29T20:51:54.186Z",
+      "lastCheckedAt": "2026-11-29T21:50:07.379Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -2074,7 +2092,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -2089,9 +2107,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:51:57.816Z",
+      "lastSuccessAt": "2026-11-29T21:50:10.933Z",
       "lastFailureAt": "2026-11-09T00:45:01.816Z",
-      "lastCheckedAt": "2026-11-29T20:51:57.816Z",
+      "lastCheckedAt": "2026-11-29T21:50:10.933Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -2101,7 +2119,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -2116,9 +2134,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:51:58.114Z",
+      "lastSuccessAt": "2026-11-29T21:50:11.425Z",
       "lastFailureAt": "2026-11-09T00:45:26.098Z",
-      "lastCheckedAt": "2026-11-29T20:51:58.114Z",
+      "lastCheckedAt": "2026-11-29T21:50:11.425Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -2128,7 +2146,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -2143,9 +2161,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:52:00.036Z",
+      "lastSuccessAt": "2026-11-29T21:50:13.423Z",
       "lastFailureAt": "2026-11-24T13:57:33.177Z",
-      "lastCheckedAt": "2026-11-29T20:52:00.036Z",
+      "lastCheckedAt": "2026-11-29T21:50:13.423Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -2155,7 +2173,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -2170,9 +2188,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:51:59.814Z",
+      "lastSuccessAt": "2026-11-29T21:50:13.828Z",
       "lastFailureAt": "2026-11-09T00:45:28.163Z",
-      "lastCheckedAt": "2026-11-29T20:51:59.814Z",
+      "lastCheckedAt": "2026-11-29T21:50:13.828Z",
       "lastDiscoveredDocument": "https://www.rub.ac.bd/assets/files/notices/281_2018.pdf",
       "documentsFound": 4,
       "reachability": "no_change",
@@ -2182,7 +2200,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": "2026-11-08T12:57:49.304Z"
     },
     {
@@ -2197,9 +2215,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:52:00.178Z",
+      "lastSuccessAt": "2026-11-29T21:50:15.004Z",
       "lastFailureAt": "2026-11-09T00:45:33.629Z",
-      "lastCheckedAt": "2026-11-29T20:52:00.178Z",
+      "lastCheckedAt": "2026-11-29T21:50:15.004Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -2209,7 +2227,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -2225,8 +2243,8 @@
       "extraction": "html-links",
       "origin": "seed",
       "lastSuccessAt": null,
-      "lastFailureAt": "2026-11-29T20:53:00.382Z",
-      "lastCheckedAt": "2026-11-29T20:53:00.382Z",
+      "lastFailureAt": "2026-11-29T21:51:16.051Z",
+      "lastCheckedAt": "2026-11-29T21:51:16.051Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "retry_scheduled",
@@ -2234,8 +2252,8 @@
       "etag": null,
       "lastModified": null,
       "contentHash": null,
-      "error": "fetch failed",
-      "note": "fetch failed. Will try again next cycle. This is not an unchanged page.",
+      "error": "timeout",
+      "note": "timeout. Will try again next cycle. This is not an unchanged page.",
       "unchangedStreak": 0,
       "lastNewDocumentAt": null
     },
@@ -2441,8 +2459,8 @@
       "extraction": "html-links",
       "origin": "seed",
       "lastSuccessAt": null,
-      "lastFailureAt": "2026-11-29T20:52:09.929Z",
-      "lastCheckedAt": "2026-11-29T20:52:09.929Z",
+      "lastFailureAt": "2026-11-29T21:50:24.708Z",
+      "lastCheckedAt": "2026-11-29T21:50:24.708Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "retry_scheduled",
@@ -2467,9 +2485,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:52:03.901Z",
+      "lastSuccessAt": "2026-11-29T21:50:19.233Z",
       "lastFailureAt": "2026-11-24T23:32:44.133Z",
-      "lastCheckedAt": "2026-11-29T20:52:03.901Z",
+      "lastCheckedAt": "2026-11-29T21:50:19.233Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -2479,7 +2497,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -2494,9 +2512,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:52:04.163Z",
+      "lastSuccessAt": "2026-11-29T21:50:24.910Z",
       "lastFailureAt": "2026-11-09T00:46:31.788Z",
-      "lastCheckedAt": "2026-11-29T20:52:04.163Z",
+      "lastCheckedAt": "2026-11-29T21:50:24.910Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -2506,7 +2524,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -2522,8 +2540,8 @@
       "extraction": "html-links",
       "origin": "seed",
       "lastSuccessAt": "2026-11-25T08:51:18.824Z",
-      "lastFailureAt": "2026-11-29T20:52:09.497Z",
-      "lastCheckedAt": "2026-11-29T20:52:09.497Z",
+      "lastFailureAt": "2026-11-29T21:50:27.023Z",
+      "lastCheckedAt": "2026-11-29T21:50:27.023Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "unreachable",
@@ -2576,8 +2594,8 @@
       "extraction": "html-links",
       "origin": "seed",
       "lastSuccessAt": null,
-      "lastFailureAt": "2026-11-29T20:52:19.163Z",
-      "lastCheckedAt": "2026-11-29T20:52:19.163Z",
+      "lastFailureAt": "2026-11-29T21:50:37.081Z",
+      "lastCheckedAt": "2026-11-29T21:50:37.081Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "retry_scheduled",
@@ -2602,9 +2620,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:52:10.450Z",
+      "lastSuccessAt": "2026-11-29T21:50:29.295Z",
       "lastFailureAt": "2026-11-09T07:52:58.535Z",
-      "lastCheckedAt": "2026-11-29T20:52:10.450Z",
+      "lastCheckedAt": "2026-11-29T21:50:29.295Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -2614,7 +2632,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -2710,9 +2728,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:52:14.599Z",
+      "lastSuccessAt": "2026-11-29T21:50:34.682Z",
       "lastFailureAt": "2026-11-27T22:18:53.920Z",
-      "lastCheckedAt": "2026-11-29T20:52:14.599Z",
+      "lastCheckedAt": "2026-11-29T21:50:34.682Z",
       "lastDiscoveredDocument": "https://gstu.edu.bd/dev/sidebar_items/uploaded_files/notices/Masters%20Admission%202024-2025%20Website2.pdf",
       "documentsFound": 1,
       "reachability": "no_change",
@@ -2722,7 +2740,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": "2026-11-26T12:51:08.011Z"
     },
     {
@@ -2738,8 +2756,8 @@
       "extraction": "html-links",
       "origin": "seed",
       "lastSuccessAt": null,
-      "lastFailureAt": "2026-11-29T20:52:19.865Z",
-      "lastCheckedAt": "2026-11-29T20:52:19.865Z",
+      "lastFailureAt": "2026-11-29T21:50:40.117Z",
+      "lastCheckedAt": "2026-11-29T21:50:40.117Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "retry_scheduled",
@@ -2953,9 +2971,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:52:22.597Z",
+      "lastSuccessAt": "2026-11-29T21:50:43.386Z",
       "lastFailureAt": "2026-11-29T12:30:15.546Z",
-      "lastCheckedAt": "2026-11-29T20:52:22.597Z",
+      "lastCheckedAt": "2026-11-29T21:50:43.386Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -2965,7 +2983,7 @@
       "contentHash": "links:c4f226e8464c3e1d",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -2980,9 +2998,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:52:20.776Z",
+      "lastSuccessAt": "2026-11-29T21:50:41.921Z",
       "lastFailureAt": "2026-11-19T02:51:03.635Z",
-      "lastCheckedAt": "2026-11-29T20:52:20.776Z",
+      "lastCheckedAt": "2026-11-29T21:50:41.921Z",
       "lastDiscoveredDocument": "https://gau.edu.bd/wp-content/uploads/2015/08/Graduate-Scholarship_HEAT_SSC_MS_Nov26.pdf",
       "documentsFound": 2,
       "reachability": "no_change",
@@ -2992,7 +3010,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": "2026-11-12T08:52:06.013Z"
     },
     {
@@ -3007,9 +3025,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:52:21.531Z",
+      "lastSuccessAt": "2026-11-29T21:50:42.826Z",
       "lastFailureAt": "2026-11-09T00:49:12.617Z",
-      "lastCheckedAt": "2026-11-29T20:52:21.531Z",
+      "lastCheckedAt": "2026-11-29T21:50:42.826Z",
       "lastDiscoveredDocument": "https://www.sau.edu.bd/uploads/pdf/notice/2026-11-17_6afc210df3f11.pdf",
       "documentsFound": 3,
       "reachability": "no_change",
@@ -3019,7 +3037,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": "2026-11-17T13:07:11.855Z"
     },
     {
@@ -3062,8 +3080,8 @@
       "extraction": "html-links",
       "origin": "seed",
       "lastSuccessAt": null,
-      "lastFailureAt": "2026-11-29T20:52:32.977Z",
-      "lastCheckedAt": "2026-11-29T20:52:32.977Z",
+      "lastFailureAt": "2026-11-29T21:50:54.800Z",
+      "lastCheckedAt": "2026-11-29T21:50:54.800Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "retry_scheduled",
@@ -3088,9 +3106,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:52:26.489Z",
+      "lastSuccessAt": "2026-11-29T21:50:47.517Z",
       "lastFailureAt": "2026-11-24T05:54:56.534Z",
-      "lastCheckedAt": "2026-11-29T20:52:26.489Z",
+      "lastCheckedAt": "2026-11-29T21:50:47.517Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -3100,7 +3118,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -3116,8 +3134,8 @@
       "extraction": "html-links",
       "origin": "seed",
       "lastSuccessAt": "2026-11-25T05:39:41.413Z",
-      "lastFailureAt": "2026-11-29T20:52:29.106Z",
-      "lastCheckedAt": "2026-11-29T20:52:29.106Z",
+      "lastFailureAt": "2026-11-29T21:50:50.125Z",
+      "lastCheckedAt": "2026-11-29T21:50:50.125Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "unreachable",
@@ -3170,8 +3188,8 @@
       "extraction": "html-links",
       "origin": "seed",
       "lastSuccessAt": null,
-      "lastFailureAt": "2026-11-29T20:52:36.512Z",
-      "lastCheckedAt": "2026-11-29T20:52:36.512Z",
+      "lastFailureAt": "2026-11-29T21:50:56.083Z",
+      "lastCheckedAt": "2026-11-29T21:50:56.083Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "retry_scheduled",
@@ -3196,9 +3214,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:52:30.639Z",
+      "lastSuccessAt": "2026-11-29T21:50:51.822Z",
       "lastFailureAt": "2026-11-08T15:20:51.004Z",
-      "lastCheckedAt": "2026-11-29T20:52:30.639Z",
+      "lastCheckedAt": "2026-11-29T21:50:51.822Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -3208,7 +3226,7 @@
       "contentHash": "links:0431c8f6b6de63d1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 3,
+      "unchangedStreak": 4,
       "lastNewDocumentAt": null
     },
     {
@@ -3250,9 +3268,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:52:35.111Z",
+      "lastSuccessAt": "2026-11-29T21:50:56.557Z",
       "lastFailureAt": "2026-11-11T14:04:27.495Z",
-      "lastCheckedAt": "2026-11-29T20:52:35.111Z",
+      "lastCheckedAt": "2026-11-29T21:50:56.557Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -3262,7 +3280,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -3278,8 +3296,8 @@
       "extraction": "html-links",
       "origin": "seed",
       "lastSuccessAt": null,
-      "lastFailureAt": "2026-11-29T20:52:58.889Z",
-      "lastCheckedAt": "2026-11-29T20:52:58.889Z",
+      "lastFailureAt": "2026-11-29T21:51:08.980Z",
+      "lastCheckedAt": "2026-11-29T21:51:08.980Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "retry_scheduled",
@@ -3305,8 +3323,8 @@
       "extraction": "html-links",
       "origin": "seed",
       "lastSuccessAt": null,
-      "lastFailureAt": "2026-11-29T20:53:41.931Z",
-      "lastCheckedAt": "2026-11-29T20:53:41.931Z",
+      "lastFailureAt": "2026-11-29T21:52:01.303Z",
+      "lastCheckedAt": "2026-11-29T21:52:01.303Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "retry_scheduled",
@@ -3331,9 +3349,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:53:01.426Z",
+      "lastSuccessAt": "2026-11-29T21:51:11.414Z",
       "lastFailureAt": "2026-11-12T03:56:05.557Z",
-      "lastCheckedAt": "2026-11-29T20:53:01.426Z",
+      "lastCheckedAt": "2026-11-29T21:51:11.414Z",
       "lastDiscoveredDocument": "https://www.bup.edu.bd/public/upload/news/20261117_1794893897.pdf",
       "documentsFound": 7,
       "reachability": "no_change",
@@ -3343,7 +3361,7 @@
       "contentHash": "links:c9941e71a8c9de6c",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 31,
+      "unchangedStreak": 32,
       "lastNewDocumentAt": "2026-11-18T03:53:36.808Z"
     },
     {
@@ -3359,8 +3377,8 @@
       "extraction": "html-links",
       "origin": "seed",
       "lastSuccessAt": null,
-      "lastFailureAt": "2026-11-29T20:53:11.638Z",
-      "lastCheckedAt": "2026-11-29T20:53:11.638Z",
+      "lastFailureAt": "2026-11-29T21:51:32.179Z",
+      "lastCheckedAt": "2026-11-29T21:51:32.179Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "retry_scheduled",
@@ -3385,9 +3403,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:53:01.798Z",
+      "lastSuccessAt": "2026-11-29T21:51:18.402Z",
       "lastFailureAt": "2026-11-27T15:17:11.101Z",
-      "lastCheckedAt": "2026-11-29T20:53:01.798Z",
+      "lastCheckedAt": "2026-11-29T21:51:18.402Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -3397,7 +3415,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -3494,8 +3512,8 @@
       "extraction": "html-links",
       "origin": "seed",
       "lastSuccessAt": null,
-      "lastFailureAt": "2026-11-29T20:54:08.244Z",
-      "lastCheckedAt": "2026-11-29T20:54:08.244Z",
+      "lastFailureAt": "2026-11-29T21:52:18.059Z",
+      "lastCheckedAt": "2026-11-29T21:52:18.059Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "retry_scheduled",
@@ -3503,8 +3521,8 @@
       "etag": null,
       "lastModified": null,
       "contentHash": null,
-      "error": "timeout",
-      "note": "timeout. Will try again next cycle. This is not an unchanged page.",
+      "error": "fetch failed",
+      "note": "fetch failed. Will try again next cycle. This is not an unchanged page.",
       "unchangedStreak": 0,
       "lastNewDocumentAt": null
     },
@@ -3520,9 +3538,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:53:11.984Z",
+      "lastSuccessAt": "2026-11-29T21:51:30.319Z",
       "lastFailureAt": "2026-11-29T13:34:33.026Z",
-      "lastCheckedAt": "2026-11-29T20:53:11.984Z",
+      "lastCheckedAt": "2026-11-29T21:51:30.319Z",
       "lastDiscoveredDocument": "https://www.bou.ac.bd/upload/notice/admission/1882821690440425.pdf",
       "documentsFound": 27,
       "reachability": "no_change",
@@ -3532,7 +3550,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": "2026-11-25T10:31:19.435Z"
     },
     {
@@ -3548,8 +3566,8 @@
       "extraction": "html-links",
       "origin": "seed",
       "lastSuccessAt": null,
-      "lastFailureAt": "2026-11-29T20:53:42.175Z",
-      "lastCheckedAt": "2026-11-29T20:53:42.175Z",
+      "lastFailureAt": "2026-11-29T21:52:01.817Z",
+      "lastCheckedAt": "2026-11-29T21:52:01.817Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "retry_scheduled",
@@ -3574,9 +3592,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:53:17.742Z",
+      "lastSuccessAt": "2026-11-29T21:51:39.785Z",
       "lastFailureAt": "2026-11-29T08:39:10.572Z",
-      "lastCheckedAt": "2026-11-29T20:53:17.742Z",
+      "lastCheckedAt": "2026-11-29T21:51:39.785Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -3586,7 +3604,7 @@
       "contentHash": "links:4b204b0fc8f19bae",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 3,
+      "unchangedStreak": 4,
       "lastNewDocumentAt": null
     },
     {
@@ -3602,8 +3620,8 @@
       "extraction": "html-links",
       "origin": "seed",
       "lastSuccessAt": "2026-11-24T16:29:19.814Z",
-      "lastFailureAt": "2026-11-29T20:53:27.889Z",
-      "lastCheckedAt": "2026-11-29T20:53:27.889Z",
+      "lastFailureAt": "2026-11-29T21:51:50.156Z",
+      "lastCheckedAt": "2026-11-29T21:51:50.156Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "unreachable",
@@ -3629,8 +3647,8 @@
       "extraction": "html-links",
       "origin": "seed",
       "lastSuccessAt": null,
-      "lastFailureAt": "2026-11-29T20:54:32.408Z",
-      "lastCheckedAt": "2026-11-29T20:54:32.408Z",
+      "lastFailureAt": "2026-11-29T21:52:54.670Z",
+      "lastCheckedAt": "2026-11-29T21:52:54.670Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "retry_scheduled",
@@ -3655,9 +3673,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:53:42.932Z",
+      "lastSuccessAt": "2026-11-29T21:52:02.613Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:53:42.932Z",
+      "lastCheckedAt": "2026-11-29T21:52:02.613Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -3667,7 +3685,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -3682,9 +3700,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:53:44.265Z",
+      "lastSuccessAt": "2026-11-29T21:52:03.883Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:53:44.265Z",
+      "lastCheckedAt": "2026-11-29T21:52:03.883Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -3694,7 +3712,7 @@
       "contentHash": "links:c47471ab9677d24e",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 3,
+      "unchangedStreak": 4,
       "lastNewDocumentAt": null
     },
     {
@@ -3736,9 +3754,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:53:46.558Z",
+      "lastSuccessAt": "2026-11-29T21:52:05.938Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:53:46.558Z",
+      "lastCheckedAt": "2026-11-29T21:52:05.938Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -3748,7 +3766,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -3817,19 +3835,19 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:53:48.074Z",
+      "lastSuccessAt": "2026-11-29T21:52:07.133Z",
       "lastFailureAt": "2026-11-14T17:00:33.227Z",
-      "lastCheckedAt": "2026-11-29T20:53:48.074Z",
+      "lastCheckedAt": "2026-11-29T21:52:07.133Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
       "httpStatus": 200,
       "etag": null,
-      "lastModified": "Sun, 29 Nov 2026 20:45:46 GMT",
+      "lastModified": "Sun, 29 Nov 2026 21:45:27 GMT",
       "contentHash": "links:ecf07e8e8109679b",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 3,
+      "unchangedStreak": 4,
       "lastNewDocumentAt": null
     },
     {
@@ -3871,9 +3889,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:53:50.980Z",
+      "lastSuccessAt": "2026-11-29T21:52:09.996Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:53:50.980Z",
+      "lastCheckedAt": "2026-11-29T21:52:09.996Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -3883,7 +3901,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -3898,9 +3916,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:53:52.161Z",
+      "lastSuccessAt": "2026-11-29T21:52:11.230Z",
       "lastFailureAt": "2026-11-09T00:53:31.732Z",
-      "lastCheckedAt": "2026-11-29T20:53:52.161Z",
+      "lastCheckedAt": "2026-11-29T21:52:11.230Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -3910,7 +3928,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -3926,8 +3944,8 @@
       "extraction": "html-links",
       "origin": "seed",
       "lastSuccessAt": null,
-      "lastFailureAt": "2026-11-29T20:53:52.664Z",
-      "lastCheckedAt": "2026-11-29T20:53:52.664Z",
+      "lastFailureAt": "2026-11-29T21:52:11.946Z",
+      "lastCheckedAt": "2026-11-29T21:52:11.946Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "unreachable",
@@ -4034,8 +4052,8 @@
       "extraction": "html-links",
       "origin": "seed",
       "lastSuccessAt": null,
-      "lastFailureAt": "2026-11-29T20:53:58.096Z",
-      "lastCheckedAt": "2026-11-29T20:53:58.096Z",
+      "lastFailureAt": "2026-11-29T21:52:14.552Z",
+      "lastCheckedAt": "2026-11-29T21:52:14.552Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "unreachable",
@@ -4087,16 +4105,16 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:53:59.725Z",
+      "lastSuccessAt": "2026-11-29T21:52:16.534Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:53:59.725Z",
+      "lastCheckedAt": "2026-11-29T21:52:16.534Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "success",
       "httpStatus": 200,
       "etag": null,
       "lastModified": null,
-      "contentHash": "links:1750f49d4f3d6241",
+      "contentHash": "links:619572a37f047954",
       "error": null,
       "note": "Homepage retrieved. Reaching it does not confirm any admission date.",
       "unchangedStreak": 0,
@@ -4168,9 +4186,9 @@
       "reliability": "official",
       "extraction": "html-links",
       "origin": "seed",
-      "lastSuccessAt": "2026-11-29T20:53:59.647Z",
+      "lastSuccessAt": "2026-11-29T21:52:16.592Z",
       "lastFailureAt": "2026-11-09T00:53:19.692Z",
-      "lastCheckedAt": "2026-11-29T20:53:59.647Z",
+      "lastCheckedAt": "2026-11-29T21:52:16.592Z",
       "lastDiscoveredDocument": "https://www.sau.edu.bd/uploads/pdf/notice/2026-11-17_6afc210df3f11.pdf",
       "documentsFound": 3,
       "reachability": "no_change",
@@ -4180,7 +4198,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": "2026-11-17T13:08:47.794Z"
     },
     {
@@ -4303,9 +4321,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:53:58.472Z",
+      "lastSuccessAt": "2026-11-29T21:52:16.563Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:53:58.472Z",
+      "lastCheckedAt": "2026-11-29T21:52:16.563Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -4315,7 +4333,7 @@
       "contentHash": "links:baa04cb8727802bf",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -4439,8 +4457,8 @@
       "extraction": "html-links",
       "origin": "discovered",
       "lastSuccessAt": null,
-      "lastFailureAt": "2026-11-29T20:54:03.569Z",
-      "lastCheckedAt": "2026-11-29T20:54:03.569Z",
+      "lastFailureAt": "2026-11-29T21:52:18.211Z",
+      "lastCheckedAt": "2026-11-29T21:52:18.211Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "unreachable",
@@ -4465,19 +4483,19 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:51:49.188Z",
+      "lastSuccessAt": "2026-11-29T21:50:02.743Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:51:49.188Z",
+      "lastCheckedAt": "2026-11-29T21:50:02.743Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
-      "reachability": "success",
+      "reachability": "no_change",
       "httpStatus": 200,
       "etag": null,
       "lastModified": null,
       "contentHash": "links:a26ff04cf639ce68",
       "error": null,
-      "note": "Linked page retrieved from the official site. No admission date was published.",
-      "unchangedStreak": 0,
+      "note": "Content fingerprint matches the previous check.",
+      "unchangedStreak": 1,
       "lastNewDocumentAt": null
     },
     {
@@ -4546,19 +4564,19 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:51:50.605Z",
+      "lastSuccessAt": "2026-11-29T21:50:04.315Z",
       "lastFailureAt": "2026-11-09T07:51:59.200Z",
-      "lastCheckedAt": "2026-11-29T20:51:50.605Z",
+      "lastCheckedAt": "2026-11-29T21:50:04.315Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
-      "reachability": "success",
+      "reachability": "no_change",
       "httpStatus": 200,
       "etag": null,
       "lastModified": null,
       "contentHash": "links:0f695e574796fdef",
       "error": null,
-      "note": "Linked page retrieved from the official site. No admission date was published.",
-      "unchangedStreak": 0,
+      "note": "Content fingerprint matches the previous check.",
+      "unchangedStreak": 1,
       "lastNewDocumentAt": null
     },
     {
@@ -4816,9 +4834,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:51:55.319Z",
+      "lastSuccessAt": "2026-11-29T21:50:08.522Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:51:55.319Z",
+      "lastCheckedAt": "2026-11-29T21:50:08.522Z",
       "lastDiscoveredDocument": "https://www.cou.ac.bd/public/upload/news/20260830_1788083572.pdf",
       "documentsFound": 1,
       "reachability": "no_change",
@@ -4828,7 +4846,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -4898,8 +4916,8 @@
       "extraction": "html-links",
       "origin": "discovered",
       "lastSuccessAt": null,
-      "lastFailureAt": "2026-11-29T20:51:54.058Z",
-      "lastCheckedAt": "2026-11-29T20:51:54.058Z",
+      "lastFailureAt": "2026-11-29T21:50:30.694Z",
+      "lastCheckedAt": "2026-11-29T21:50:30.694Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "unreachable",
@@ -4951,9 +4969,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:51:56.452Z",
+      "lastSuccessAt": "2026-11-29T21:50:09.665Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:51:56.452Z",
+      "lastCheckedAt": "2026-11-29T21:50:09.665Z",
       "lastDiscoveredDocument": "https://www.cou.ac.bd/public/upload/news/20261004_1791107807.pdf",
       "documentsFound": 1,
       "reachability": "no_change",
@@ -4963,7 +4981,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -4978,9 +4996,9 @@
       "reliability": "official-linked",
       "extraction": "sitemap",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:51:54.989Z",
+      "lastSuccessAt": "2026-11-29T21:50:07.769Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:51:54.989Z",
+      "lastCheckedAt": "2026-11-29T21:50:07.769Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -4990,7 +5008,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -5060,8 +5078,8 @@
       "extraction": "sitemap",
       "origin": "discovered",
       "lastSuccessAt": null,
-      "lastFailureAt": "2026-11-29T20:51:58.169Z",
-      "lastCheckedAt": "2026-11-29T20:51:58.169Z",
+      "lastFailureAt": "2026-11-29T21:50:39.033Z",
+      "lastCheckedAt": "2026-11-29T21:50:39.033Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "source_broken",
@@ -5329,9 +5347,9 @@
       "reliability": "official-linked",
       "extraction": "feed",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:01.335Z",
+      "lastSuccessAt": "2026-11-29T21:50:16.273Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:52:01.335Z",
+      "lastCheckedAt": "2026-11-29T21:50:16.273Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -5341,7 +5359,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -5356,9 +5374,9 @@
       "reliability": "official-linked",
       "extraction": "sitemap",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:02.495Z",
+      "lastSuccessAt": "2026-11-29T21:50:17.499Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:52:02.495Z",
+      "lastCheckedAt": "2026-11-29T21:50:17.499Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -5368,7 +5386,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -5383,9 +5401,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:05.035Z",
+      "lastSuccessAt": "2026-11-29T21:50:20.375Z",
       "lastFailureAt": "2026-11-23T08:17:08.801Z",
-      "lastCheckedAt": "2026-11-29T20:52:05.035Z",
+      "lastCheckedAt": "2026-11-29T21:50:20.375Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -5395,7 +5413,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -5410,9 +5428,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:05.294Z",
+      "lastSuccessAt": "2026-11-29T21:50:26.055Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:52:05.294Z",
+      "lastCheckedAt": "2026-11-29T21:50:26.055Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -5422,7 +5440,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -5437,9 +5455,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:08.948Z",
+      "lastSuccessAt": "2026-11-29T21:50:28.037Z",
       "lastFailureAt": "2026-11-29T12:30:03.673Z",
-      "lastCheckedAt": "2026-11-29T20:52:08.948Z",
+      "lastCheckedAt": "2026-11-29T21:50:28.037Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -5449,7 +5467,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -5464,9 +5482,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:06.168Z",
+      "lastSuccessAt": "2026-11-29T21:50:21.524Z",
       "lastFailureAt": "2026-11-23T08:17:41.503Z",
-      "lastCheckedAt": "2026-11-29T20:52:06.168Z",
+      "lastCheckedAt": "2026-11-29T21:50:21.524Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -5476,7 +5494,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -5491,9 +5509,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:06.426Z",
+      "lastSuccessAt": "2026-11-29T21:50:27.197Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:52:06.426Z",
+      "lastCheckedAt": "2026-11-29T21:50:27.197Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -5503,7 +5521,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -5545,9 +5563,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:11.581Z",
+      "lastSuccessAt": "2026-11-29T21:50:30.438Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:52:11.581Z",
+      "lastCheckedAt": "2026-11-29T21:50:30.438Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -5557,7 +5575,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -5708,8 +5726,8 @@
       "extraction": "html-links",
       "origin": "discovered",
       "lastSuccessAt": null,
-      "lastFailureAt": "2026-11-29T20:52:17.831Z",
-      "lastCheckedAt": "2026-11-29T20:52:17.831Z",
+      "lastFailureAt": "2026-11-29T21:50:40.681Z",
+      "lastCheckedAt": "2026-11-29T21:50:40.681Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "retry_scheduled",
@@ -5735,8 +5753,8 @@
       "extraction": "html-links",
       "origin": "discovered",
       "lastSuccessAt": null,
-      "lastFailureAt": "2026-11-29T20:52:14.613Z",
-      "lastCheckedAt": "2026-11-29T20:52:14.613Z",
+      "lastFailureAt": "2026-11-29T21:50:32.944Z",
+      "lastCheckedAt": "2026-11-29T21:50:32.944Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "source_broken",
@@ -6004,9 +6022,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:21.957Z",
+      "lastSuccessAt": "2026-11-29T21:50:43.395Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:52:21.957Z",
+      "lastCheckedAt": "2026-11-29T21:50:43.395Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -6016,7 +6034,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -6140,8 +6158,8 @@
       "extraction": "html-links",
       "origin": "discovered",
       "lastSuccessAt": "2026-11-26T01:57:18.566Z",
-      "lastFailureAt": "2026-11-29T20:52:37.108Z",
-      "lastCheckedAt": "2026-11-29T20:52:37.108Z",
+      "lastFailureAt": "2026-11-29T21:50:58.436Z",
+      "lastCheckedAt": "2026-11-29T21:50:58.436Z",
       "lastDiscoveredDocument": "https://forms.bmu.ac.bd/bmu_residency_2027/local/admission/upload/subject_list_march_2027.pdf",
       "documentsFound": 1,
       "reachability": "retry_scheduled",
@@ -6220,9 +6238,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:38.359Z",
+      "lastSuccessAt": "2026-11-29T21:50:59.748Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:52:38.359Z",
+      "lastCheckedAt": "2026-11-29T21:50:59.748Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -6232,7 +6250,7 @@
       "contentHash": "links:94fabfb6d8fd073c",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -6436,9 +6454,9 @@
       "reliability": "official-linked",
       "extraction": "sitemap",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:53:04.103Z",
+      "lastSuccessAt": "2026-11-29T21:51:19.234Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:53:04.103Z",
+      "lastCheckedAt": "2026-11-29T21:51:19.234Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -6448,7 +6466,7 @@
       "contentHash": "f90435f1d39e4937b87a45031bd7cb95d76718295818b47f37d61d6a338371f8",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -6463,9 +6481,9 @@
       "reliability": "official-linked",
       "extraction": "feed",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:36.279Z",
+      "lastSuccessAt": "2026-11-29T21:50:58.072Z",
       "lastFailureAt": "2026-11-08T12:59:22.740Z",
-      "lastCheckedAt": "2026-11-29T20:52:36.279Z",
+      "lastCheckedAt": "2026-11-29T21:50:58.072Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -6475,7 +6493,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -6490,9 +6508,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:53:05.279Z",
+      "lastSuccessAt": "2026-11-29T21:51:20.472Z",
       "lastFailureAt": "2026-11-07T17:38:17.735Z",
-      "lastCheckedAt": "2026-11-29T20:53:05.279Z",
+      "lastCheckedAt": "2026-11-29T21:51:20.472Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -6502,7 +6520,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -6517,9 +6535,9 @@
       "reliability": "official-linked",
       "extraction": "sitemap",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:37.413Z",
+      "lastSuccessAt": "2026-11-29T21:50:59.214Z",
       "lastFailureAt": "2026-11-08T12:59:34.143Z",
-      "lastCheckedAt": "2026-11-29T20:52:37.413Z",
+      "lastCheckedAt": "2026-11-29T21:50:59.214Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -6529,7 +6547,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -6544,9 +6562,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:53:06.411Z",
+      "lastSuccessAt": "2026-11-29T21:51:21.615Z",
       "lastFailureAt": "2026-11-06T19:05:23.145Z",
-      "lastCheckedAt": "2026-11-29T20:53:06.411Z",
+      "lastCheckedAt": "2026-11-29T21:51:21.615Z",
       "lastDiscoveredDocument": "https://aaub.edu.bd/public/storage/upload/notice-file/261113051613-6478Admission%20Instructions%20(Masters).pdf",
       "documentsFound": 10,
       "reachability": "no_change",
@@ -6556,7 +6574,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": "2026-11-13T07:48:44.209Z"
     },
     {
@@ -6598,19 +6616,19 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:53:13.117Z",
+      "lastSuccessAt": "2026-11-29T21:51:31.465Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:53:13.117Z",
+      "lastCheckedAt": "2026-11-29T21:51:31.465Z",
       "lastDiscoveredDocument": "https://www.bou.ac.bd/upload/notice/flashnews/1882728692232473.pdf",
       "documentsFound": 6,
-      "reachability": "success",
+      "reachability": "no_change",
       "httpStatus": 200,
       "etag": null,
       "lastModified": null,
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
-      "note": "Linked page retrieved from the official site. No admission date was published.",
-      "unchangedStreak": 0,
+      "note": "Content fingerprint matches the previous check.",
+      "unchangedStreak": 1,
       "lastNewDocumentAt": "2026-11-24T13:58:31.728Z"
     },
     {
@@ -6625,19 +6643,19 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:53:14.252Z",
+      "lastSuccessAt": "2026-11-29T21:51:32.606Z",
       "lastFailureAt": "2026-11-10T02:00:50.486Z",
-      "lastCheckedAt": "2026-11-29T20:53:14.252Z",
+      "lastCheckedAt": "2026-11-29T21:51:32.606Z",
       "lastDiscoveredDocument": "https://osapsnew.bou.ac.bd/public/storage/programs/52/b_sc_in_cse_circular_12th_batch_261_term__1795754395214.pdf",
       "documentsFound": 6,
-      "reachability": "success",
+      "reachability": "no_change",
       "httpStatus": 200,
       "etag": null,
       "lastModified": null,
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
-      "note": "Linked page retrieved from the official site. No admission date was published.",
-      "unchangedStreak": 0,
+      "note": "Content fingerprint matches the previous check.",
+      "unchangedStreak": 1,
       "lastNewDocumentAt": "2026-11-27T08:07:52.431Z"
     },
     {
@@ -6706,9 +6724,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:53:43.446Z",
+      "lastSuccessAt": "2026-11-29T21:52:03.137Z",
       "lastFailureAt": "2026-11-29T08:39:18.577Z",
-      "lastCheckedAt": "2026-11-29T20:53:43.446Z",
+      "lastCheckedAt": "2026-11-29T21:52:03.137Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -6718,7 +6736,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -6841,9 +6859,9 @@
       "reliability": "official-linked",
       "extraction": "sitemap",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:53:44.416Z",
+      "lastSuccessAt": "2026-11-29T21:52:04.161Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:53:44.416Z",
+      "lastCheckedAt": "2026-11-29T21:52:04.161Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -6853,7 +6871,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -6868,9 +6886,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:53:48.267Z",
+      "lastSuccessAt": "2026-11-29T21:52:07.595Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:53:48.267Z",
+      "lastCheckedAt": "2026-11-29T21:52:07.595Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -6880,7 +6898,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -6922,9 +6940,9 @@
       "reliability": "official-linked",
       "extraction": "sitemap",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:53:47.184Z",
+      "lastSuccessAt": "2026-11-29T21:52:06.487Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:53:47.184Z",
+      "lastCheckedAt": "2026-11-29T21:52:06.487Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -6934,7 +6952,7 @@
       "contentHash": "6488a8c7c8e8b08000563810cddceab79a81c8972c93145ef7f20c9d1b546a0f",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -7003,9 +7021,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:53:49.971Z",
+      "lastSuccessAt": "2026-11-29T21:52:09.274Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:53:49.971Z",
+      "lastCheckedAt": "2026-11-29T21:52:09.274Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -7015,7 +7033,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -7084,19 +7102,19 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:53:49.316Z",
+      "lastSuccessAt": "2026-11-29T21:52:08.391Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:53:49.316Z",
+      "lastCheckedAt": "2026-11-29T21:52:08.391Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
       "httpStatus": 200,
       "etag": null,
-      "lastModified": "Sun, 29 Nov 2026 20:52:38 GMT",
+      "lastModified": "Sun, 29 Nov 2026 21:52:08 GMT",
       "contentHash": "links:5b43ec323fad2c2e",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -7192,9 +7210,9 @@
       "reliability": "official-linked",
       "extraction": "sitemap",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:53:51.683Z",
+      "lastSuccessAt": "2026-11-29T21:52:11.017Z",
       "lastFailureAt": "2026-11-29T08:39:37.542Z",
-      "lastCheckedAt": "2026-11-29T20:53:51.683Z",
+      "lastCheckedAt": "2026-11-29T21:52:11.017Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -7204,7 +7222,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -7300,9 +7318,9 @@
       "reliability": "official-linked",
       "extraction": "sitemap",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:53:53.299Z",
+      "lastSuccessAt": "2026-11-29T21:52:12.372Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:53:53.299Z",
+      "lastCheckedAt": "2026-11-29T21:52:12.372Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -7312,7 +7330,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -7436,8 +7454,8 @@
       "extraction": "html-links",
       "origin": "discovered",
       "lastSuccessAt": null,
-      "lastFailureAt": "2026-11-29T20:53:53.534Z",
-      "lastCheckedAt": "2026-11-29T20:53:53.534Z",
+      "lastFailureAt": "2026-11-29T21:52:13.005Z",
+      "lastCheckedAt": "2026-11-29T21:52:13.005Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "source_broken",
@@ -7597,9 +7615,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:42.234Z",
+      "lastSuccessAt": "2026-11-29T21:51:06.581Z",
       "lastFailureAt": "2026-11-22T11:11:36.841Z",
-      "lastCheckedAt": "2026-11-29T20:52:42.234Z",
+      "lastCheckedAt": "2026-11-29T21:51:06.581Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -7609,7 +7627,7 @@
       "contentHash": "links:f518cb4a626aed7f",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -7624,19 +7642,19 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:51:52.019Z",
+      "lastSuccessAt": "2026-11-29T21:50:05.761Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:51:52.019Z",
+      "lastCheckedAt": "2026-11-29T21:50:05.761Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
-      "reachability": "success",
+      "reachability": "no_change",
       "httpStatus": 200,
       "etag": null,
       "lastModified": null,
       "contentHash": "links:6eff4d90afaf49bc",
       "error": null,
-      "note": "Linked page retrieved from the official site. No admission date was published.",
-      "unchangedStreak": 0,
+      "note": "Content fingerprint matches the previous check.",
+      "unchangedStreak": 1,
       "lastNewDocumentAt": null
     },
     {
@@ -7651,9 +7669,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:12.710Z",
+      "lastSuccessAt": "2026-11-29T21:50:31.582Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:52:12.710Z",
+      "lastCheckedAt": "2026-11-29T21:50:31.582Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -7663,7 +7681,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -7705,9 +7723,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:53:02.936Z",
+      "lastSuccessAt": "2026-11-29T21:51:19.547Z",
       "lastFailureAt": "2026-11-29T00:29:07.942Z",
-      "lastCheckedAt": "2026-11-29T20:53:02.936Z",
+      "lastCheckedAt": "2026-11-29T21:51:19.547Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -7717,7 +7735,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -7732,9 +7750,9 @@
       "reliability": "official-linked",
       "extraction": "feed",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:53:04.071Z",
+      "lastSuccessAt": "2026-11-29T21:51:20.690Z",
       "lastFailureAt": "2026-11-27T22:20:45.944Z",
-      "lastCheckedAt": "2026-11-29T20:53:04.071Z",
+      "lastCheckedAt": "2026-11-29T21:51:20.690Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -7744,7 +7762,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -7759,19 +7777,19 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:51:53.438Z",
+      "lastSuccessAt": "2026-11-29T21:50:07.211Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:51:53.438Z",
+      "lastCheckedAt": "2026-11-29T21:50:07.211Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
-      "reachability": "success",
+      "reachability": "no_change",
       "httpStatus": 200,
       "etag": null,
       "lastModified": null,
       "contentHash": "links:c9f9b77d7efb275f",
       "error": null,
-      "note": "Linked page retrieved from the official site. No admission date was published.",
-      "unchangedStreak": 0,
+      "note": "Content fingerprint matches the previous check.",
+      "unchangedStreak": 1,
       "lastNewDocumentAt": null
     },
     {
@@ -7813,16 +7831,16 @@
       "reliability": "official-linked",
       "extraction": "sitemap",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:01.036Z",
+      "lastSuccessAt": "2026-11-29T21:50:16.972Z",
       "lastFailureAt": "2026-11-27T23:35:08.507Z",
-      "lastCheckedAt": "2026-11-29T20:52:01.036Z",
+      "lastCheckedAt": "2026-11-29T21:50:16.972Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "success",
       "httpStatus": 200,
       "etag": null,
       "lastModified": null,
-      "contentHash": "bb01a3473c51a013687f9f3d2742c4a8661e2c62ded6ac55ab3f22d0a6738248",
+      "contentHash": "1f23a24f4608d2545c38cd8b25913d6d76c81576a1ae08319b89b616f84508d0",
       "error": null,
       "note": "Linked page retrieved from the official site. No admission date was published.",
       "unchangedStreak": 0,
@@ -7840,9 +7858,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:24.447Z",
+      "lastSuccessAt": "2026-11-29T21:50:45.373Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:52:24.447Z",
+      "lastCheckedAt": "2026-11-29T21:50:45.373Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -7852,7 +7870,7 @@
       "contentHash": "links:e886dbd0a504add2",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 3,
+      "unchangedStreak": 4,
       "lastNewDocumentAt": null
     },
     {
@@ -8056,9 +8074,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:22.666Z",
+      "lastSuccessAt": "2026-11-29T21:50:43.968Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:52:22.666Z",
+      "lastCheckedAt": "2026-11-29T21:50:43.968Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -8068,7 +8086,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -8083,9 +8101,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:23.805Z",
+      "lastSuccessAt": "2026-11-29T21:50:45.113Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:52:23.805Z",
+      "lastCheckedAt": "2026-11-29T21:50:45.113Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -8095,7 +8113,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -8110,9 +8128,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:53:59.647Z",
+      "lastSuccessAt": "2026-11-29T21:52:16.592Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:53:59.647Z",
+      "lastCheckedAt": "2026-11-29T21:52:16.592Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -8122,7 +8140,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -8137,9 +8155,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:53:59.647Z",
+      "lastSuccessAt": "2026-11-29T21:52:16.592Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:53:59.647Z",
+      "lastCheckedAt": "2026-11-29T21:52:16.592Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -8149,7 +8167,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -8164,19 +8182,19 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:51:54.855Z",
+      "lastSuccessAt": "2026-11-29T21:50:08.653Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:51:54.855Z",
+      "lastCheckedAt": "2026-11-29T21:50:08.653Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
-      "reachability": "success",
+      "reachability": "no_change",
       "httpStatus": 200,
       "etag": null,
       "lastModified": null,
       "contentHash": "links:e49f204bb8736def",
       "error": null,
-      "note": "Linked page retrieved from the official site. No admission date was published.",
-      "unchangedStreak": 0,
+      "note": "Content fingerprint matches the previous check.",
+      "unchangedStreak": 1,
       "lastNewDocumentAt": null
     },
     {
@@ -8191,16 +8209,16 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:54:01.160Z",
+      "lastSuccessAt": "2026-11-29T21:52:17.904Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:54:01.160Z",
+      "lastCheckedAt": "2026-11-29T21:52:17.904Z",
       "lastDiscoveredDocument": "https://baust.edu.bd/storage/notices/16030_admission-detail-of-semester-semester-2026-22rd-batch.pdf",
       "documentsFound": 8,
       "reachability": "success",
       "httpStatus": 200,
       "etag": null,
       "lastModified": null,
-      "contentHash": "links:445e1009e6c9b67a",
+      "contentHash": "links:045a7647950254be",
       "error": null,
       "note": "Linked page retrieved from the official site. No admission date was published.",
       "unchangedStreak": 0,
@@ -8218,19 +8236,19 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:51:56.268Z",
+      "lastSuccessAt": "2026-11-29T21:50:10.098Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:51:56.268Z",
+      "lastCheckedAt": "2026-11-29T21:50:10.098Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
-      "reachability": "success",
+      "reachability": "no_change",
       "httpStatus": 200,
       "etag": null,
       "lastModified": null,
       "contentHash": "links:ad6af89ad0f79ce2",
       "error": null,
-      "note": "Linked page retrieved from the official site. No admission date was published.",
-      "unchangedStreak": 0,
+      "note": "Content fingerprint matches the previous check.",
+      "unchangedStreak": 1,
       "lastNewDocumentAt": null
     },
     {
@@ -8380,19 +8398,19 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:51:57.685Z",
+      "lastSuccessAt": "2026-11-29T21:50:11.544Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:51:57.685Z",
+      "lastCheckedAt": "2026-11-29T21:50:11.544Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
-      "reachability": "success",
+      "reachability": "no_change",
       "httpStatus": 200,
       "etag": null,
       "lastModified": null,
       "contentHash": "links:abaeefe19002513d",
       "error": null,
-      "note": "Linked page retrieved from the official site. No admission date was published.",
-      "unchangedStreak": 0,
+      "note": "Content fingerprint matches the previous check.",
+      "unchangedStreak": 1,
       "lastNewDocumentAt": null
     },
     {
@@ -8596,9 +8614,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:19.596Z",
+      "lastSuccessAt": "2026-11-29T21:50:41.054Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:52:19.596Z",
+      "lastCheckedAt": "2026-11-29T21:50:41.054Z",
       "lastDiscoveredDocument": "https://www.uftb.ac.bd/uploads/topics/17955791289748.pdf",
       "documentsFound": 3,
       "reachability": "no_change",
@@ -8608,7 +8626,7 @@
       "contentHash": "links:c859d3f09bc16aac",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 3,
+      "unchangedStreak": 4,
       "lastNewDocumentAt": "2026-11-25T05:39:13.886Z"
     },
     {
@@ -8732,8 +8750,8 @@
       "extraction": "html-links",
       "origin": "discovered",
       "lastSuccessAt": null,
-      "lastFailureAt": "2026-11-29T20:53:02.687Z",
-      "lastCheckedAt": "2026-11-29T20:53:02.687Z",
+      "lastFailureAt": "2026-11-29T21:51:12.602Z",
+      "lastCheckedAt": "2026-11-29T21:51:12.602Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "source_broken",
@@ -8812,9 +8830,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:24.950Z",
+      "lastSuccessAt": "2026-11-29T21:50:46.256Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:52:24.950Z",
+      "lastCheckedAt": "2026-11-29T21:50:46.256Z",
       "lastDiscoveredDocument": "https://www.sau.edu.bd/uploads/pdf/academic/admission/2026-11-25_6b0664fc479a2.pdf",
       "documentsFound": 41,
       "reachability": "no_change",
@@ -8824,7 +8842,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": "2026-11-25T05:39:20.438Z"
     },
     {
@@ -8839,9 +8857,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:26.086Z",
+      "lastSuccessAt": "2026-11-29T21:50:47.400Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:52:26.086Z",
+      "lastCheckedAt": "2026-11-29T21:50:47.400Z",
       "lastDiscoveredDocument": "https://www.sau.edu.bd/uploads/pdf/notice/2026-07-26_6a6584019c6e5.pdf",
       "documentsFound": 33,
       "reachability": "no_change",
@@ -8851,7 +8869,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": "2026-11-19T12:11:47.008Z"
     },
     {
@@ -8866,9 +8884,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:53:05.206Z",
+      "lastSuccessAt": "2026-11-29T21:51:21.835Z",
       "lastFailureAt": "2026-11-20T10:34:05.407Z",
-      "lastCheckedAt": "2026-11-29T20:53:05.206Z",
+      "lastCheckedAt": "2026-11-29T21:51:21.835Z",
       "lastDiscoveredDocument": "https://www.butex.edu.bd/wp-content/uploads/2026/11/20261119_%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BF.pdf",
       "documentsFound": 1,
       "reachability": "no_change",
@@ -8878,7 +8896,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": "2026-11-19T12:12:37.799Z"
     },
     {
@@ -8893,9 +8911,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:53:59.647Z",
+      "lastSuccessAt": "2026-11-29T21:52:16.592Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:53:59.647Z",
+      "lastCheckedAt": "2026-11-29T21:52:16.592Z",
       "lastDiscoveredDocument": "https://www.sau.edu.bd/uploads/pdf/academic/admission/2026-11-25_6b0664fc479a2.pdf",
       "documentsFound": 41,
       "reachability": "no_change",
@@ -8905,7 +8923,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": "2026-11-25T05:40:28.757Z"
     },
     {
@@ -8920,9 +8938,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:53:59.647Z",
+      "lastSuccessAt": "2026-11-29T21:52:16.592Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:53:59.647Z",
+      "lastCheckedAt": "2026-11-29T21:52:16.592Z",
       "lastDiscoveredDocument": "https://www.sau.edu.bd/uploads/pdf/notice/2026-07-26_6a6584019c6e5.pdf",
       "documentsFound": 33,
       "reachability": "no_change",
@@ -8932,7 +8950,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": "2026-11-19T12:13:25.674Z"
     },
     {
@@ -8947,9 +8965,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:07.302Z",
+      "lastSuccessAt": "2026-11-29T21:50:22.666Z",
       "lastFailureAt": "2026-11-23T08:18:14.205Z",
-      "lastCheckedAt": "2026-11-29T20:52:07.302Z",
+      "lastCheckedAt": "2026-11-29T21:50:22.666Z",
       "lastDiscoveredDocument": "https://www.ruet.ac.bd/public/storage/notices/list-of-eligible-candidates-for-the-admission-test-of-phd-msc-m-engineering-pgd-programs-for-the-fall-semester-2026-at-iict.pdf",
       "documentsFound": 1,
       "reachability": "no_change",
@@ -8959,7 +8977,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": "2026-11-20T02:38:16.152Z"
     },
     {
@@ -8974,9 +8992,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:08.014Z",
+      "lastSuccessAt": "2026-11-29T21:50:23.669Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:52:08.014Z",
+      "lastCheckedAt": "2026-11-29T21:50:23.669Z",
       "lastDiscoveredDocument": "https://admission.ruet.ac.bd/notices/eligible-ls/Preli-Eligible-List__Shift-3.pdf",
       "documentsFound": 6,
       "reachability": "no_change",
@@ -8986,7 +9004,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": "2026-11-20T02:38:17.641Z"
     },
     {
@@ -9028,9 +9046,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:53:45.549Z",
+      "lastSuccessAt": "2026-11-29T21:52:05.304Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:53:45.549Z",
+      "lastCheckedAt": "2026-11-29T21:52:05.304Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -9040,7 +9058,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -9244,9 +9262,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:49.866Z",
+      "lastSuccessAt": "2026-11-29T21:51:10.586Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:52:49.866Z",
+      "lastCheckedAt": "2026-11-29T21:51:10.586Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -9256,7 +9274,7 @@
       "contentHash": "links:e049afaa4083ccc5",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 2,
+      "unchangedStreak": 3,
       "lastNewDocumentAt": null
     },
     {
@@ -9271,9 +9289,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:51:50.101Z",
+      "lastSuccessAt": "2026-11-29T21:50:02.900Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:51:50.101Z",
+      "lastCheckedAt": "2026-11-29T21:50:02.900Z",
       "lastDiscoveredDocument": "https://www.ru.ac.bd/wp-content/uploads/2026/11/pgdad.pdf",
       "documentsFound": 1,
       "reachability": "no_change",
@@ -9283,7 +9301,7 @@
       "contentHash": "links:6f19fb4590ec0496",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 51,
+      "unchangedStreak": 52,
       "lastNewDocumentAt": "2026-11-23T08:16:25.091Z"
     },
     {
@@ -9298,19 +9316,19 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:51:59.104Z",
+      "lastSuccessAt": "2026-11-29T21:50:12.994Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:51:59.104Z",
+      "lastCheckedAt": "2026-11-29T21:50:12.994Z",
       "lastDiscoveredDocument": "https://ssl.du.ac.bd/storage/private/assets/images/ckeditorFiles/d8762949-8be4-44e3-a4f5-e5e658b5fa6f.pdf",
       "documentsFound": 1,
-      "reachability": "success",
+      "reachability": "no_change",
       "httpStatus": 200,
       "etag": null,
       "lastModified": null,
       "contentHash": "links:6f9b55217fef3e14",
       "error": null,
-      "note": "Linked page retrieved from the official site. No admission date was published.",
-      "unchangedStreak": 0,
+      "note": "Content fingerprint matches the previous check.",
+      "unchangedStreak": 1,
       "lastNewDocumentAt": "2026-11-23T14:53:58.722Z"
     },
     {
@@ -9325,9 +9343,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:00.524Z",
+      "lastSuccessAt": "2026-11-29T21:50:14.441Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:52:00.524Z",
+      "lastCheckedAt": "2026-11-29T21:50:14.441Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -9337,7 +9355,7 @@
       "contentHash": "links:a6d4c99a7ceb424e",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -9433,19 +9451,19 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:53:45.503Z",
+      "lastSuccessAt": "2026-11-29T21:52:05.129Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:53:45.503Z",
+      "lastCheckedAt": "2026-11-29T21:52:05.129Z",
       "lastDiscoveredDocument": "https://www.aiub.edu/Files/Uploads/student_seat_plan-25112026.pdf",
       "documentsFound": 3,
-      "reachability": "success",
+      "reachability": "no_change",
       "httpStatus": 200,
       "etag": null,
       "lastModified": null,
       "contentHash": "links:89b52fba602e140b",
       "error": null,
-      "note": "Linked page retrieved from the official site. No admission date was published.",
-      "unchangedStreak": 0,
+      "note": "Content fingerprint matches the previous check.",
+      "unchangedStreak": 1,
       "lastNewDocumentAt": "2026-11-25T17:36:35.672Z"
     },
     {
@@ -9460,9 +9478,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:52.599Z",
+      "lastSuccessAt": "2026-11-29T21:51:17.748Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:52:52.599Z",
+      "lastCheckedAt": "2026-11-29T21:51:17.748Z",
       "lastDiscoveredDocument": "https://www.bmu.ac.bd/storage/files/b4Wq6Jp2_PHD-Admission-2027-Notice.pdf",
       "documentsFound": 2,
       "reachability": "no_change",
@@ -9472,7 +9490,7 @@
       "contentHash": "links:3719b7f87e1346c3",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 4,
+      "unchangedStreak": 5,
       "lastNewDocumentAt": "2026-11-26T04:55:26.371Z"
     },
     {
@@ -9487,9 +9505,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:51:52.040Z",
+      "lastSuccessAt": "2026-11-29T21:50:04.887Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:51:52.040Z",
+      "lastCheckedAt": "2026-11-29T21:50:04.887Z",
       "lastDiscoveredDocument": "https://www.ru.ac.bd/english/wp-content/uploads/sites/71/2026/11/application_form_26-.pdf",
       "documentsFound": 2,
       "reachability": "no_change",
@@ -9499,7 +9517,7 @@
       "contentHash": "links:ff316300bbc4f4b2",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 30,
+      "unchangedStreak": 31,
       "lastNewDocumentAt": "2026-11-26T11:26:30.191Z"
     },
     {
@@ -9514,9 +9532,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:53:06.339Z",
+      "lastSuccessAt": "2026-11-29T21:51:22.979Z",
       "lastFailureAt": "2026-11-27T22:20:13.240Z",
-      "lastCheckedAt": "2026-11-29T20:53:06.339Z",
+      "lastCheckedAt": "2026-11-29T21:51:22.979Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -9526,7 +9544,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -9541,9 +9559,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:52:01.942Z",
+      "lastSuccessAt": "2026-11-29T21:50:15.886Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:52:01.942Z",
+      "lastCheckedAt": "2026-11-29T21:50:15.886Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -9553,7 +9571,7 @@
       "contentHash": "links:fc14f12bf48d4d07",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -9569,8 +9587,8 @@
       "extraction": "html-links",
       "origin": "discovered",
       "lastSuccessAt": null,
-      "lastFailureAt": "2026-11-29T20:53:54.759Z",
-      "lastCheckedAt": "2026-11-29T20:53:54.759Z",
+      "lastFailureAt": "2026-11-29T21:52:14.311Z",
+      "lastCheckedAt": "2026-11-29T21:52:14.311Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "unreachable",
@@ -9596,8 +9614,8 @@
       "extraction": "html-links",
       "origin": "discovered",
       "lastSuccessAt": null,
-      "lastFailureAt": "2026-11-29T20:53:55.972Z",
-      "lastCheckedAt": "2026-11-29T20:53:55.972Z",
+      "lastFailureAt": "2026-11-29T21:52:15.591Z",
+      "lastCheckedAt": "2026-11-29T21:52:15.591Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "unreachable",
@@ -9649,9 +9667,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:51:56.127Z",
+      "lastSuccessAt": "2026-11-29T21:50:08.915Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:51:56.127Z",
+      "lastCheckedAt": "2026-11-29T21:50:08.915Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -9661,7 +9679,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -9676,9 +9694,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:51:58.951Z",
+      "lastSuccessAt": "2026-11-29T21:50:12.078Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:51:58.951Z",
+      "lastCheckedAt": "2026-11-29T21:50:12.078Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -9688,7 +9706,7 @@
       "contentHash": "links:811c9dc59e3779b1",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 1,
+      "unchangedStreak": 2,
       "lastNewDocumentAt": null
     },
     {
@@ -9703,9 +9721,9 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:53:22.011Z",
+      "lastSuccessAt": "2026-11-29T21:51:40.916Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:53:22.011Z",
+      "lastCheckedAt": "2026-11-29T21:51:40.916Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "no_change",
@@ -9715,7 +9733,7 @@
       "contentHash": "links:4d9e3c6495f6787d",
       "error": null,
       "note": "Content fingerprint matches the previous check.",
-      "unchangedStreak": 3,
+      "unchangedStreak": 4,
       "lastNewDocumentAt": null
     },
     {
@@ -9730,16 +9748,16 @@
       "reliability": "official-linked",
       "extraction": "html-links",
       "origin": "discovered",
-      "lastSuccessAt": "2026-11-29T20:53:59.996Z",
+      "lastSuccessAt": "2026-11-29T21:52:16.778Z",
       "lastFailureAt": null,
-      "lastCheckedAt": "2026-11-29T20:53:59.996Z",
+      "lastCheckedAt": "2026-11-29T21:52:16.778Z",
       "lastDiscoveredDocument": null,
       "documentsFound": 0,
       "reachability": "success",
       "httpStatus": 200,
       "etag": null,
       "lastModified": null,
-      "contentHash": "links:b329b63370068c72",
+      "contentHash": "links:c72fbab60ddf61bb",
       "error": null,
       "note": "Linked page retrieved from the official site. No admission date was published.",
       "unchangedStreak": 0,
