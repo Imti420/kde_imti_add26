@@ -1,6 +1,7 @@
 import type { Circular, Confidence } from "@/data/types";
 import { coachingExams, type CoachingExam } from "@/data/coaching";
 import { monthMatrix, shiftMonth, toIcs, weekDays } from "@/lib/calendar-ics";
+import { todayISO } from "@/lib/dates";
 import { evidenceLabel, eventsFor, type RadarEvent } from "@/lib/status";
 
 export { monthMatrix, shiftMonth, toIcs, weekDays };
@@ -119,7 +120,7 @@ export function archiveEvents(circulars: Circular[], shortNames: Map<string, str
         universityId: circular.universityId,
         circularId: circular.id,
         personal: false,
-        completed: false,
+        completed: event.day < todayISO(),
         notes: "",
         remindDays: null,
         reqLines,
