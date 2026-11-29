@@ -392,9 +392,11 @@ export const seedCirculars: Circular[] = [
       { code: "C", detail: "MIST unit C. Eligible: as defined in MIST circular (check science / engineering bars).", examDate: "2027-02-05", examTime: "10:00", centre: "Seven divisional cities" },
       { code: "A", detail: "MIST unit A. Eligible: as defined in MIST circular.", examDate: "2027-02-06", examTime: "10:00", centre: "Seven divisional cities" },
       { code: "B", detail: "MIST unit B. Eligible: as defined in MIST circular.", examDate: "2027-02-06", examTime: "15:00", centre: "Seven divisional cities" },
-      "14 Jan test day matches Engineering MT coaching calendars; formal RUET circular still not archived here.",
     ],
-    notes: ["Centres: Dhaka, Rajshahi, Rangpur, Khulna, Chattogram, Sylhet, Mymensingh."],
+    notes: [
+      "Centres: Dhaka, Rajshahi, Rangpur, Khulna, Chattogram, Sylhet, Mymensingh.",
+      "14 Jan test day matches Engineering MT coaching calendars only when a formal RUET/MIST notice says so — confirm on portal.",
+    ],
   }),
 
   C({
