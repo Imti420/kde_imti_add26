@@ -127,8 +127,9 @@ const HEAT_CLASS: Record<string, string> = {
 export function UgcNukeSuperHead() {
   const lead = SPICE_CARDS[0];
   const pins = [
-    { label: "DU", line: "Closes 28 Nov", tone: "hot" as const },
+    { label: "DU", line: "CLOSED · tests Dec", tone: "hot" as const },
     { label: "BUET", line: "Test 1 Feb 2027", tone: "sys" as const },
+    { label: "MED", line: "Apps → 3 Dec", tone: "hot" as const },
     { label: "RU", line: "Open → 30 Nov", tone: "hot" as const },
     { label: "JU", line: "Open → 15 Dec", tone: "sys" as const },
   ];
@@ -140,7 +141,7 @@ export function UgcNukeSuperHead() {
       <div className="border-b-[3px] border-ink bg-ink px-3 py-2 text-paper sm:px-5 md:px-6">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <p className="font-mono text-[10px] font-bold tracking-[0.2em] md:text-[11px]">
-            ADMISSION//26 · NEWSWIRE · 28 NOV
+            ADMISSION//26 · NEWSWIRE · 29 NOV
           </p>
           <p className="font-mono text-[10px] tracking-widest text-paper/70">CALENDAR LOCK</p>
         </div>
@@ -153,7 +154,7 @@ export function UgcNukeSuperHead() {
           <span className="text-accent">Read the board.</span>
         </h1>
         <p className="mt-3 max-w-2xl text-[14px] leading-relaxed text-ink/85 md:text-base">
-          DU closes 28 Nov 2026 (extended from 25). BUET test is 1 February 2027. RU, JU, JnU and Agri are open. This strip is the desk&apos;s current map — not a panic banner.
+          DU applications closed 28 Nov — unit tests from 5 Dec. Medical circular live: apply by 3 Dec, test 18 Dec. RU ends 30 Nov. BUET opens 1 Dec. This strip is the desk&apos;s current map — not a panic banner.
         </p>
 
         <div className="mt-5 grid grid-cols-2 gap-2 border-t-[3px] border-ink pt-4 sm:grid-cols-4">
@@ -184,7 +185,6 @@ export function UgcNukeSuperHead() {
                 OPEN CIRCULAR →
               </Link>
             ) : null}
-          </
           </div>
         ) : null}
       </div>
@@ -204,7 +204,7 @@ export function WireStrip() {
       <UgcNukeSuperHead />
       <div className="flex flex-wrap items-end justify-between gap-3 border-b border-ink px-3 py-3">
         <div>
-          <p className="font-mono text-xs tracking-widest text-accent">DESK BRIEFING · 28 NOV</p>
+          <p className="font-mono text-xs tracking-widest text-accent">DESK BRIEFING · 29 NOV</p>
           <h2 className="mt-1 font-display text-4xl font-bold uppercase leading-none">What moved</h2>
           <p className="mt-2 max-w-2xl text-sm text-mute">
             Fresh desk cards for the calendar lock — form deadlines, moved tests, and open portals. Not a scrape of random headlines.
