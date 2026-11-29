@@ -1494,13 +1494,13 @@ export const sourceManifest: SourceManifest = {
       "universityId": "dghs",
       "universityName": "Medical and Dental Admission — DGHS",
       "shortName": "DGHS",
-      "applicationOpens": "2026-11-15",
-      "applicationCloses": "2026-12-25",
+      "applicationOpens": "2026-11-25",
+      "applicationCloses": "2026-12-03",
       "examDate": "2026-12-18",
-      "admitCardOn": null,
+      "admitCardOn": "2026-12-14",
       "resultOn": null,
       "classesBegin": null,
-      "feeBdt": 1250
+      "feeBdt": 1000
     },
     {
       "circularId": "c-bup",
