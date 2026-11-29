@@ -22511,5 +22511,61 @@
     "shortName": "DU",
     "downloaded": false,
     "disposition": "new"
+  },
+  {
+    "url": "https://www.juniv.edu/discussion/18679",
+    "foundOn": "https://www.juniv.edu/",
+    "foundAt": "2026-11-29T08:37:13.387Z",
+    "title": "২০২৬–২০২৭ শিক্ষাবর্ষে প্রথম বর্ষ স্নাতক (সম্মান) শ্রেণিতে ভর্তির সংশোধিত বিজ্ঞপ্তি",
+    "kind": "page",
+    "score": 12,
+    "sameSite": true,
+    "id": "ju:https://www.juniv.edu/discussion/18679",
+    "universityId": "ju",
+    "shortName": "JU",
+    "downloaded": false,
+    "disposition": "new"
+  },
+  {
+    "url": "https://cu.ac.bd/wp-content/uploads/2026/11/Notice_Academic_29.11.26.pdf",
+    "foundOn": "https://cu.ac.bd/",
+    "foundAt": "2026-11-29T08:37:16.657Z",
+    "title": "বিস্তারিত দেখুন",
+    "kind": "pdf",
+    "score": 10,
+    "sameSite": true,
+    "id": "cu:https://cu.ac.bd/wp-content/uploads/2026/11/Notice_Academic_29.11.26.pdf",
+    "universityId": "cu",
+    "shortName": "CU",
+    "downloaded": false,
+    "disposition": "new"
+  },
+  {
+    "url": "https://jnu.ac.bd/newsite/newsdetails/139385",
+    "foundOn": "https://www.jnu.ac.bd/",
+    "foundAt": "2026-11-29T08:37:22.071Z",
+    "title": "জগন্নাথ বিশ্ববিদ্যালয়ে ২০২৬-২৭ শিক্ষাবর্ষে স্নাতক ও বিবিএ ১ম বর্ষের ভর্তির অনলাইন আবেদন কার্যক্রম উদ্বোধন",
+    "kind": "page",
+    "score": 7,
+    "sameSite": true,
+    "id": "jnu:https://jnu.ac.bd/newsite/newsdetails/139385",
+    "universityId": "jnu",
+    "shortName": "JnU",
+    "downloaded": false,
+    "disposition": "new"
+  },
+  {
+    "url": "https://www.jkkniu.edu.bd/notice/weekend-mba-admission-notice-6b0bb7d08bc38",
+    "foundOn": "https://www.jkkniu.edu.bd/",
+    "foundAt": "2026-11-29T08:37:27.073Z",
+    "title": "weekend MBA Admission Notice",
+    "kind": "page",
+    "score": 13,
+    "sameSite": true,
+    "id": "jkkniu:https://www.jkkniu.edu.bd/notice/weekend-mba-admission-notice-6b0bb7d08bc38",
+    "universityId": "jkkniu",
+    "shortName": "JKKNIU",
+    "downloaded": false,
+    "disposition": "new"
   }
 ]
