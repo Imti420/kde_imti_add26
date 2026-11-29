@@ -290,15 +290,9 @@ export const seedCirculars: Circular[] = [
     closesAt: "17:00",
     examDate: "2027-01-08",
     examTime: "09:30–12:30",
-    feeBdt: 1500,
-    pdfUrl: "https://admission.kuet.ac.bd/uploads/notices/1.UG-Admission-2026-Circular.pdf",
-    applicationOpens: "2026-11-10",
-    opensAt: "10:00",
-    applicationCloses: "2026-12-10",
-    closesAt: "17:00",
-    examDate: "2027-01-08",
     seats: 1105,
     feeBdt: 1500,
+    pdfUrl: "https://admission.kuet.ac.bd/uploads/notices/1.UG-Admission-2026-Circular.pdf",
     feeNote:
       "Centre-based: Khulna ৳1,500; Dhaka or Rajshahi ৳1,800 (plus gateway charges). Confirm exact amount and payment flow on admission.kuet.ac.bd before paying.",
     eligibility: [
