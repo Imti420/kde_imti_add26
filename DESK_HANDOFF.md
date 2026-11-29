@@ -721,3 +721,5 @@ Fix: c-sust in seedCirculars; EVIDENCE_COPY strings only; settings filters strin
 | **watch.ts** | Full 29 Nov board |
 
 Sources: Daily Star (MBBS circular 25 Nov), Dhaka Tribune (26 Nov app dates), prior DU extension wires.
+
+<!-- redeploy nudge 2026-11-29 -->
