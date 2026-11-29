@@ -225,7 +225,7 @@ export function TicketFace({
           <span className={`tk__stat tk__stat--${status}`}>{TICKET_STATUS_LABEL[status]}</span>
         </div>
         <div className="tk__abbr">{tpl.abbr}</div>
-        <div className="tk__name">{tpl.shortName || tpl.name}</div>
+        <div className="tk__name">{tpl.name}</div>
         <div className="tk__uri">~/admission/{kind}</div>
         <div className="tk__bot">
           <div>
