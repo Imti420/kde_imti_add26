@@ -1,5 +1,23 @@
 [
   {
+    "id": "19d815f8d7f9c775",
+    "headline": "HC stays 2% quota for education ministry employees' children in govt school admissions",
+    "summary": "The court also issued a rule and stayed Clause 17.5 of the Government Secondary School Student Admission Policy 2027 for six months.",
+    "sourceId": "tbs-education",
+    "sourceName": "The Business Standard — Education",
+    "sourceUrl": "https://www.tbsnews.net/bangladesh/education/hc-stays-2-quota-education-ministry-employees-children-govt-school-admissions",
+    "sourceCategory": "news",
+    "platform": "web",
+    "verification": "reported",
+    "publishedAt": "2026-11-30T11:40:00.000Z",
+    "discoveredAt": "2026-11-30T21:17:59.831Z",
+    "contentHash": "19d815f8d7f9c775dc1667404e2a79e6ae3468096612ba6ffa19cc44376a0be2",
+    "importance": "normal",
+    "origin": "crawled",
+    "classifier": "heuristic",
+    "aiModel": null
+  },
+  {
     "id": "c1867df6ccd2edb2",
     "headline": "Gopalganj HSC supplementary exams to be held in Faridpur, Madaripur",
     "summary": null,
