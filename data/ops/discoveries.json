@@ -22819,5 +22819,19 @@
     "shortName": "AIUB",
     "downloaded": false,
     "disposition": "new"
+  },
+  {
+    "url": "https://www.aiub.edu/admission-test-written-result-and-viva-schedule-of-spring-2026-27-except-llb--b-pharm-of-spring-2026-27-slot-1",
+    "foundOn": "https://www.aiub.edu/",
+    "foundAt": "2026-11-30T15:44:39.296Z",
+    "title": "30 Nov Admission Test Written Result and Viva Schedule of Spring 2026-27 (Except LL B &amp; B Pharm) of ...",
+    "kind": "page",
+    "score": 12,
+    "sameSite": true,
+    "id": "aiub:https://www.aiub.edu/admission-test-written-result-and-viva-schedule-of-spring-2026-27-except-llb--b-pharm-of-spring-2026-27-slot-1",
+    "universityId": "aiub",
+    "shortName": "AIUB",
+    "downloaded": false,
+    "disposition": "new"
   }
 ]
