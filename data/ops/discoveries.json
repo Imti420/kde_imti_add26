@@ -22623,5 +22623,61 @@
     "shortName": "BUTEX",
     "downloaded": false,
     "disposition": "new"
+  },
+  {
+    "url": "https://www.sau.edu.bd/uploads/pdf/notice/2026-11-30_6b0d0b62a084f.pdf",
+    "foundOn": "https://www.sau.edu.bd/home/notices",
+    "foundAt": "2026-11-30T07:56:25.974Z",
+    "title": "17 শিক্ষা প্রতিষ্ঠানে Doel Search Engine ব্যবহারের জন্য আবেদন। 2026-11-12 View",
+    "kind": "pdf",
+    "score": 9,
+    "sameSite": true,
+    "id": "sau:https://www.sau.edu.bd/uploads/pdf/notice/2026-11-30_6b0d0b62a084f.pdf",
+    "universityId": "sau",
+    "shortName": "SAU",
+    "downloaded": false,
+    "disposition": "new"
+  },
+  {
+    "url": "https://baust.edu.bd/archive/notices/admission-notice-winter-2027-limited-seats",
+    "foundOn": "https://baust.edu.bd/",
+    "foundAt": "2026-11-30T07:57:44.061Z",
+    "title": "Admission Notice: Winter 2027 (Limited Seats) 30/11/2026",
+    "kind": "page",
+    "score": 17,
+    "sameSite": true,
+    "id": "baust:https://baust.edu.bd/archive/notices/admission-notice-winter-2027-limited-seats",
+    "universityId": "baust",
+    "shortName": "BAUST",
+    "downloaded": false,
+    "disposition": "new"
+  },
+  {
+    "url": "https://www.sau.edu.bd/uploads/pdf/notice/2026-11-30_6b0d0b62a084f.pdf",
+    "foundOn": "https://www.sau.edu.bd/home/notices",
+    "foundAt": "2026-11-30T07:57:44.675Z",
+    "title": "17 শিক্ষা প্রতিষ্ঠানে Doel Search Engine ব্যবহারের জন্য আবেদন। 2026-11-12 View",
+    "kind": "pdf",
+    "score": 9,
+    "sameSite": true,
+    "id": "agri:https://www.sau.edu.bd/uploads/pdf/notice/2026-11-30_6b0d0b62a084f.pdf",
+    "universityId": "agri",
+    "shortName": "AGRI",
+    "downloaded": false,
+    "disposition": "new"
+  },
+  {
+    "url": "https://baust.edu.bd/archive/notices/admission-test-result-winter-2027",
+    "foundOn": "https://baust.edu.bd/",
+    "foundAt": "2026-11-30T07:57:45.138Z",
+    "title": "Admission Test Result (Winter 2027)",
+    "kind": "page",
+    "score": 16,
+    "sameSite": true,
+    "id": "baust:https://baust.edu.bd/archive/notices/admission-test-result-winter-2027",
+    "universityId": "baust",
+    "shortName": "BAUST",
+    "downloaded": false,
+    "disposition": "new"
   }
 ]
