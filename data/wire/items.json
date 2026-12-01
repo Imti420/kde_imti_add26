@@ -1,5 +1,23 @@
 [
   {
+    "id": "2db10d1e5f80c71b",
+    "headline": "ঢাকা বিশ্ববিদ্যালয়ের আইবিএতে এসিবিএ প্রোগ্রামের ২৪তম ব্যাচে ভর্তি শুরু",
+    "summary": "ঢাকা বিশ্ববিদ্যালয়ের আইবিএতে এসিবিএ প্রোগ্রামের ২৪তম ব্যাচের ভর্তি কার্যক্রম শুরু হয়েছে, যা আগামী জানুয়ারিতে ক্লাস শুরু করবে।",
+    "sourceId": "prothom-alo",
+    "sourceName": "Prothom Alo",
+    "sourceUrl": "https://www.prothomalo.com/education/admission/b9ev4x3vjb",
+    "sourceCategory": "news",
+    "platform": "web",
+    "verification": "reported",
+    "publishedAt": "2026-12-01T11:38:55.000Z",
+    "discoveredAt": "2026-12-01T12:15:09.044Z",
+    "contentHash": "2db10d1e5f80c71bb832aaf1859e0e21e9302a6e153847e85c00bbca7894c8cb",
+    "importance": "normal",
+    "origin": "crawled",
+    "classifier": "heuristic",
+    "aiModel": null
+  },
+  {
     "id": "19d815f8d7f9c775",
     "headline": "HC stays 2% quota for education ministry employees' children in govt school admissions",
     "summary": "The court also issued a rule and stayed Clause 17.5 of the Government Secondary School Student Admission Policy 2027 for six months.",
