@@ -22875,5 +22875,47 @@
     "shortName": "BUTEX",
     "downloaded": false,
     "disposition": "new"
+  },
+  {
+    "url": "https://jnu.ac.bd/assets/notice/b5a221106969ed3eb425f0c1762a0697.pdf",
+    "foundOn": "https://www.jnu.ac.bd/",
+    "foundAt": "2026-12-01T10:41:25.925Z",
+    "title": "শিক্ষা ও গবেষণা ইনস্টিটিউট (আইইআর) এর বিএড (প্রফেশনাল) এবং এমএড (প্রফেশনাল) প্রোগ্রামের ভর্তি বিজ্ঞপ্তি ও আবেদন ফরম",
+    "kind": "pdf",
+    "score": 25,
+    "sameSite": true,
+    "id": "jnu:https://jnu.ac.bd/assets/notice/b5a221106969ed3eb425f0c1762a0697.pdf",
+    "universityId": "jnu",
+    "shortName": "JnU",
+    "downloaded": false,
+    "disposition": "new"
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1883363221308031.pdf",
+    "foundOn": "https://www.bou.ac.bd/",
+    "foundAt": "2026-12-01T10:42:54.306Z",
+    "title": "এমবিএ (বাংলা মাধ্যম) প্রোগ্রামের ১২তম ব্যাচের মৌখিক পরীক্ষা ও আবেদন পত্র যাচাই-বাছাই বিজ্ঞপ্তি 2026-12-01",
+    "kind": "pdf",
+    "score": 20,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/admission/1883363221308031.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false,
+    "disposition": "new"
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1883365341632379.pdf",
+    "foundOn": "https://www.bou.ac.bd/",
+    "foundAt": "2026-12-01T10:42:54.306Z",
+    "title": "Finally Selected Applicant List for Admission of MS program (January - June 2027) 2026-12-01",
+    "kind": "pdf",
+    "score": 13,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/admission/1883365341632379.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false,
+    "disposition": "new"
   }
 ]
