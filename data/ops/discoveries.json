@@ -22861,5 +22861,19 @@
     "shortName": "BOU",
     "downloaded": false,
     "disposition": "new"
+  },
+  {
+    "url": "https://www.butex.edu.bd/eligible-candidates-of-msc-in-textile-engineering-admission-test-session-2027",
+    "foundOn": "https://www.butex.edu.bd/feed",
+    "foundAt": "2026-12-01T07:03:43.562Z",
+    "title": "Eligible Candidates of MSc in Textile Engineering Admission Test, Session 2027",
+    "kind": "page",
+    "score": 8,
+    "sameSite": true,
+    "id": "butex:https://www.butex.edu.bd/eligible-candidates-of-msc-in-textile-engineering-admission-test-session-2027",
+    "universityId": "butex",
+    "shortName": "BUTEX",
+    "downloaded": false,
+    "disposition": "new"
   }
 ]
