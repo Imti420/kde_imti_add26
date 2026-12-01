@@ -68,7 +68,7 @@
     },
     {
       "origin": "https://www.cou.ac.bd",
-      "fetchedAt": "2026-11-30T02:54:55.663Z",
+      "fetchedAt": "2026-12-01T04:57:47.209Z",
       "body": null
     },
     {
@@ -113,7 +113,7 @@
     },
     {
       "origin": "https://www.ruet.ac.bd",
-      "fetchedAt": "2026-11-29T23:58:24.352Z",
+      "fetchedAt": "2026-12-01T04:57:55.969Z",
       "body": null
     },
     {
@@ -253,7 +253,7 @@
     },
     {
       "origin": "https://www.aiub.edu",
-      "fetchedAt": "2026-11-30T00:00:10.022Z",
+      "fetchedAt": "2026-12-01T04:59:47.317Z",
       "body": null
     },
     {
@@ -268,7 +268,7 @@
     },
     {
       "origin": "https://daffodilvarsity.edu.bd",
-      "fetchedAt": "2026-11-30T00:00:15.220Z",
+      "fetchedAt": "2026-12-01T05:00:04.389Z",
       "body": "User-Agent: *\nAllow: /\nDisallow: /api/\nDisallow: /admin/\nDisallow: /private/\nDisallow: /_next/\nDisallow: /maintenance\nDisallow: /erp\nDisallow: /login\nDisallow: /register\n\nUser-Agent: Googlebot\nAllow: /\nDisallow: /api/\nDisallow: /admin/\nDisallow: /private/\nDisallow: /_next/\nDisallow: /maintenance\nDisallow: /erp\nDisallow: /login\nDisallow: /register\n\nUser-Agent: GPTBot\nAllow: /\n\nUser-Agent: ChatGPT-User\nAllow: /\n\nHost: https://daffodilvarsity.edu.bd\nSitemap: https://daffodilvarsity.edu.bd/sitemap.xml\n"
     },
     {
@@ -313,7 +313,7 @@
     },
     {
       "origin": "https://www.puc.ac.bd",
-      "fetchedAt": "2026-11-30T02:56:42.675Z",
+      "fetchedAt": "2026-12-01T05:00:14.137Z",
       "body": null
     },
     {
@@ -323,7 +323,7 @@
     },
     {
       "origin": "https://www.uftb.ac.bd",
-      "fetchedAt": "2026-11-29T23:58:43.489Z",
+      "fetchedAt": "2026-12-01T04:58:17.985Z",
       "body": "User-agent: *\nDisallow:\n\nSitemap: https://uftb.ac.bd/sitemap.xml\n"
     },
     {

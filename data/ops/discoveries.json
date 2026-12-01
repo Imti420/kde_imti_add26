@@ -22833,5 +22833,33 @@
     "shortName": "AIUB",
     "downloaded": false,
     "disposition": "new"
+  },
+  {
+    "url": "https://jnu.ac.bd/assets/notice/58f8cbf5e89d3933658e31a678f78455.pdf",
+    "foundOn": "https://www.jnu.ac.bd/",
+    "foundAt": "2026-12-01T04:57:41.772Z",
+    "title": "Admission Announcement of M.Sc. in CSE (Professional) Program, Spring-2027",
+    "kind": "pdf",
+    "score": 9,
+    "sameSite": true,
+    "id": "jnu:https://jnu.ac.bd/assets/notice/58f8cbf5e89d3933658e31a678f78455.pdf",
+    "universityId": "jnu",
+    "shortName": "JnU",
+    "downloaded": false,
+    "disposition": "new"
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1883348215253490.pdf",
+    "foundOn": "https://www.bou.ac.bd/",
+    "foundAt": "2026-12-01T04:59:14.180Z",
+    "title": "Time extension for admission of MSARL program, 271 Term (January - June 2027) 2026-12-01",
+    "kind": "pdf",
+    "score": 13,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/admission/1883348215253490.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false,
+    "disposition": "new"
   }
 ]
