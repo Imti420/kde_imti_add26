@@ -23057,5 +23057,33 @@
     "shortName": "IIUC",
     "downloaded": false,
     "disposition": "new"
+  },
+  {
+    "url": "https://neu.ac.bd/eco-notice/feed",
+    "foundOn": "https://neu.ac.bd/eco-notice/",
+    "foundAt": "2026-12-02T04:40:46.947Z",
+    "title": "RSS or Atom feed",
+    "kind": "feed",
+    "score": 4,
+    "sameSite": true,
+    "id": "neu:https://neu.ac.bd/eco-notice/feed",
+    "universityId": "neu",
+    "shortName": "NeU",
+    "downloaded": false,
+    "disposition": "new"
+  },
+  {
+    "url": "https://neu.ac.bd/eco-notice",
+    "foundOn": "https://neu.ac.bd/",
+    "foundAt": "2026-12-02T04:40:46.949Z",
+    "title": "অর্থনীতি বিভাগের ২০২০-’২১ শিক্ষাবর্ষের শিক্ষার্থীদের এমএসএস (স্নাতকোত্তর) ২০২৪-’২৫ শিক্ষাবর্ষে শিক্ষার্থী ভর্তি বিজ্ঞপ্তি",
+    "kind": "page",
+    "score": 17,
+    "sameSite": true,
+    "id": "neu:https://neu.ac.bd/eco-notice",
+    "universityId": "neu",
+    "shortName": "NeU",
+    "downloaded": false,
+    "disposition": "new"
   }
 ]
