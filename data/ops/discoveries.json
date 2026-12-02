@@ -23085,5 +23085,61 @@
     "shortName": "NeU",
     "downloaded": false,
     "disposition": "new"
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1883449793994676.pdf",
+    "foundOn": "https://www.bou.ac.bd/",
+    "foundAt": "2026-12-02T08:48:42.687Z",
+    "title": "Finally Selected Applicant List for admission of PGDMU Program (9th Batch, 2026) 2026-12-02",
+    "kind": "pdf",
+    "score": 13,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/admission/1883449793994676.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false,
+    "disposition": "new"
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1883446925926922.pdf",
+    "foundOn": "https://www.bou.ac.bd/",
+    "foundAt": "2026-12-02T08:48:42.687Z",
+    "title": "List of Preliminary Selected Applicants for Viva-Voce of Master of Disaster Management (MDM) Program (5th Batch, January-2027) 2026-12-02",
+    "kind": "pdf",
+    "score": 13,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/admission/1883446925926922.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false,
+    "disposition": "new"
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1883440184641819.pdf",
+    "foundOn": "https://www.bou.ac.bd/",
+    "foundAt": "2026-12-02T08:48:42.687Z",
+    "title": "List of Eligible Applicants for Written Admission Test of B.Sc in CSE Program, Session: 2025 - 2026 2026-12-02",
+    "kind": "pdf",
+    "score": 18,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/admission/1883440184641819.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false,
+    "disposition": "new"
+  },
+  {
+    "url": "https://www.butex.edu.bd/%e0%a6%85%e0%a6%ab%e0%a6%bf%e0%a6%b8%e0%a7%87%e0%a6%b0-%e0%a6%a8%e0%a6%a4%e0%a7%81%e0%a6%a8-%e0%a6%b8%e0%a6%ae%e0%a6%af%e0%a6%bc%e0%a6%b8%e0%a7%82%e0%a6%9a%e0%a6%bf-%e0%a6%a8%e0%a6%bf%e0%a6%b0",
+    "foundOn": "https://www.butex.edu.bd/feed",
+    "foundAt": "2026-12-02T08:49:30.355Z",
+    "title": "অফিসের নতুন সময়সূচি নির্ধারণ সংক্রান্ত বিজ্ঞপ্তি",
+    "kind": "page",
+    "score": 7,
+    "sameSite": true,
+    "id": "butex:https://www.butex.edu.bd/%e0%a6%85%e0%a6%ab%e0%a6%bf%e0%a6%b8%e0%a7%87%e0%a6%b0-%e0%a6%a8%e0%a6%a4%e0%a7%81%e0%a6%a8-%e0%a6%b8%e0%a6%ae%e0%a6%af%e0%a6%bc%e0%a6%b8%e0%a7%82%e0",
+    "universityId": "butex",
+    "shortName": "BUTEX",
+    "downloaded": false,
+    "disposition": "new"
   }
 ]
