@@ -23225,5 +23225,33 @@
     "shortName": "IIUC",
     "downloaded": false,
     "disposition": "new"
+  },
+  {
+    "url": "https://www.bmu.ac.bd/storage/files/fQkoPV4O_Seat%20Plan%20for%20Admission%20Test%20March%202027_0001.pdf",
+    "foundOn": "https://www.bmu.ac.bd/notice/2025?from=all",
+    "foundAt": "2026-12-03T05:15:30.535Z",
+    "title": "Download",
+    "kind": "pdf",
+    "score": 5,
+    "sameSite": true,
+    "id": "bmu-med:https://www.bmu.ac.bd/storage/files/fQkoPV4O_Seat%20Plan%20for%20Admission%20Test%20March%202027_0001.pdf",
+    "universityId": "bmu-med",
+    "shortName": "BMU",
+    "downloaded": false,
+    "disposition": "new"
+  },
+  {
+    "url": "https://www.bmu.ac.bd/notice/2025?from=all",
+    "foundOn": "https://www.bmu.ac.bd/",
+    "foundAt": "2026-12-03T05:15:30.537Z",
+    "title": "03 Dec 2026 Seat Plan for MD/MS Residency Program Phase-A Admission Test March 2027 (Basic Science &amp; Paraclinical Science). NEW",
+    "kind": "page",
+    "score": 12,
+    "sameSite": true,
+    "id": "bmu-med:https://www.bmu.ac.bd/notice/2025?from=all",
+    "universityId": "bmu-med",
+    "shortName": "BMU",
+    "downloaded": false,
+    "disposition": "new"
   }
 ]
