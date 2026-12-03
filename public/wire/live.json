@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T11:24:34.251Z",
+  "generatedAt": "2026-12-03T13:50:51.314Z",
   "status": "completed",
   "runner": "github-actions",
   "intervalMinutes": 55,
-  "startedAt": "2026-12-03T11:24:01.593Z",
-  "completedAt": "2026-12-03T11:24:34.251Z",
-  "durationMs": 32658,
-  "nextExpectedAt": "2026-12-03T12:19:34.251Z",
-  "note": "Wire cycle finished. 1 new headline. 1 source failed. 5 sources were not opened because automated access is not authorised. News is not a circular.",
+  "startedAt": "2026-12-03T13:50:19.679Z",
+  "completedAt": "2026-12-03T13:50:51.314Z",
+  "durationMs": 31635,
+  "nextExpectedAt": "2026-12-03T14:45:51.314Z",
+  "note": "Wire cycle finished. 0 new headlines. 1 source failed. 5 sources were not opened because automated access is not authorised. News is not a circular.",
   "counts": {
     "sources": 17,
     "attempted": 12,
@@ -17,7 +17,7 @@
     "notAuthorised": 4,
     "manualOnly": 1,
     "items": 129,
-    "newItems": 1,
+    "newItems": 0,
     "aiClassified": 0,
     "heuristicClassified": 21
   },
@@ -32,14 +32,14 @@
       "trust": "official",
       "accessMethod": "html",
       "automatedAuthorised": true,
-      "lastSuccessAt": "2026-12-03T11:24:01.593Z",
-      "lastCheckedAt": "2026-12-03T11:24:01.593Z",
-      "status": "ok",
+      "lastSuccessAt": "2026-12-03T13:50:19.679Z",
+      "lastCheckedAt": "2026-12-03T13:50:19.679Z",
+      "status": "no_change",
       "httpStatus": 200,
       "contentHash": "b34807ca3f48d8bf9a6921e79770d161f241150bf2337f34e88ad1e635ce480e",
       "itemsFound": 0,
       "error": null,
-      "note": "Official UGC homepage. Only admission-relevant links are kept. Postgraduate scholarship notices are dropped. Reached. No admission-season headline in this response."
+      "note": "Official UGC homepage. Only admission-relevant links are kept. Postgraduate scholarship notices are dropped."
     },
     {
       "id": "du-home",
@@ -51,11 +51,11 @@
       "trust": "official",
       "accessMethod": "html",
       "automatedAuthorised": true,
-      "lastSuccessAt": "2026-12-03T11:24:01.593Z",
-      "lastCheckedAt": "2026-12-03T11:24:01.593Z",
+      "lastSuccessAt": "2026-12-03T13:50:19.679Z",
+      "lastCheckedAt": "2026-12-03T13:50:19.679Z",
       "status": "ok",
       "httpStatus": 200,
-      "contentHash": "7f3c0f8dbc22bb137f44afdfea53b9073d3d6c73ac6783b9020476b36214893a",
+      "contentHash": "0a786fb6586ee88cc0f651a6931b13e18fa993709ffa1fa57e2d51342b9431e3",
       "itemsFound": 0,
       "error": null,
       "note": "Official website. Link text is kept as the headline. No date is invented. Reached. No admission-season headline in this response."
@@ -70,8 +70,8 @@
       "trust": "official",
       "accessMethod": "html",
       "automatedAuthorised": true,
-      "lastSuccessAt": "2026-12-03T11:24:01.593Z",
-      "lastCheckedAt": "2026-12-03T11:24:01.593Z",
+      "lastSuccessAt": "2026-12-03T13:50:19.679Z",
+      "lastCheckedAt": "2026-12-03T13:50:19.679Z",
       "status": "no_change",
       "httpStatus": 200,
       "contentHash": "3f3085a1abb33e2d2126d29893b5813e13daaa5c63917bafc9b5738d841757ca",
@@ -89,11 +89,11 @@
       "trust": "official",
       "accessMethod": "html",
       "automatedAuthorised": true,
-      "lastSuccessAt": "2026-12-03T11:24:01.593Z",
-      "lastCheckedAt": "2026-12-03T11:24:01.593Z",
+      "lastSuccessAt": "2026-12-03T13:50:19.679Z",
+      "lastCheckedAt": "2026-12-03T13:50:19.679Z",
       "status": "ok",
       "httpStatus": 200,
-      "contentHash": "0a13a41ba4f2f90e3eb914f547bf1a5cb80970537c75243c5827c648403a8bdf",
+      "contentHash": "3da054ca004715b1741fbac861b6eeb2a98ceb81bf3dd8403968b7731aa19b14",
       "itemsFound": 0,
       "error": null,
       "note": "Official DGHS site. Medical admission headlines only when the page itself states them. Reached. No admission-season headline in this response."
@@ -108,11 +108,11 @@
       "trust": "official",
       "accessMethod": "html",
       "automatedAuthorised": true,
-      "lastSuccessAt": "2026-12-03T11:24:01.593Z",
-      "lastCheckedAt": "2026-12-03T11:24:01.593Z",
+      "lastSuccessAt": "2026-12-03T13:50:19.679Z",
+      "lastCheckedAt": "2026-12-03T13:50:19.679Z",
       "status": "ok",
       "httpStatus": 200,
-      "contentHash": "9fd9e1718ad4d1c8508e47bd3a8dbfa5d25e4b9609c88d7a9a94834505f5545a",
+      "contentHash": "f9be9469ddbce3ee94b3bd52a9abdbddebf4338f5b2a5425a939c739e385ba78",
       "itemsFound": 12,
       "error": null,
       "note": "Official Udvash website. Programme titles are coaching announcements, not university circulars."
@@ -127,8 +127,8 @@
       "trust": "official",
       "accessMethod": "html",
       "automatedAuthorised": true,
-      "lastSuccessAt": "2026-12-03T11:24:01.593Z",
-      "lastCheckedAt": "2026-12-03T11:24:01.593Z",
+      "lastSuccessAt": "2026-12-03T13:50:19.679Z",
+      "lastCheckedAt": "2026-12-03T13:50:19.679Z",
       "status": "no_change",
       "httpStatus": 200,
       "contentHash": "74cc85962f5c159f45c1abff3f00e84908c9d3f41d540eba2b3f98925ef1a0f3",
@@ -146,11 +146,11 @@
       "trust": "official",
       "accessMethod": "html",
       "automatedAuthorised": true,
-      "lastSuccessAt": "2026-12-03T11:24:01.593Z",
-      "lastCheckedAt": "2026-12-03T11:24:01.593Z",
+      "lastSuccessAt": "2026-12-03T13:50:19.679Z",
+      "lastCheckedAt": "2026-12-03T13:50:19.679Z",
       "status": "ok",
       "httpStatus": 200,
-      "contentHash": "39f3769cf2cbac2ff569fe34775af69990d50fbff88bb77be075cd136e96f42b",
+      "contentHash": "5638cc603e925af92b1457281c184dc8249678f28129a6c86a9e555352e087da",
       "itemsFound": 0,
       "error": null,
       "note": "ACS admission programmes are published here. Not a university circular. Reached. No admission-season headline in this response."
@@ -165,11 +165,11 @@
       "trust": "reported",
       "accessMethod": "rss",
       "automatedAuthorised": true,
-      "lastSuccessAt": "2026-12-03T11:24:01.593Z",
-      "lastCheckedAt": "2026-12-03T11:24:01.593Z",
+      "lastSuccessAt": "2026-12-03T13:50:19.679Z",
+      "lastCheckedAt": "2026-12-03T13:50:19.679Z",
       "status": "ok",
       "httpStatus": 200,
-      "contentHash": "23bd0002efac2f4ebe8a7ba5176868e4a659ac296becb3183f3397ad2e4a192c",
+      "contentHash": "6900f4ab649f603af0548ea6e842577bc3da65b8f3b3231cb2213d7ce5c06d89",
       "itemsFound": 7,
       "error": null,
       "note": "Public education RSS. A reported story is not the university circular."
@@ -184,11 +184,11 @@
       "trust": "reported",
       "accessMethod": "rss",
       "automatedAuthorised": true,
-      "lastSuccessAt": "2026-12-03T11:24:01.593Z",
-      "lastCheckedAt": "2026-12-03T11:24:01.593Z",
+      "lastSuccessAt": "2026-12-03T13:50:19.679Z",
+      "lastCheckedAt": "2026-12-03T13:50:19.679Z",
       "status": "ok",
       "httpStatus": 200,
-      "contentHash": "a009db10c1fd410711d1a74cc5b5c99784cc3f8ec8907fc04a9a9dbda6a994f4",
+      "contentHash": "c2de0e716878edfde77e98d214125b753bcff5ad15305fa04598261fa8fc6c3f",
       "itemsFound": 2,
       "error": null,
       "note": "Public education RSS. Admission filter applied. Unrelated education items are dropped."
@@ -203,11 +203,11 @@
       "trust": "reported",
       "accessMethod": "rss",
       "automatedAuthorised": true,
-      "lastSuccessAt": "2026-12-03T11:24:01.593Z",
-      "lastCheckedAt": "2026-12-03T11:24:01.593Z",
+      "lastSuccessAt": "2026-12-03T13:50:19.679Z",
+      "lastCheckedAt": "2026-12-03T13:50:19.679Z",
       "status": "ok",
       "httpStatus": 200,
-      "contentHash": "a9f850ac5ba01d802b9a19151ec5c18631e87bb180a62003b8a6e2f331ad45bd",
+      "contentHash": "48ad6b2e956682cb0f1b380398f98cbd64142ed3f27f4082e2c20d1eb801933a",
       "itemsFound": 0,
       "error": null,
       "note": "Public front-page RSS. Only admission-season headlines are kept. An empty result is not filled in. Reached. No admission-season headline in this response."
@@ -222,11 +222,11 @@
       "trust": "reported",
       "accessMethod": "rss",
       "automatedAuthorised": true,
-      "lastSuccessAt": "2026-12-03T11:24:01.593Z",
-      "lastCheckedAt": "2026-12-03T11:24:01.593Z",
+      "lastSuccessAt": "2026-12-03T13:50:19.679Z",
+      "lastCheckedAt": "2026-12-03T13:50:19.679Z",
       "status": "ok",
       "httpStatus": 200,
-      "contentHash": "4e0347af21ad6f494c3ad296ee01a20f969f3c4d85b4b1e8cca23c99f4ee2032",
+      "contentHash": "edfa37b25f4d0968ee9b1d4738d4dff2bedc9198fcf9ec92c05388468e6c82c8",
       "itemsFound": 0,
       "error": null,
       "note": "Public English RSS. Same admission filter. Reached. No admission-season headline in this response."
@@ -242,7 +242,7 @@
       "accessMethod": "html",
       "automatedAuthorised": true,
       "lastSuccessAt": null,
-      "lastCheckedAt": "2026-12-03T11:24:01.593Z",
+      "lastCheckedAt": "2026-12-03T13:50:19.679Z",
       "status": "blocked",
       "httpStatus": 403,
       "contentHash": null,
@@ -2672,103 +2672,103 @@
   ],
   "log": [
     {
-      "at": "2026-12-03T11:24:04.505Z",
+      "at": "2026-12-03T13:50:22.465Z",
       "level": "info",
       "sourceId": "ugc-home",
-      "message": "Reached. Nothing admission-related to keep."
+      "message": "No change since the last successful read."
     },
     {
-      "at": "2026-12-03T11:24:08.131Z",
+      "at": "2026-12-03T13:50:26.112Z",
       "level": "info",
       "sourceId": "du-home",
       "message": "Reached. Nothing admission-related to keep."
     },
     {
-      "at": "2026-12-03T11:24:12.715Z",
+      "at": "2026-12-03T13:50:32.760Z",
       "level": "info",
       "sourceId": "buet-home",
       "message": "No change since the last successful read."
     },
     {
-      "at": "2026-12-03T11:24:17.350Z",
+      "at": "2026-12-03T13:50:36.451Z",
       "level": "info",
       "sourceId": "dghs-home",
       "message": "Reached. Nothing admission-related to keep."
     },
     {
-      "at": "2026-12-03T11:24:20.082Z",
+      "at": "2026-12-03T13:50:38.906Z",
       "level": "info",
       "sourceId": "udvash-web",
       "message": "Kept 12 admission headlines."
     },
     {
-      "at": "2026-12-03T11:24:21.562Z",
+      "at": "2026-12-03T13:50:40.494Z",
       "level": "info",
       "sourceId": "acs-hub",
       "message": "No change since the last successful read."
     },
     {
-      "at": "2026-12-03T11:24:22.924Z",
+      "at": "2026-12-03T13:50:42.022Z",
       "level": "info",
       "sourceId": "apars-web",
       "message": "Reached. Nothing admission-related to keep."
     },
     {
-      "at": "2026-12-03T11:24:26.341Z",
+      "at": "2026-12-03T13:50:44.950Z",
       "level": "info",
       "sourceId": "daily-star-education",
       "message": "Kept 7 admission headlines."
     },
     {
-      "at": "2026-12-03T11:24:30.146Z",
+      "at": "2026-12-03T13:50:47.224Z",
       "level": "info",
       "sourceId": "tbs-education",
       "message": "Kept 2 admission headlines."
     },
     {
-      "at": "2026-12-03T11:24:31.542Z",
+      "at": "2026-12-03T13:50:48.587Z",
       "level": "info",
       "sourceId": "prothom-alo",
       "message": "Reached. Nothing admission-related to keep."
     },
     {
-      "at": "2026-12-03T11:24:32.937Z",
+      "at": "2026-12-03T13:50:49.981Z",
       "level": "info",
       "sourceId": "prothom-alo-english",
       "message": "Reached. Nothing admission-related to keep."
     },
     {
-      "at": "2026-12-03T11:24:34.246Z",
+      "at": "2026-12-03T13:50:51.307Z",
       "level": "error",
       "sourceId": "dhaka-tribune-education",
       "message": "HTTP 403. Access was refused."
     },
     {
-      "at": "2026-12-03T11:24:34.246Z",
+      "at": "2026-12-03T13:50:51.307Z",
       "level": "warn",
       "sourceId": "fb-udvash",
       "message": "Udvash — Facebook Page was not opened. No authorised access method is configured."
     },
     {
-      "at": "2026-12-03T11:24:34.246Z",
+      "at": "2026-12-03T13:50:51.307Z",
       "level": "warn",
       "sourceId": "fb-du",
       "message": "University of Dhaka — Facebook Page was not opened. No authorised access method is configured."
     },
     {
-      "at": "2026-12-03T11:24:34.246Z",
+      "at": "2026-12-03T13:50:51.307Z",
       "level": "warn",
       "sourceId": "fb-buet",
       "message": "BUET — Facebook Page was not opened. No authorised access method is configured."
     },
     {
-      "at": "2026-12-03T11:24:34.246Z",
+      "at": "2026-12-03T13:50:51.307Z",
       "level": "warn",
       "sourceId": "fb-apars",
       "message": "Apars Classroom — Facebook Page was not opened. No authorised access method is configured."
     },
     {
-      "at": "2026-12-03T11:24:34.246Z",
+      "at": "2026-12-03T13:50:51.307Z",
       "level": "warn",
       "sourceId": "fb-apars-group",
       "message": "Apars Classroom — public Facebook group was not opened. No authorised access method is configured."
