@@ -1,5 +1,23 @@
 [
   {
+    "id": "9ddfaa128c33973a",
+    "headline": "Two new private medical colleges get govt nod, two others regain approval",
+    "summary": "None of the four included in admission circular for next academic session",
+    "sourceId": "daily-star-education",
+    "sourceName": "The Daily Star — Education",
+    "sourceUrl": "https://www.thedailystar.net/news/bangladesh/education/news/two-new-private-medical-colleges-get-govt-nod-two-others-regain-approval-4338776",
+    "sourceCategory": "news",
+    "platform": "web",
+    "verification": "reported",
+    "publishedAt": "2026-12-02T16:22:45.000Z",
+    "discoveredAt": "2026-12-03T11:24:01.593Z",
+    "contentHash": "9ddfaa128c33973afd8d8244756888570e65ba887c8dd228b50c0282af25544b",
+    "importance": "normal",
+    "origin": "crawled",
+    "classifier": "heuristic",
+    "aiModel": null
+  },
+  {
     "id": "8eee20949baf2a8b",
     "headline": "ঢাকা বিশ্ববিদ্যলয়ে ভর্তি পরীক্ষা: দুটি ইউনিটের প্রবেশপত্র ডাউনলোড শুরু",
     "summary": null,
