@@ -23253,5 +23253,61 @@
     "shortName": "BMU",
     "downloaded": false,
     "disposition": "new"
+  },
+  {
+    "url": "https://jnu.ac.bd/assets/notice/c02154af3c3177871e463edbd915b69a.pdf",
+    "foundOn": "https://www.jnu.ac.bd/",
+    "foundAt": "2026-12-03T11:18:56.706Z",
+    "title": "১৬ ডিসেম্বর (বুধবার) ‘মহান বিজয় দিবস-২০২৬’ উদযাপন উপলক্ষে বিশ্ববিদ্যালয় কর্তৃক নিম্নবর্ণিত কর্মসূচি আয়োজন সংক্রান্ত বিজ্ঞপ্তি",
+    "kind": "pdf",
+    "score": 10,
+    "sameSite": true,
+    "id": "jnu:https://jnu.ac.bd/assets/notice/c02154af3c3177871e463edbd915b69a.pdf",
+    "universityId": "jnu",
+    "shortName": "JnU",
+    "downloaded": false,
+    "disposition": "new"
+  },
+  {
+    "url": "https://jnu.ac.bd/assets/notice/95fa3bc1a0a18169e92a722cf74be5d6.pdf",
+    "foundOn": "https://www.jnu.ac.bd/",
+    "foundAt": "2026-12-03T11:18:56.706Z",
+    "title": "১৪ ডিসেম্বর (সোমবার) “শহীদ বুদ্ধিজীবী দিবস-২০২৬” উপলক্ষে বিশ্ববিদ্যালয় কর্তৃক নিম্নবর্ণিত কর্মসূচি আয়োজন সংক্রান্ত বিজ্ঞপ্তি",
+    "kind": "pdf",
+    "score": 10,
+    "sameSite": true,
+    "id": "jnu:https://jnu.ac.bd/assets/notice/95fa3bc1a0a18169e92a722cf74be5d6.pdf",
+    "universityId": "jnu",
+    "shortName": "JnU",
+    "downloaded": false,
+    "disposition": "new"
+  },
+  {
+    "url": "https://jnu.ac.bd/assets/notice/2b53f184fd98a6f36a8fb37012d35d8b.pdf",
+    "foundOn": "https://www.jnu.ac.bd/",
+    "foundAt": "2026-12-03T11:18:56.706Z",
+    "title": "অর্থনীতি বিভাগের অধীনে MSS Professional Program (Development Studies and Economics) এর সময় বর্ধিতকরণ সংক্রান্ত বিজ্ঞপ্তি",
+    "kind": "pdf",
+    "score": 10,
+    "sameSite": true,
+    "id": "jnu:https://jnu.ac.bd/assets/notice/2b53f184fd98a6f36a8fb37012d35d8b.pdf",
+    "universityId": "jnu",
+    "shortName": "JnU",
+    "downloaded": false,
+    "disposition": "new"
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/admission/1883535945895967.pdf",
+    "foundOn": "https://www.bou.ac.bd/",
+    "foundAt": "2026-12-03T11:20:28.499Z",
+    "title": "বাউবি’র ওপেন স্কুল পরিচালিত এমবিএ (বাংলা) প্রোগ্রামের ১২তম ব্যাচের ভর্তি শিক্ষার্থীদের মৌখিক পরীক্ষা ও আবেদনপত্র যাচাই-বাছাই প্রসঙ্গে 2026-12-03",
+    "kind": "pdf",
+    "score": 20,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/admission/1883535945895967.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false,
+    "disposition": "new"
   }
 ]
