@@ -23309,5 +23309,61 @@
     "shortName": "BOU",
     "downloaded": false,
     "disposition": "new"
+  },
+  {
+    "url": "https://hstu.ac.bd/uploads/notice/2026/nov/ssc_circular_30_11_26.pdf",
+    "foundOn": "https://hstu.ac.bd/page/single_notice/type/c/id/1528",
+    "foundAt": "2026-12-04T06:06:29.956Z",
+    "title": "Click Here To Download",
+    "kind": "pdf",
+    "score": 26,
+    "sameSite": true,
+    "id": "hstu:https://hstu.ac.bd/uploads/notice/2026/nov/ssc_circular_30_11_26.pdf",
+    "universityId": "hstu",
+    "shortName": "HSTU",
+    "downloaded": false,
+    "disposition": "new"
+  },
+  {
+    "url": "https://hstu.ac.bd/page/single_notice/type/c/id/1528",
+    "foundOn": "https://www.hstu.ac.bd/",
+    "foundAt": "2026-12-04T06:06:29.957Z",
+    "title": "জানুয়ারি-জুন/২০২৭ সেমিস্টারে মৃত্তিকা বিজ্ঞান বিভাগে এমএস ছাত্র-ছাত্রী ভর্তি বিজ্ঞপ্তি",
+    "kind": "page",
+    "score": 17,
+    "sameSite": true,
+    "id": "hstu:https://hstu.ac.bd/page/single_notice/type/c/id/1528",
+    "universityId": "hstu",
+    "shortName": "HSTU",
+    "downloaded": false,
+    "disposition": "new"
+  },
+  {
+    "url": "https://ulab.edu.bd/sites/default/files/uploads/2026/12/04/Spring-2027-UG-Admission-Test-Result.pdf",
+    "foundOn": "https://ulab.edu.bd/2026/12/04/undergraduate-admission-test-result-spring-2027",
+    "foundAt": "2026-12-04T06:08:39.622Z",
+    "title": "Undergraduate Admission Test Result Spring 2027 · Undergraduate Admission Test Result Spring 2027",
+    "kind": "pdf",
+    "score": 16,
+    "sameSite": true,
+    "id": "ulab:https://ulab.edu.bd/sites/default/files/uploads/2026/12/04/Spring-2027-UG-Admission-Test-Result.pdf",
+    "universityId": "ulab",
+    "shortName": "ULAB",
+    "downloaded": false,
+    "disposition": "new"
+  },
+  {
+    "url": "https://ulab.edu.bd/2026/12/04/undergraduate-admission-test-result-spring-2027",
+    "foundOn": "https://ulab.edu.bd/",
+    "foundAt": "2026-12-04T06:08:39.623Z",
+    "title": "Undergraduate Admission Test Result Spring 2027",
+    "kind": "page",
+    "score": 14,
+    "sameSite": true,
+    "id": "ulab:https://ulab.edu.bd/2026/12/04/undergraduate-admission-test-result-spring-2027",
+    "universityId": "ulab",
+    "shortName": "ULAB",
+    "downloaded": false,
+    "disposition": "new"
   }
 ]
