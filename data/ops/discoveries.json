@@ -23365,5 +23365,33 @@
     "shortName": "ULAB",
     "downloaded": false,
     "disposition": "new"
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/examinaiton/1883638803345708.pdf",
+    "foundOn": "https://www.bou.ac.bd/",
+    "foundAt": "2026-12-04T11:15:15.226Z",
+    "title": "বাউবির MBA প্রোগ্রামের ২৩১ টার্ম (১ম ও ৩য় সেমিস্টার) পরীক্ষার ফলাফল সংক্রান্ত অভিযোগ ও পুনঃ নিরীক্ষা এবং ২৪১ টার্ম (১ম ও ৩য় সেমিস্টার ) এর পুনঃ পরীক্ষা/ গ্রেড উন্নয়ন ফি জমাদান বিজ্ঞপ্তি 2026-12-04",
+    "kind": "pdf",
+    "score": 13,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/examinaiton/1883638803345708.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false,
+    "disposition": "new"
+  },
+  {
+    "url": "https://www.bou.ac.bd/upload/notice/result/1883638829363593.pdf",
+    "foundOn": "https://www.bou.ac.bd/",
+    "foundAt": "2026-12-04T11:15:15.226Z",
+    "title": "বাউবির MBA প্রোগ্রামের ২৩১ টার্ম (১ম ও ৩য় সেমিস্টার) পরীক্ষার ফলাফল সংক্রান্ত অভিযোগ ও পুনঃ নিরীক্ষা এবং ২৪১ টার্ম (১ম ও ৩য় সেমিস্টার ) এর পুনঃ পরীক্ষা/ গ্রেড উন্নয়ন ফি জমাদান বিজ্ঞপ্তি 2026-12-04",
+    "kind": "pdf",
+    "score": 13,
+    "sameSite": true,
+    "id": "bou:https://www.bou.ac.bd/upload/notice/result/1883638829363593.pdf",
+    "universityId": "bou",
+    "shortName": "BOU",
+    "downloaded": false,
+    "disposition": "new"
   }
 ]
