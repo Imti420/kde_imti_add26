@@ -113,7 +113,7 @@
     },
     {
       "origin": "https://www.ruet.ac.bd",
-      "fetchedAt": "2026-12-04T15:02:54.184Z",
+      "fetchedAt": "2026-12-05T17:02:28.474Z",
       "body": null
     },
     {
@@ -253,7 +253,7 @@
     },
     {
       "origin": "https://www.aiub.edu",
-      "fetchedAt": "2026-12-04T15:04:32.139Z",
+      "fetchedAt": "2026-12-05T17:04:12.394Z",
       "body": null
     },
     {
@@ -268,7 +268,7 @@
     },
     {
       "origin": "https://daffodilvarsity.edu.bd",
-      "fetchedAt": "2026-12-04T15:04:47.216Z",
+      "fetchedAt": "2026-12-05T17:04:24.650Z",
       "body": "User-Agent: *\nAllow: /\nDisallow: /api/\nDisallow: /admin/\nDisallow: /private/\nDisallow: /_next/\nDisallow: /maintenance\nDisallow: /erp\nDisallow: /login\nDisallow: /register\n\nUser-Agent: Googlebot\nAllow: /\nDisallow: /api/\nDisallow: /admin/\nDisallow: /private/\nDisallow: /_next/\nDisallow: /maintenance\nDisallow: /erp\nDisallow: /login\nDisallow: /register\n\nUser-Agent: GPTBot\nAllow: /\n\nUser-Agent: ChatGPT-User\nAllow: /\n\nHost: https://daffodilvarsity.edu.bd\nSitemap: https://daffodilvarsity.edu.bd/sitemap.xml\n"
     },
     {
@@ -323,7 +323,7 @@
     },
     {
       "origin": "https://www.uftb.ac.bd",
-      "fetchedAt": "2026-12-04T15:03:10.375Z",
+      "fetchedAt": "2026-12-05T17:02:43.360Z",
       "body": "User-agent: *\nDisallow:\n\nSitemap: https://uftb.ac.bd/sitemap.xml\n"
     },
     {
