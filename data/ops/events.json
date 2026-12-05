@@ -6,7 +6,7 @@
     "sourceId": null,
     "url": null,
     "message": "Starting discovery cycle. No date will be published.",
-    "at": "2026-12-05T17:02:17.371Z"
+    "at": "2026-12-05T19:31:17.058Z"
   },
   {
     "level": "info",
@@ -15,7 +15,7 @@
     "sourceId": "home-du-https-www-du-ac-bd",
     "url": "https://www.du.ac.bd/",
     "message": "Connecting to University of Dhaka official homepage.",
-    "at": "2026-12-05T17:02:17.379Z"
+    "at": "2026-12-05T19:31:17.064Z"
   },
   {
     "level": "info",
@@ -24,16 +24,25 @@
     "sourceId": "home-cu-https-www-cu-ac-bd",
     "url": "https://www.cu.ac.bd/",
     "message": "Connecting to University of Chittagong official homepage.",
-    "at": "2026-12-05T17:02:17.380Z"
+    "at": "2026-12-05T19:31:17.064Z"
   },
   {
     "level": "info",
-    "type": "skip",
+    "type": "connect",
     "universityId": "ju",
     "sourceId": "home-ju-https-www-juniv-edu",
     "url": "https://www.juniv.edu/",
-    "message": "Skipping JU: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:02:17.380Z"
+    "message": "Connecting to Jahangirnagar University official homepage.",
+    "at": "2026-12-05T19:31:17.064Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "ju",
+    "sourceId": "home-ju-https-www-juniv-edu",
+    "url": "https://www.juniv.edu/",
+    "message": "JU homepage matches the stored link fingerprint.",
+    "at": "2026-12-05T19:31:18.324Z"
   },
   {
     "level": "info",
@@ -42,7 +51,7 @@
     "sourceId": "home-iu-https-www-iu-ac-bd",
     "url": "https://www.iu.ac.bd/",
     "message": "Connecting to Islamic University, Bangladesh official homepage.",
-    "at": "2026-12-05T17:02:17.397Z"
+    "at": "2026-12-05T19:31:18.336Z"
   },
   {
     "level": "info",
@@ -51,7 +60,7 @@
     "sourceId": "home-du-https-www-du-ac-bd",
     "url": "https://www.du.ac.bd/",
     "message": "DU homepage matches the stored link fingerprint.",
-    "at": "2026-12-05T17:02:19.306Z"
+    "at": "2026-12-05T19:31:18.737Z"
   },
   {
     "level": "info",
@@ -60,25 +69,7 @@
     "sourceId": "home-cu-https-www-cu-ac-bd",
     "url": "https://www.cu.ac.bd/",
     "message": "CU homepage is unchanged (304).",
-    "at": "2026-12-05T17:02:20.108Z"
-  },
-  {
-    "level": "info",
-    "type": "no_change",
-    "universityId": "du",
-    "sourceId": "found-du-https-www-du-ac-bd-du-post-details-notice-29265",
-    "url": "https://www.du.ac.bd/du_post_details/notice/29265",
-    "message": "DU linked page is unchanged.",
-    "at": "2026-12-05T17:02:20.500Z"
-  },
-  {
-    "level": "info",
-    "type": "connect",
-    "universityId": "ku",
-    "sourceId": "home-ku-https-www-ku-ac-bd",
-    "url": "https://www.ku.ac.bd/",
-    "message": "Connecting to Khulna University official homepage.",
-    "at": "2026-12-05T17:02:20.514Z"
+    "at": "2026-12-05T19:31:19.508Z"
   },
   {
     "level": "info",
@@ -87,7 +78,25 @@
     "sourceId": "found-ru--be-e0-a6-a8-e0-a7-a8-e0-a7-af-e0-a6-a4-e0-a6-ae",
     "url": "https://www.ru.ac.bd/blog/notice/%e0%a6%aa%e0%a6%bf%e0%a6%9c%e0%a6%bf%e0%a6%a1%e0%a6%bf%e0%a6%8f%e0%a6%a1-%e0%a6%ac%e0%a6%bf%e0%a6%8f%e0%a6%a1-%e0%a6%b8%e0%a6%ae%e0%a6%ae%e0%a6%be%e0%a6%a8-%e0%a7%a8%e0%a7%af%e0%a6%a4%e0%a6%ae",
     "message": "RU linked page is unchanged.",
-    "at": "2026-12-05T17:02:20.627Z"
+    "at": "2026-12-05T19:31:19.634Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "du",
+    "sourceId": "found-du-https-www-du-ac-bd-du-post-details-notice-29265",
+    "url": "https://www.du.ac.bd/du_post_details/notice/29265",
+    "message": "DU linked page is unchanged.",
+    "at": "2026-12-05T19:31:20.106Z"
+  },
+  {
+    "level": "info",
+    "type": "connect",
+    "universityId": "ku",
+    "sourceId": "home-ku-https-www-ku-ac-bd",
+    "url": "https://www.ku.ac.bd/",
+    "message": "Connecting to Khulna University official homepage.",
+    "at": "2026-12-05T19:31:20.131Z"
   },
   {
     "level": "error",
@@ -96,124 +105,7 @@
     "sourceId": "found-cu-https-admission-cu-ac-bd",
     "url": "https://admission.cu.ac.bd/",
     "message": "CU linked page failed: HTTP 403. A response that is not a readable document is not a successful check.",
-    "at": "2026-12-05T17:02:20.892Z"
-  },
-  {
-    "level": "error",
-    "type": "fail",
-    "universityId": "ku",
-    "sourceId": "home-ku-https-www-ku-ac-bd",
-    "url": "https://www.ku.ac.bd/",
-    "message": "KU homepage failed: HTTP 403. A response that is not a readable document is not a successful check.",
-    "at": "2026-12-05T17:02:21.347Z"
-  },
-  {
-    "level": "info",
-    "type": "connect",
-    "universityId": "jnu",
-    "sourceId": "home-jnu-https-www-jnu-ac-bd",
-    "url": "https://www.jnu.ac.bd/",
-    "message": "Connecting to Jagannath University official homepage.",
-    "at": "2026-12-05T17:02:21.359Z"
-  },
-  {
-    "level": "info",
-    "type": "no_change",
-    "universityId": "ru",
-    "sourceId": "found-ru-0-e0-a7-8d-e0-a6-b7-e0-a7-87-e0-a6-a8-e0-a6-bf-3",
-    "url": "https://www.ru.ac.bd/blog/notice/%e0%a7%a8%e0%a7%a6%e0%a7%a8%e0%a7%ab-%e0%a7%a8%e0%a7%a6%e0%a7%a8%e0%a7%ac-%e0%a6%b6%e0%a6%bf%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a6%be%e0%a6%ac%e0%a6%b0%e0%a7%8d%e0%a6%b7%e0%a7%87-%e0%a6%a8%e0%a6%bf-3",
-    "message": "RU linked page is unchanged.",
-    "at": "2026-12-05T17:02:22.593Z"
-  },
-  {
-    "level": "info",
-    "type": "no_change",
-    "universityId": "jnu",
-    "sourceId": "home-jnu-https-www-jnu-ac-bd",
-    "url": "https://www.jnu.ac.bd/",
-    "message": "JnU homepage matches the stored link fingerprint.",
-    "at": "2026-12-05T17:02:23.403Z"
-  },
-  {
-    "level": "info",
-    "type": "skip",
-    "universityId": "cou",
-    "sourceId": "home-cou-https-www-cou-ac-bd",
-    "url": "https://www.cou.ac.bd/",
-    "message": "Skipping CoU: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:02:23.416Z"
-  },
-  {
-    "level": "info",
-    "type": "skip",
-    "universityId": "jkkniu",
-    "sourceId": "home-jkkniu-https-www-jkkniu-edu-bd",
-    "url": "https://www.jkkniu.edu.bd/",
-    "message": "Skipping JKKNIU: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:02:23.428Z"
-  },
-  {
-    "level": "info",
-    "type": "skip",
-    "universityId": "brur",
-    "sourceId": "home-brur-https-www-brur-ac-bd",
-    "url": "https://www.brur.ac.bd/",
-    "message": "Skipping BRUR: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:02:23.440Z"
-  },
-  {
-    "level": "info",
-    "type": "skip",
-    "universityId": "bu",
-    "sourceId": "home-bu-https-www-bu-ac-bd",
-    "url": "https://www.bu.ac.bd/",
-    "message": "Skipping BU: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:02:23.451Z"
-  },
-  {
-    "level": "info",
-    "type": "skip",
-    "universityId": "rub",
-    "sourceId": "home-rub-https-www-rub-ac-bd",
-    "url": "https://www.rub.ac.bd/",
-    "message": "Skipping RUB: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:02:23.463Z"
-  },
-  {
-    "level": "info",
-    "type": "connect",
-    "universityId": "neu",
-    "sourceId": "home-neu-https-neu-ac-bd",
-    "url": "https://neu.ac.bd/",
-    "message": "Connecting to Netrokona University official homepage.",
-    "at": "2026-12-05T17:02:23.474Z"
-  },
-  {
-    "level": "info",
-    "type": "no_change",
-    "universityId": "cu",
-    "sourceId": "found-cu-https-cu-ac-bd-feed",
-    "url": "https://cu.ac.bd/feed",
-    "message": "CU linked page is unchanged.",
-    "at": "2026-12-05T17:02:23.478Z"
-  },
-  {
-    "level": "info",
-    "type": "no_change",
-    "universityId": "ru",
-    "sourceId": "found-ru--8d-e0-a6-af-e0-a6-be-e0-a6-95-e0-a6-be-e0-a6-b2",
-    "url": "https://www.ru.ac.bd/blog/notice/%e0%a6%87%e0%a6%82%e0%a6%b0%e0%a7%87%e0%a6%9c%e0%a7%80-%e0%a6%ac%e0%a6%bf%e0%a6%ad%e0%a6%be%e0%a6%97%e0%a7%87-%e0%a6%b8%e0%a6%a8%e0%a7%8d%e0%a6%a7%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%95%e0%a6%be%e0%a6%b2",
-    "message": "RU linked page is unchanged.",
-    "at": "2026-12-05T17:02:24.522Z"
-  },
-  {
-    "level": "info",
-    "type": "connect",
-    "universityId": "kiu",
-    "sourceId": "home-kiu-https-bsmru-ac-bd",
-    "url": "https://bsmru.ac.bd/",
-    "message": "Connecting to Kishoreganj University official homepage.",
-    "at": "2026-12-05T17:02:24.535Z"
+    "at": "2026-12-05T19:31:20.209Z"
   },
   {
     "level": "info",
@@ -222,43 +114,43 @@
     "sourceId": "home-iu-https-www-iu-ac-bd",
     "url": "https://www.iu.ac.bd/",
     "message": "IU homepage matches the stored link fingerprint.",
-    "at": "2026-12-05T17:02:24.827Z"
+    "at": "2026-12-05T19:31:20.391Z"
   },
   {
-    "level": "warn",
-    "type": "skip",
-    "universityId": "nau",
-    "sourceId": "missing-nau",
-    "url": null,
-    "message": "Naogaon University has no official website on file. Skipped. Not marked unchanged.",
-    "at": "2026-12-05T17:02:24.839Z"
+    "level": "info",
+    "type": "connect",
+    "universityId": "jnu",
+    "sourceId": "home-jnu-https-www-jnu-ac-bd",
+    "url": "https://www.jnu.ac.bd/",
+    "message": "Connecting to Jagannath University official homepage.",
+    "at": "2026-12-05T19:31:20.401Z"
   },
   {
-    "level": "warn",
-    "type": "skip",
-    "universityId": "meu",
-    "sourceId": "missing-meu",
-    "url": null,
-    "message": "Meherpur University has no official website on file. Skipped. Not marked unchanged.",
-    "at": "2026-12-05T17:02:24.850Z"
-  },
-  {
-    "level": "warn",
-    "type": "skip",
-    "universityId": "thu",
-    "sourceId": "missing-thu",
-    "url": null,
-    "message": "Thakurgaon University has no official website on file. Skipped. Not marked unchanged.",
-    "at": "2026-12-05T17:02:24.862Z"
+    "level": "error",
+    "type": "fail",
+    "universityId": "ku",
+    "sourceId": "home-ku-https-www-ku-ac-bd",
+    "url": "https://www.ku.ac.bd/",
+    "message": "KU homepage failed: HTTP 403. A response that is not a readable document is not a successful check.",
+    "at": "2026-12-05T19:31:20.819Z"
   },
   {
     "level": "info",
     "type": "skip",
-    "universityId": "ub",
-    "sourceId": "home-ub-https-www-ub-ac-bd",
-    "url": "https://www.ub.ac.bd/",
-    "message": "Skipping UB: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:02:24.873Z"
+    "universityId": "cou",
+    "sourceId": "home-cou-https-www-cou-ac-bd",
+    "url": "https://www.cou.ac.bd/",
+    "message": "Skipping CoU: last check is still inside its revisit window.",
+    "at": "2026-12-05T19:31:20.830Z"
+  },
+  {
+    "level": "info",
+    "type": "connect",
+    "universityId": "jkkniu",
+    "sourceId": "home-jkkniu-https-www-jkkniu-edu-bd",
+    "url": "https://www.jkkniu.edu.bd/",
+    "message": "Connecting to Jatiya Kabi Kazi Nazrul Islam University official homepage.",
+    "at": "2026-12-05T19:31:20.840Z"
   },
   {
     "level": "error",
@@ -267,7 +159,142 @@
     "sourceId": "found-cu-https-cu-ac-bd-wp-sitemap-xml",
     "url": "https://cu.ac.bd/wp-sitemap.xml",
     "message": "CU linked page failed: HTTP 404. The registered URL looks broken.",
-    "at": "2026-12-05T17:02:25.744Z"
+    "at": "2026-12-05T19:31:21.252Z"
+  },
+  {
+    "level": "info",
+    "type": "skip",
+    "universityId": "brur",
+    "sourceId": "home-brur-https-www-brur-ac-bd",
+    "url": "https://www.brur.ac.bd/",
+    "message": "Skipping BRUR: last check is still inside its revisit window.",
+    "at": "2026-12-05T19:31:21.445Z"
+  },
+  {
+    "level": "info",
+    "type": "connect",
+    "universityId": "bu",
+    "sourceId": "home-bu-https-www-bu-ac-bd",
+    "url": "https://www.bu.ac.bd/",
+    "message": "Connecting to University of Barishal official homepage.",
+    "at": "2026-12-05T19:31:21.536Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "ru",
+    "sourceId": "found-ru-0-e0-a7-8d-e0-a6-b7-e0-a7-87-e0-a6-a8-e0-a6-bf-3",
+    "url": "https://www.ru.ac.bd/blog/notice/%e0%a7%a8%e0%a7%a6%e0%a7%a8%e0%a7%ab-%e0%a7%a8%e0%a7%a6%e0%a7%a8%e0%a7%ac-%e0%a6%b6%e0%a6%bf%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a6%be%e0%a6%ac%e0%a6%b0%e0%a7%8d%e0%a6%b7%e0%a7%87-%e0%a6%a8%e0%a6%bf-3",
+    "message": "RU linked page is unchanged.",
+    "at": "2026-12-05T19:31:21.647Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "jnu",
+    "sourceId": "home-jnu-https-www-jnu-ac-bd",
+    "url": "https://www.jnu.ac.bd/",
+    "message": "JnU homepage matches the stored link fingerprint.",
+    "at": "2026-12-05T19:31:22.247Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "jkkniu",
+    "sourceId": "home-jkkniu-https-www-jkkniu-edu-bd",
+    "url": "https://www.jkkniu.edu.bd/",
+    "message": "JKKNIU homepage matches the stored link fingerprint.",
+    "at": "2026-12-05T19:31:23.166Z"
+  },
+  {
+    "level": "info",
+    "type": "skip",
+    "universityId": "rub",
+    "sourceId": "home-rub-https-www-rub-ac-bd",
+    "url": "https://www.rub.ac.bd/",
+    "message": "Skipping RUB: last check is still inside its revisit window.",
+    "at": "2026-12-05T19:31:23.227Z"
+  },
+  {
+    "level": "info",
+    "type": "connect",
+    "universityId": "neu",
+    "sourceId": "home-neu-https-neu-ac-bd",
+    "url": "https://neu.ac.bd/",
+    "message": "Connecting to Netrokona University official homepage.",
+    "at": "2026-12-05T19:31:23.278Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "jnu",
+    "sourceId": "found-jnu-https-jnu-ac-bd-newsite-getdata-6001",
+    "url": "https://jnu.ac.bd/newsite/getdata/6001",
+    "message": "JnU linked page is unchanged.",
+    "at": "2026-12-05T19:31:23.366Z"
+  },
+  {
+    "level": "info",
+    "type": "connect",
+    "universityId": "kiu",
+    "sourceId": "home-kiu-https-bsmru-ac-bd",
+    "url": "https://bsmru.ac.bd/",
+    "message": "Connecting to Kishoreganj University official homepage.",
+    "at": "2026-12-05T19:31:23.397Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "ru",
+    "sourceId": "found-ru--8d-e0-a6-af-e0-a6-be-e0-a6-95-e0-a6-be-e0-a6-b2",
+    "url": "https://www.ru.ac.bd/blog/notice/%e0%a6%87%e0%a6%82%e0%a6%b0%e0%a7%87%e0%a6%9c%e0%a7%80-%e0%a6%ac%e0%a6%bf%e0%a6%ad%e0%a6%be%e0%a6%97%e0%a7%87-%e0%a6%b8%e0%a6%a8%e0%a7%8d%e0%a6%a7%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%95%e0%a6%be%e0%a6%b2",
+    "message": "RU linked page is unchanged.",
+    "at": "2026-12-05T19:31:23.523Z"
+  },
+  {
+    "level": "warn",
+    "type": "skip",
+    "universityId": "nau",
+    "sourceId": "missing-nau",
+    "url": null,
+    "message": "Naogaon University has no official website on file. Skipped. Not marked unchanged.",
+    "at": "2026-12-05T19:31:23.558Z"
+  },
+  {
+    "level": "warn",
+    "type": "skip",
+    "universityId": "meu",
+    "sourceId": "missing-meu",
+    "url": null,
+    "message": "Meherpur University has no official website on file. Skipped. Not marked unchanged.",
+    "at": "2026-12-05T19:31:23.598Z"
+  },
+  {
+    "level": "warn",
+    "type": "skip",
+    "universityId": "thu",
+    "sourceId": "missing-thu",
+    "url": null,
+    "message": "Thakurgaon University has no official website on file. Skipped. Not marked unchanged.",
+    "at": "2026-12-05T19:31:23.648Z"
+  },
+  {
+    "level": "info",
+    "type": "skip",
+    "universityId": "ub",
+    "sourceId": "home-ub-https-www-ub-ac-bd",
+    "url": "https://www.ub.ac.bd/",
+    "message": "Skipping UB: last check is still inside its revisit window.",
+    "at": "2026-12-05T19:31:23.668Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "bu",
+    "sourceId": "home-bu-https-www-bu-ac-bd",
+    "url": "https://www.bu.ac.bd/",
+    "message": "BU homepage matches the stored link fingerprint.",
+    "at": "2026-12-05T19:31:23.722Z"
   },
   {
     "level": "info",
@@ -276,7 +303,7 @@
     "sourceId": "home-buet-https-www-buet-ac-bd",
     "url": "https://www.buet.ac.bd/",
     "message": "Skipping BUET: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:02:25.757Z"
+    "at": "2026-12-05T19:31:23.748Z"
   },
   {
     "level": "info",
@@ -285,7 +312,7 @@
     "sourceId": "home-cuet-https-www-cuet-ac-bd",
     "url": "https://www.cuet.ac.bd/",
     "message": "Skipping CUET: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:02:25.768Z"
+    "at": "2026-12-05T19:31:23.828Z"
   },
   {
     "level": "info",
@@ -294,16 +321,7 @@
     "sourceId": "home-kuet-https-www-kuet-ac-bd",
     "url": "https://www.kuet.ac.bd/",
     "message": "Connecting to Khulna University of Engineering & Technology official homepage.",
-    "at": "2026-12-05T17:02:25.780Z"
-  },
-  {
-    "level": "info",
-    "type": "no_change",
-    "universityId": "neu",
-    "sourceId": "home-neu-https-neu-ac-bd",
-    "url": "https://neu.ac.bd/",
-    "message": "NeU homepage matches the stored link fingerprint.",
-    "at": "2026-12-05T17:02:26.270Z"
+    "at": "2026-12-05T19:31:23.857Z"
   },
   {
     "level": "info",
@@ -312,16 +330,16 @@
     "sourceId": "home-ruet-https-www-ruet-ac-bd",
     "url": "https://www.ruet.ac.bd/",
     "message": "Connecting to Rajshahi University of Engineering & Technology official homepage.",
-    "at": "2026-12-05T17:02:26.475Z"
+    "at": "2026-12-05T19:31:24.964Z"
   },
   {
     "level": "info",
     "type": "no_change",
     "universityId": "neu",
-    "sourceId": "found-neu-https-neu-ac-bd-sitemap-index-xml",
-    "url": "https://neu.ac.bd/sitemap_index.xml",
-    "message": "NeU linked page is unchanged.",
-    "at": "2026-12-05T17:02:28.586Z"
+    "sourceId": "home-neu-https-neu-ac-bd",
+    "url": "https://neu.ac.bd/",
+    "message": "NeU homepage matches the stored link fingerprint.",
+    "at": "2026-12-05T19:31:25.822Z"
   },
   {
     "level": "info",
@@ -330,43 +348,43 @@
     "sourceId": "home-ruet-https-www-ruet-ac-bd",
     "url": "https://www.ruet.ac.bd/",
     "message": "RUET homepage matches the stored link fingerprint.",
-    "at": "2026-12-05T17:02:30.181Z"
+    "at": "2026-12-05T19:31:26.991Z"
   },
   {
     "level": "info",
     "type": "no_change",
     "universityId": "neu",
-    "sourceId": "found-neu-https-neu-ac-bd-eco-notice",
-    "url": "https://neu.ac.bd/eco-notice",
+    "sourceId": "found-neu-https-neu-ac-bd-feed",
+    "url": "https://neu.ac.bd/feed",
     "message": "NeU linked page is unchanged.",
-    "at": "2026-12-05T17:02:33.759Z"
-  },
-  {
-    "level": "info",
-    "type": "skip",
-    "universityId": "duet",
-    "sourceId": "home-duet-https-www-duet-ac-bd",
-    "url": "https://www.duet.ac.bd/",
-    "message": "Skipping DUET: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:02:33.771Z"
-  },
-  {
-    "level": "info",
-    "type": "connect",
-    "universityId": "sust",
-    "sourceId": "home-sust-https-www-sust-edu",
-    "url": "https://www.sust.edu/",
-    "message": "Connecting to Shahjalal University of Science & Technology official homepage.",
-    "at": "2026-12-05T17:02:33.783Z"
+    "at": "2026-12-05T19:31:27.871Z"
   },
   {
     "level": "info",
     "type": "no_change",
     "universityId": "ruet",
-    "sourceId": "found-ruet--pgd-programs-for-the-fall-semester-2026-at-iict",
-    "url": "https://www.ruet.ac.bd/notice/list-of-eligible-candidates-for-the-admission-test-of-phd-msc-m-engineering-pgd-programs-for-the-fall-semester-2026-at-iict",
+    "sourceId": "found-ruet-ls-of-postgraduate-programs-of-2026-2027-session",
+    "url": "https://www.ruet.ac.bd/notice/admission-notice-for-foreign-nationals-of-postgraduate-programs-of-2026-2027-session",
     "message": "RUET linked page is unchanged.",
-    "at": "2026-12-05T17:02:34.522Z"
+    "at": "2026-12-05T19:31:28.351Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "ruet",
+    "sourceId": "found-ruet--notice-for-phd-msc-engg-m-engg-and-pgd-programs",
+    "url": "https://www.ruet.ac.bd/notice/admission-notice-for-phd-msc-engg-m-engg-and-pgd-programs",
+    "message": "RUET linked page is unchanged.",
+    "at": "2026-12-05T19:31:29.742Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "neu",
+    "sourceId": "found-neu-https-neu-ac-bd-sitemap-index-xml",
+    "url": "https://neu.ac.bd/sitemap_index.xml",
+    "message": "NeU linked page is unchanged.",
+    "at": "2026-12-05T19:31:30.698Z"
   },
   {
     "level": "error",
@@ -375,16 +393,52 @@
     "sourceId": "home-kuet-https-www-kuet-ac-bd",
     "url": "https://www.kuet.ac.bd/",
     "message": "KUET homepage failed: fetch failed. Will try again next cycle. This is not an unchanged page.",
-    "at": "2026-12-05T17:02:34.620Z"
+    "at": "2026-12-05T19:31:31.013Z"
+  },
+  {
+    "level": "info",
+    "type": "skip",
+    "universityId": "duet",
+    "sourceId": "home-duet-https-www-duet-ac-bd",
+    "url": "https://www.duet.ac.bd/",
+    "message": "Skipping DUET: last check is still inside its revisit window.",
+    "at": "2026-12-05T19:31:31.025Z"
   },
   {
     "level": "info",
     "type": "connect",
-    "universityId": "mbstu",
-    "sourceId": "home-mbstu-https-www-mbstu-ac-bd",
-    "url": "https://www.mbstu.ac.bd/",
-    "message": "Connecting to Mawlana Bhashani Science & Technology University official homepage.",
-    "at": "2026-12-05T17:02:34.632Z"
+    "universityId": "sust",
+    "sourceId": "home-sust-https-www-sust-edu",
+    "url": "https://www.sust.edu/",
+    "message": "Connecting to Shahjalal University of Science & Technology official homepage.",
+    "at": "2026-12-05T19:31:31.035Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "ruet",
+    "sourceId": "found-ruet--pgd-programs-for-the-fall-semester-2026-at-iict",
+    "url": "https://www.ruet.ac.bd/notice/list-of-eligible-candidates-for-the-admission-test-of-phd-msc-m-engineering-pgd-programs-for-the-fall-semester-2026-at-iict",
+    "message": "RUET linked page is unchanged.",
+    "at": "2026-12-05T19:31:31.082Z"
+  },
+  {
+    "level": "info",
+    "type": "connect",
+    "universityId": "hstu",
+    "sourceId": "home-hstu-https-www-hstu-ac-bd",
+    "url": "https://www.hstu.ac.bd/",
+    "message": "Connecting to Hajee Mohammad Danesh Science & Technology University official homepage.",
+    "at": "2026-12-05T19:31:31.093Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "hstu",
+    "sourceId": "home-hstu-https-www-hstu-ac-bd",
+    "url": "https://www.hstu.ac.bd/",
+    "message": "HSTU homepage matches the stored link fingerprint.",
+    "at": "2026-12-05T19:31:32.642Z"
   },
   {
     "level": "error",
@@ -393,7 +447,7 @@
     "sourceId": "found-hstu-http-hstu-ac-bd-admission-postgraduat",
     "url": "http://hstu.ac.bd/admission/postgraduat",
     "message": "HSTU linked page failed: empty body. Not treated as unchanged.",
-    "at": "2026-12-05T17:02:35.529Z"
+    "at": "2026-12-05T19:31:33.333Z"
   },
   {
     "level": "error",
@@ -402,43 +456,16 @@
     "sourceId": "home-sust-https-www-sust-edu",
     "url": "https://www.sust.edu/",
     "message": "SUST homepage failed: HTTP 403. A response that is not a readable document is not a successful check.",
-    "at": "2026-12-05T17:02:37.011Z"
-  },
-  {
-    "level": "info",
-    "type": "skip",
-    "universityId": "pstu",
-    "sourceId": "home-pstu-https-www-pstu-ac-bd",
-    "url": "https://www.pstu.ac.bd/",
-    "message": "Skipping PSTU: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:02:37.023Z"
-  },
-  {
-    "level": "info",
-    "type": "skip",
-    "universityId": "nstu",
-    "sourceId": "home-nstu-https-www-nstu-edu-bd",
-    "url": "https://www.nstu.edu.bd/",
-    "message": "Skipping NSTU: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:02:37.035Z"
-  },
-  {
-    "level": "info",
-    "type": "skip",
-    "universityId": "just",
-    "sourceId": "home-just-https-www-just-edu-bd",
-    "url": "https://www.just.edu.bd/",
-    "message": "Skipping JUST: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:02:37.046Z"
+    "at": "2026-12-05T19:31:33.550Z"
   },
   {
     "level": "info",
     "type": "connect",
-    "universityId": "pust",
-    "sourceId": "home-pust-https-www-pust-ac-bd",
-    "url": "https://www.pust.ac.bd/",
-    "message": "Connecting to Pabna University of Science and Technology official homepage.",
-    "at": "2026-12-05T17:02:37.058Z"
+    "universityId": "mbstu",
+    "sourceId": "home-mbstu-https-www-mbstu-ac-bd",
+    "url": "https://www.mbstu.ac.bd/",
+    "message": "Connecting to Mawlana Bhashani Science & Technology University official homepage.",
+    "at": "2026-12-05T19:31:33.561Z"
   },
   {
     "level": "info",
@@ -447,34 +474,70 @@
     "sourceId": "found-hstu-tps-hstu-ac-bd-page-single-notice-type-c-id-1528",
     "url": "https://hstu.ac.bd/page/single_notice/type/c/id/1528",
     "message": "HSTU linked page is unchanged.",
-    "at": "2026-12-05T17:02:37.697Z"
+    "at": "2026-12-05T19:31:35.341Z"
   },
   {
     "level": "info",
     "type": "connect",
-    "universityId": "gstu",
-    "sourceId": "home-gstu-https-www-gstu-edu-bd",
-    "url": "https://www.gstu.edu.bd/",
-    "message": "Connecting to Gopalganj Science & Technology University official homepage.",
-    "at": "2026-12-05T17:02:37.710Z"
+    "universityId": "pstu",
+    "sourceId": "home-pstu-https-www-pstu-ac-bd",
+    "url": "https://www.pstu.ac.bd/",
+    "message": "Connecting to Patuakhali Science and Technology University official homepage.",
+    "at": "2026-12-05T19:31:35.352Z"
   },
   {
     "level": "info",
     "type": "no_change",
-    "universityId": "gstu",
-    "sourceId": "home-gstu-https-www-gstu-edu-bd",
-    "url": "https://www.gstu.edu.bd/",
-    "message": "GSTU homepage matches the stored link fingerprint.",
-    "at": "2026-12-05T17:02:40.759Z"
+    "universityId": "neu",
+    "sourceId": "found-neu-https-neu-ac-bd-eco-notice",
+    "url": "https://neu.ac.bd/eco-notice",
+    "message": "NeU linked page is unchanged.",
+    "at": "2026-12-05T19:31:35.394Z"
+  },
+  {
+    "level": "info",
+    "type": "skip",
+    "universityId": "nstu",
+    "sourceId": "home-nstu-https-www-nstu-edu-bd",
+    "url": "https://www.nstu.edu.bd/",
+    "message": "Skipping NSTU: last check is still inside its revisit window.",
+    "at": "2026-12-05T19:31:35.404Z"
+  },
+  {
+    "level": "info",
+    "type": "skip",
+    "universityId": "just",
+    "sourceId": "home-just-https-www-just-edu-bd",
+    "url": "https://www.just.edu.bd/",
+    "message": "Skipping JUST: last check is still inside its revisit window.",
+    "at": "2026-12-05T19:31:35.414Z"
   },
   {
     "level": "info",
     "type": "connect",
-    "universityId": "rmstu",
-    "sourceId": "home-rmstu-https-www-rmstu-edu-bd",
-    "url": "https://www.rmstu.edu.bd/",
-    "message": "Connecting to Rangamati Science and Technology University official homepage.",
-    "at": "2026-12-05T17:02:40.771Z"
+    "universityId": "pust",
+    "sourceId": "home-pust-https-www-pust-ac-bd",
+    "url": "https://www.pust.ac.bd/",
+    "message": "Connecting to Pabna University of Science and Technology official homepage.",
+    "at": "2026-12-05T19:31:35.424Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "pstu",
+    "sourceId": "home-pstu-https-www-pstu-ac-bd",
+    "url": "https://www.pstu.ac.bd/",
+    "message": "PSTU homepage matches the stored link fingerprint.",
+    "at": "2026-12-05T19:31:36.605Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "pstu",
+    "sourceId": "found-pstu--www-pstu-ac-bd-page-view-phd-admission-circular",
+    "url": "https://www.pstu.ac.bd/page-view/phd-admission-circular",
+    "message": "PSTU linked page is unchanged.",
+    "at": "2026-12-05T19:31:38.101Z"
   },
   {
     "level": "info",
@@ -483,7 +546,7 @@
     "sourceId": "home-pust-https-www-pust-ac-bd",
     "url": "https://www.pust.ac.bd/",
     "message": "PUST homepage matches the stored link fingerprint.",
-    "at": "2026-12-05T17:02:41.326Z"
+    "at": "2026-12-05T19:31:39.050Z"
   },
   {
     "level": "error",
@@ -492,7 +555,43 @@
     "sourceId": "found-pust-0circular-20-20under-20the-20-20prime-20minister",
     "url": "https://pust.ac.bd/includes/images/notices/PhD%20Fellowship%202025%20circular%20%20under%20the%20%20Prime%20Minister&",
     "message": "PUST linked page failed: HTTP 404. The registered URL looks broken.",
-    "at": "2026-12-05T17:02:41.575Z"
+    "at": "2026-12-05T19:31:39.292Z"
+  },
+  {
+    "level": "info",
+    "type": "connect",
+    "universityId": "gstu",
+    "sourceId": "home-gstu-https-www-gstu-edu-bd",
+    "url": "https://www.gstu.edu.bd/",
+    "message": "Connecting to Gopalganj Science & Technology University official homepage.",
+    "at": "2026-12-05T19:31:39.303Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "pstu",
+    "sourceId": "found-pstu-w-pstu-ac-bd-page-view-pmbaemba-admission-notice",
+    "url": "https://www.pstu.ac.bd/page-view/pmbaemba-admission-notice",
+    "message": "PSTU linked page is unchanged.",
+    "at": "2026-12-05T19:31:39.461Z"
+  },
+  {
+    "level": "info",
+    "type": "connect",
+    "universityId": "rmstu",
+    "sourceId": "home-rmstu-https-www-rmstu-edu-bd",
+    "url": "https://www.rmstu.edu.bd/",
+    "message": "Connecting to Rangamati Science and Technology University official homepage.",
+    "at": "2026-12-05T19:31:39.474Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "gstu",
+    "sourceId": "home-gstu-https-www-gstu-edu-bd",
+    "url": "https://www.gstu.edu.bd/",
+    "message": "GSTU homepage matches the stored link fingerprint.",
+    "at": "2026-12-05T19:31:41.749Z"
   },
   {
     "level": "info",
@@ -501,7 +600,7 @@
     "sourceId": "home-jstu-https-bsfmstu-ac-bd",
     "url": "https://bsfmstu.ac.bd/",
     "message": "Skipping JSTU: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:02:41.588Z"
+    "at": "2026-12-05T19:31:41.760Z"
   },
   {
     "level": "info",
@@ -510,7 +609,7 @@
     "sourceId": "home-cstu-https-www-cstu-ac-bd",
     "url": "https://www.cstu.ac.bd/",
     "message": "Skipping CSTU: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:02:41.600Z"
+    "at": "2026-12-05T19:31:41.770Z"
   },
   {
     "level": "info",
@@ -519,7 +618,7 @@
     "sourceId": "home-sstu-https-www-sstu-ac-bd",
     "url": "https://www.sstu.ac.bd/",
     "message": "Skipping SSTU: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:02:41.611Z"
+    "at": "2026-12-05T19:31:41.780Z"
   },
   {
     "level": "info",
@@ -528,7 +627,7 @@
     "sourceId": "home-prstu-https-www-prstu-ac-bd",
     "url": "https://www.prstu.ac.bd/",
     "message": "Skipping PRSTU: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:02:41.623Z"
+    "at": "2026-12-05T19:31:41.790Z"
   },
   {
     "level": "warn",
@@ -537,7 +636,7 @@
     "sourceId": "missing-lstu",
     "url": null,
     "message": "Lakshmipur Science & Technology University has no official website on file. Skipped. Not marked unchanged.",
-    "at": "2026-12-05T17:02:41.635Z"
+    "at": "2026-12-05T19:31:41.799Z"
   },
   {
     "level": "warn",
@@ -546,7 +645,7 @@
     "sourceId": "missing-nrstu",
     "url": null,
     "message": "Narayanganj Science and Technology University has no official website on file. Skipped. Not marked unchanged.",
-    "at": "2026-12-05T17:02:41.646Z"
+    "at": "2026-12-05T19:31:41.809Z"
   },
   {
     "level": "error",
@@ -555,7 +654,7 @@
     "sourceId": "home-mbstu-https-www-mbstu-ac-bd",
     "url": "https://www.mbstu.ac.bd/",
     "message": "MBSTU homepage failed: fetch failed. Will try again next cycle. This is not an unchanged page.",
-    "at": "2026-12-05T17:02:43.958Z"
+    "at": "2026-12-05T19:31:42.029Z"
   },
   {
     "level": "info",
@@ -564,7 +663,7 @@
     "sourceId": "home-bau-https-www-bau-edu-bd",
     "url": "https://www.bau.edu.bd/",
     "message": "Skipping BAU: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:02:43.971Z"
+    "at": "2026-12-05T19:31:42.040Z"
   },
   {
     "level": "info",
@@ -573,7 +672,7 @@
     "sourceId": "home-gau-https-gau-edu-bd",
     "url": "https://gau.edu.bd/",
     "message": "Connecting to Gazipur Agricultural University official homepage.",
-    "at": "2026-12-05T17:02:43.984Z"
+    "at": "2026-12-05T19:31:42.051Z"
   },
   {
     "level": "info",
@@ -582,43 +681,16 @@
     "sourceId": "found-uftb-https-www-uftb-ac-bd-notice",
     "url": "https://www.uftb.ac.bd/notice",
     "message": "UFTB linked page is unchanged.",
-    "at": "2026-12-05T17:02:44.833Z"
-  },
-  {
-    "level": "error",
-    "type": "fail",
-    "universityId": "rmstu",
-    "sourceId": "home-rmstu-https-www-rmstu-edu-bd",
-    "url": "https://www.rmstu.edu.bd/",
-    "message": "RMSTU homepage failed: fetch failed. Will try again next cycle. This is not an unchanged page.",
-    "at": "2026-12-05T17:02:46.276Z"
-  },
-  {
-    "level": "info",
-    "type": "skip",
-    "universityId": "sylau",
-    "sourceId": "home-sylau-https-www-sau-ac-bd",
-    "url": "https://www.sau.ac.bd/",
-    "message": "Skipping SylAU: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:02:46.289Z"
+    "at": "2026-12-05T19:31:43.409Z"
   },
   {
     "level": "info",
     "type": "connect",
-    "universityId": "kau",
-    "sourceId": "home-kau-https-www-kau-edu-bd",
-    "url": "https://www.kau.edu.bd/",
-    "message": "Connecting to Khulna Agricultural University official homepage.",
-    "at": "2026-12-05T17:02:46.301Z"
-  },
-  {
-    "level": "info",
-    "type": "no_change",
     "universityId": "sau",
-    "sourceId": "found-sau-https-www-sau-edu-bd-admission",
-    "url": "https://www.sau.edu.bd/admission",
-    "message": "SAU linked page is unchanged.",
-    "at": "2026-12-05T17:02:46.485Z"
+    "sourceId": "home-sau-https-www-sau-edu-bd",
+    "url": "https://www.sau.edu.bd/",
+    "message": "Connecting to Sher-e-Bangla Agricultural University official homepage.",
+    "at": "2026-12-05T19:31:43.419Z"
   },
   {
     "level": "info",
@@ -627,16 +699,97 @@
     "sourceId": "home-gau-https-gau-edu-bd",
     "url": "https://gau.edu.bd/",
     "message": "GAU homepage matches the stored link fingerprint.",
-    "at": "2026-12-05T17:02:47.926Z"
+    "at": "2026-12-05T19:31:45.189Z"
   },
   {
     "level": "info",
-    "type": "skip",
+    "type": "connect",
+    "universityId": "sylau",
+    "sourceId": "home-sylau-https-www-sau-ac-bd",
+    "url": "https://www.sau.ac.bd/",
+    "message": "Connecting to Sylhet Agricultural University official homepage.",
+    "at": "2026-12-05T19:31:45.199Z"
+  },
+  {
+    "level": "info",
+    "type": "fetched",
+    "universityId": "sau",
+    "sourceId": "home-sau-https-www-sau-edu-bd",
+    "url": "https://www.sau.edu.bd/",
+    "message": "Retrieved SAU homepage.",
+    "at": "2026-12-05T19:31:45.490Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "sau",
+    "sourceId": "home-sau-https-www-sau-edu-bd",
+    "url": "https://www.sau.edu.bd/",
+    "message": "No new documents on SAU.",
+    "at": "2026-12-05T19:31:45.497Z"
+  },
+  {
+    "level": "info",
+    "type": "connect",
+    "universityId": "sau",
+    "sourceId": "found-sau-https-www-sau-edu-bd-admission",
+    "url": "https://www.sau.edu.bd/admission",
+    "message": "Opening linked page for SAU: Admission",
+    "at": "2026-12-05T19:31:45.502Z"
+  },
+  {
+    "level": "error",
+    "type": "fail",
+    "universityId": "rmstu",
+    "sourceId": "home-rmstu-https-www-rmstu-edu-bd",
+    "url": "https://www.rmstu.edu.bd/",
+    "message": "RMSTU homepage failed: fetch failed. Will try again next cycle. This is not an unchanged page.",
+    "at": "2026-12-05T19:31:46.085Z"
+  },
+  {
+    "level": "info",
+    "type": "connect",
+    "universityId": "kau",
+    "sourceId": "home-kau-https-www-kau-edu-bd",
+    "url": "https://www.kau.edu.bd/",
+    "message": "Connecting to Khulna Agricultural University official homepage.",
+    "at": "2026-12-05T19:31:46.096Z"
+  },
+  {
+    "level": "info",
+    "type": "connect",
+    "universityId": "sau",
+    "sourceId": "found-sau-https-www-sau-edu-bd-home-notices",
+    "url": "https://www.sau.edu.bd/home/notices",
+    "message": "Opening linked page for SAU: Notice",
+    "at": "2026-12-05T19:31:46.829Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "sylau",
+    "sourceId": "home-sylau-https-www-sau-ac-bd",
+    "url": "https://www.sau.ac.bd/",
+    "message": "SylAU homepage matches the stored link fingerprint.",
+    "at": "2026-12-05T19:31:47.992Z"
+  },
+  {
+    "level": "info",
+    "type": "connect",
     "universityId": "hau",
     "sourceId": "home-hau-https-www-hau-ac-bd",
     "url": "https://www.hau.ac.bd/",
-    "message": "Skipping HAU: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:02:47.939Z"
+    "message": "Connecting to Hobiganj Agricultural University official homepage.",
+    "at": "2026-12-05T19:31:48.722Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "sylau",
+    "sourceId": "found-sylau-https-sau-ac-bd-notice-view-all-notice",
+    "url": "https://sau.ac.bd/notice/view_all/notice",
+    "message": "SylAU linked page is unchanged.",
+    "at": "2026-12-05T19:31:49.583Z"
   },
   {
     "level": "info",
@@ -645,34 +798,25 @@
     "sourceId": "home-kurau-https-www-kuriau-edu-bd",
     "url": "https://www.kuriau.edu.bd/",
     "message": "Connecting to Kurigram Agricultural University official homepage.",
-    "at": "2026-12-05T17:02:47.951Z"
+    "at": "2026-12-05T19:31:49.593Z"
   },
   {
     "level": "info",
     "type": "no_change",
-    "universityId": "sau",
-    "sourceId": "found-sau-https-www-sau-edu-bd-home-notices",
-    "url": "https://www.sau.edu.bd/home/notices",
-    "message": "SAU linked page is unchanged.",
-    "at": "2026-12-05T17:02:48.390Z"
-  },
-  {
-    "level": "warn",
-    "type": "skip",
-    "universityId": "shau",
-    "sourceId": "missing-shau",
-    "url": null,
-    "message": "Shariatpur Agricultural University has no official website on file. Skipped. Not marked unchanged.",
-    "at": "2026-12-05T17:02:48.404Z"
+    "universityId": "hau",
+    "sourceId": "home-hau-https-www-hau-ac-bd",
+    "url": "https://www.hau.ac.bd/",
+    "message": "HAU homepage matches the stored link fingerprint.",
+    "at": "2026-12-05T19:31:50.957Z"
   },
   {
     "level": "info",
-    "type": "connect",
-    "universityId": "cvasu",
-    "sourceId": "home-cvasu-https-www-cvasu-ac-bd",
-    "url": "https://www.cvasu.ac.bd/",
-    "message": "Connecting to Chittagong Veterinary and Animal Sciences University official homepage.",
-    "at": "2026-12-05T17:02:48.415Z"
+    "type": "no_change",
+    "universityId": "hau",
+    "sourceId": "found-hau-sreneete-vrtir-nimitt-prkasit-vrti-bijngpti-show",
+    "url": "https://hau.ac.bd/notice/20260608113844-10-06-2026-tarikh-hte-11-06-2026-tarikh-prznt-hbignj-krrishi-biswbidzalyer-jnz-nirwacit-prartheederkrrishigucch-vrti-preeksha-2025-2026-sikshabrsh-bivinn-onushde-snatk-level-1semistar-1-sreneete-vrtir-nimitt-prkasit-vrti-bijngpti/show",
+    "message": "HAU linked page is unchanged.",
+    "at": "2026-12-05T19:31:51.960Z"
   },
   {
     "level": "error",
@@ -681,7 +825,34 @@
     "sourceId": "home-kurau-https-www-kuriau-edu-bd",
     "url": "https://www.kuriau.edu.bd/",
     "message": "KurAU homepage failed: HTTP 403. A response that is not a readable document is not a successful check.",
-    "at": "2026-12-05T17:02:52.965Z"
+    "at": "2026-12-05T19:31:52.725Z"
+  },
+  {
+    "level": "warn",
+    "type": "skip",
+    "universityId": "shau",
+    "sourceId": "missing-shau",
+    "url": null,
+    "message": "Shariatpur Agricultural University has no official website on file. Skipped. Not marked unchanged.",
+    "at": "2026-12-05T19:31:52.738Z"
+  },
+  {
+    "level": "info",
+    "type": "connect",
+    "universityId": "cvasu",
+    "sourceId": "home-cvasu-https-www-cvasu-ac-bd",
+    "url": "https://www.cvasu.ac.bd/",
+    "message": "Connecting to Chittagong Veterinary and Animal Sciences University official homepage.",
+    "at": "2026-12-05T19:31:52.748Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "hau",
+    "sourceId": "found-hau-oza-chatr-chatreeder-vrti-sngkrant-bijngpti-show",
+    "url": "https://hau.ac.bd/notice/20250615083124-agamee-18-tarikhe-2y-dhape-2024-25-sikshabrshe-snatk-level-1-semistar-1-sreneete-hbignj-krrishi-biswbidzalze-suzog-paooza-chatr-chatreeder-vrti-sngkrant-bijngpti/show",
+    "message": "HAU linked page is unchanged.",
+    "at": "2026-12-05T19:31:53.320Z"
   },
   {
     "level": "info",
@@ -690,7 +861,7 @@
     "sourceId": "home-bmu-med-https-www-bmu-ac-bd",
     "url": "https://www.bmu.ac.bd/",
     "message": "Connecting to Bangladesh Medical University official homepage.",
-    "at": "2026-12-05T17:02:52.977Z"
+    "at": "2026-12-05T19:31:53.332Z"
   },
   {
     "level": "info",
@@ -699,7 +870,7 @@
     "sourceId": "home-bmu-med-https-www-bmu-ac-bd",
     "url": "https://www.bmu.ac.bd/",
     "message": "BMU homepage matches the stored link fingerprint.",
-    "at": "2026-12-05T17:02:59.165Z"
+    "at": "2026-12-05T19:31:54.748Z"
   },
   {
     "level": "error",
@@ -708,7 +879,7 @@
     "sourceId": "home-kau-https-www-kau-edu-bd",
     "url": "https://www.kau.edu.bd/",
     "message": "KAU homepage failed: fetch failed. Will try again next cycle. This is not an unchanged page.",
-    "at": "2026-12-05T17:03:03.396Z"
+    "at": "2026-12-05T19:31:57.733Z"
   },
   {
     "level": "info",
@@ -717,7 +888,7 @@
     "sourceId": "home-cmu-https-www-cmu-edu-bd",
     "url": "https://www.cmu.edu.bd/",
     "message": "Skipping CMU: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:03:03.411Z"
+    "at": "2026-12-05T19:31:57.744Z"
   },
   {
     "level": "info",
@@ -726,7 +897,7 @@
     "sourceId": "home-rmu-https-www-rmu-ac-bd",
     "url": "https://www.rmu.ac.bd/",
     "message": "Skipping RMU: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:03:03.424Z"
+    "at": "2026-12-05T19:31:57.754Z"
   },
   {
     "level": "info",
@@ -735,25 +906,7 @@
     "sourceId": "home-smu-https-www-bsfmmu-edu-bd",
     "url": "https://www.bsfmmu.edu.bd/",
     "message": "Connecting to Sylhet Medical University official homepage.",
-    "at": "2026-12-05T17:03:03.437Z"
-  },
-  {
-    "level": "error",
-    "type": "fail",
-    "universityId": "cvasu",
-    "sourceId": "home-cvasu-https-www-cvasu-ac-bd",
-    "url": "https://www.cvasu.ac.bd/",
-    "message": "CVASU homepage failed: fetch failed. Will try again next cycle. This is not an unchanged page.",
-    "at": "2026-12-05T17:03:03.899Z"
-  },
-  {
-    "level": "info",
-    "type": "connect",
-    "universityId": "kmu",
-    "sourceId": "home-kmu-https-www-shmu-ac-bd",
-    "url": "https://www.shmu.ac.bd/",
-    "message": "Connecting to Khulna Medical University official homepage.",
-    "at": "2026-12-05T17:03:03.911Z"
+    "at": "2026-12-05T19:31:57.766Z"
   },
   {
     "level": "error",
@@ -762,7 +915,25 @@
     "sourceId": "found-bmu-med--bd-bmu-residency-2027-local-admission-index-php",
     "url": "https://forms.bmu.ac.bd/bmu_residency_2027/local/admission/index.php",
     "message": "BMU linked page failed: HTTP 503. Will try again next cycle. This is not an unchanged page.",
-    "at": "2026-12-05T17:03:14.824Z"
+    "at": "2026-12-05T19:32:00.678Z"
+  },
+  {
+    "level": "error",
+    "type": "fail",
+    "universityId": "cvasu",
+    "sourceId": "home-cvasu-https-www-cvasu-ac-bd",
+    "url": "https://www.cvasu.ac.bd/",
+    "message": "CVASU homepage failed: fetch failed. Will try again next cycle. This is not an unchanged page.",
+    "at": "2026-12-05T19:32:01.337Z"
+  },
+  {
+    "level": "info",
+    "type": "connect",
+    "universityId": "kmu",
+    "sourceId": "home-kmu-https-www-shmu-ac-bd",
+    "url": "https://www.shmu.ac.bd/",
+    "message": "Connecting to Khulna Medical University official homepage.",
+    "at": "2026-12-05T19:32:01.348Z"
   },
   {
     "level": "info",
@@ -771,7 +942,7 @@
     "sourceId": "found-bmu-med-https-www-bmu-ac-bd-notice-1993-from-all",
     "url": "https://www.bmu.ac.bd/notice/1993?from=all",
     "message": "BMU linked page is unchanged.",
-    "at": "2026-12-05T17:03:23.602Z"
+    "at": "2026-12-05T19:32:01.860Z"
   },
   {
     "level": "info",
@@ -780,25 +951,7 @@
     "sourceId": "found-bmu-med-https-www-bmu-ac-bd-notice-1996-from-all",
     "url": "https://www.bmu.ac.bd/notice/1996?from=all",
     "message": "BMU linked page is unchanged.",
-    "at": "2026-12-05T17:03:27.458Z"
-  },
-  {
-    "level": "error",
-    "type": "fail",
-    "universityId": "kiu",
-    "sourceId": "home-kiu-https-bsmru-ac-bd",
-    "url": "https://bsmru.ac.bd/",
-    "message": "KiU homepage failed: timeout. Will try again next cycle. This is not an unchanged page.",
-    "at": "2026-12-05T17:03:29.040Z"
-  },
-  {
-    "level": "info",
-    "type": "connect",
-    "universityId": "bup",
-    "sourceId": "home-bup-https-www-bup-edu-bd",
-    "url": "https://www.bup.edu.bd/",
-    "message": "Connecting to Bangladesh University of Professionals official homepage.",
-    "at": "2026-12-05T17:03:29.054Z"
+    "at": "2026-12-05T19:32:03.894Z"
   },
   {
     "level": "error",
@@ -807,16 +960,16 @@
     "sourceId": "home-smu-https-www-bsfmmu-edu-bd",
     "url": "https://www.bsfmmu.edu.bd/",
     "message": "SMU homepage failed: fetch failed. Will try again next cycle. This is not an unchanged page.",
-    "at": "2026-12-05T17:03:32.672Z"
+    "at": "2026-12-05T19:32:11.575Z"
   },
   {
     "level": "info",
     "type": "connect",
-    "universityId": "mist",
-    "sourceId": "home-mist-https-mist-ac-bd",
-    "url": "https://mist.ac.bd/",
-    "message": "Connecting to Military Institute of Science and Technology official homepage.",
-    "at": "2026-12-05T17:03:32.685Z"
+    "universityId": "bup",
+    "sourceId": "home-bup-https-www-bup-edu-bd",
+    "url": "https://www.bup.edu.bd/",
+    "message": "Connecting to Bangladesh University of Professionals official homepage.",
+    "at": "2026-12-05T19:32:11.587Z"
   },
   {
     "level": "info",
@@ -825,7 +978,7 @@
     "sourceId": "found-bmu-med-https-www-bmu-ac-bd-notice-2009-from-all",
     "url": "https://www.bmu.ac.bd/notice/2009?from=all",
     "message": "BMU linked page is unchanged.",
-    "at": "2026-12-05T17:03:33.678Z"
+    "at": "2026-12-05T19:32:12.715Z"
   },
   {
     "level": "info",
@@ -834,43 +987,7 @@
     "sourceId": "home-bup-https-www-bup-edu-bd",
     "url": "https://www.bup.edu.bd/",
     "message": "BUP homepage matches the stored link fingerprint.",
-    "at": "2026-12-05T17:03:34.219Z"
-  },
-  {
-    "level": "error",
-    "type": "fail",
-    "universityId": "bup",
-    "sourceId": "found-bup-https-www-bup-edu-bd-22-22",
-    "url": "https://www.bup.edu.bd/%22%22",
-    "message": "BUP linked page failed: HTTP 404. The registered URL looks broken.",
-    "at": "2026-12-05T17:03:35.388Z"
-  },
-  {
-    "level": "info",
-    "type": "skip",
-    "universityId": "butex",
-    "sourceId": "home-butex-https-www-butex-edu-bd",
-    "url": "https://www.butex.edu.bd/",
-    "message": "Skipping BUTEX: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:03:35.401Z"
-  },
-  {
-    "level": "info",
-    "type": "skip",
-    "universityId": "maru",
-    "sourceId": "home-maru-https-bmu-edu-bd",
-    "url": "https://bmu.edu.bd/",
-    "message": "Skipping MarU: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:03:35.413Z"
-  },
-  {
-    "level": "info",
-    "type": "skip",
-    "universityId": "aaub",
-    "sourceId": "home-aaub-https-www-aaub-edu-bd",
-    "url": "https://www.aaub.edu.bd/",
-    "message": "Skipping AAUB: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:03:35.425Z"
+    "at": "2026-12-05T19:32:13.621Z"
   },
   {
     "level": "info",
@@ -879,7 +996,25 @@
     "sourceId": "found-bmu-med-https-www-bmu-ac-bd-notice-2014-from-all",
     "url": "https://www.bmu.ac.bd/notice/2014?from=all",
     "message": "BMU linked page is unchanged.",
-    "at": "2026-12-05T17:03:36.148Z"
+    "at": "2026-12-05T19:32:14.753Z"
+  },
+  {
+    "level": "error",
+    "type": "fail",
+    "universityId": "bup",
+    "sourceId": "found-bup-https-www-bup-edu-bd-22-22",
+    "url": "https://www.bup.edu.bd/%22%22",
+    "message": "BUP linked page failed: HTTP 404. The registered URL looks broken.",
+    "at": "2026-12-05T19:32:14.790Z"
+  },
+  {
+    "level": "info",
+    "type": "connect",
+    "universityId": "mist",
+    "sourceId": "home-mist-https-mist-ac-bd",
+    "url": "https://mist.ac.bd/",
+    "message": "Connecting to Military Institute of Science and Technology official homepage.",
+    "at": "2026-12-05T19:32:14.800Z"
   },
   {
     "level": "info",
@@ -888,43 +1023,25 @@
     "sourceId": "found-bmu-med-https-www-bmu-ac-bd-notice-2025-from-all",
     "url": "https://www.bmu.ac.bd/notice/2025?from=all",
     "message": "BMU linked page is unchanged.",
-    "at": "2026-12-05T17:03:41.386Z"
+    "at": "2026-12-05T19:32:20.112Z"
   },
   {
     "level": "error",
     "type": "fail",
-    "universityId": "iut",
-    "sourceId": "found-iut-ttp-admission-iutoic-dhaka-edu-admission-roadmap",
-    "url": "http://admission.iutoic-dhaka.edu/admission-roadmap",
-    "message": "IUT linked page failed: HTTP 503. Will try again next cycle. This is not an unchanged page.",
-    "at": "2026-12-05T17:03:43.356Z"
+    "universityId": "kiu",
+    "sourceId": "home-kiu-https-bsmru-ac-bd",
+    "url": "https://bsmru.ac.bd/",
+    "message": "KiU homepage failed: timeout. Will try again next cycle. This is not an unchanged page.",
+    "at": "2026-12-05T19:32:24.229Z"
   },
   {
     "level": "info",
     "type": "connect",
-    "universityId": "nu",
-    "sourceId": "home-nu-https-www-nu-edu-bd",
-    "url": "https://www.nu.edu.bd/",
-    "message": "Connecting to National University official homepage.",
-    "at": "2026-12-05T17:03:43.370Z"
-  },
-  {
-    "level": "error",
-    "type": "fail",
-    "universityId": "mist",
-    "sourceId": "home-mist-https-mist-ac-bd",
-    "url": "https://mist.ac.bd/",
-    "message": "MIST homepage failed: fetch failed. Will try again next cycle. This is not an unchanged page.",
-    "at": "2026-12-05T17:03:46.471Z"
-  },
-  {
-    "level": "info",
-    "type": "connect",
-    "universityId": "bou",
-    "sourceId": "home-bou-https-www-bou-ac-bd",
-    "url": "https://www.bou.ac.bd/",
-    "message": "Connecting to Bangladesh Open University official homepage.",
-    "at": "2026-12-05T17:03:46.485Z"
+    "universityId": "butex",
+    "sourceId": "home-butex-https-www-butex-edu-bd",
+    "url": "https://www.butex.edu.bd/",
+    "message": "Connecting to Bangladesh University of Textiles official homepage.",
+    "at": "2026-12-05T19:32:24.241Z"
   },
   {
     "level": "info",
@@ -933,16 +1050,79 @@
     "sourceId": "found-bmu-med-https-www-bmu-ac-bd-notice-2029-from-all",
     "url": "https://www.bmu.ac.bd/notice/2029?from=all",
     "message": "BMU linked page is unchanged.",
-    "at": "2026-12-05T17:03:47.801Z"
+    "at": "2026-12-05T19:32:25.614Z"
+  },
+  {
+    "level": "info",
+    "type": "skip",
+    "universityId": "maru",
+    "sourceId": "home-maru-https-bmu-edu-bd",
+    "url": "https://bmu.edu.bd/",
+    "message": "Skipping MarU: last check is still inside its revisit window.",
+    "at": "2026-12-05T19:32:25.626Z"
+  },
+  {
+    "level": "info",
+    "type": "skip",
+    "universityId": "aaub",
+    "sourceId": "home-aaub-https-www-aaub-edu-bd",
+    "url": "https://www.aaub.edu.bd/",
+    "message": "Skipping AAUB: last check is still inside its revisit window.",
+    "at": "2026-12-05T19:32:25.636Z"
+  },
+  {
+    "level": "error",
+    "type": "fail",
+    "universityId": "mist",
+    "sourceId": "home-mist-https-mist-ac-bd",
+    "url": "https://mist.ac.bd/",
+    "message": "MIST homepage failed: fetch failed. Will try again next cycle. This is not an unchanged page.",
+    "at": "2026-12-05T19:32:31.176Z"
   },
   {
     "level": "info",
     "type": "connect",
-    "universityId": "iau",
-    "sourceId": "home-iau-https-www-iau-edu-bd",
-    "url": "https://www.iau.edu.bd/",
-    "message": "Connecting to Islamic Arabic University official homepage.",
-    "at": "2026-12-05T17:03:47.815Z"
+    "universityId": "nu",
+    "sourceId": "home-nu-https-www-nu-edu-bd",
+    "url": "https://www.nu.edu.bd/",
+    "message": "Connecting to National University official homepage.",
+    "at": "2026-12-05T19:32:31.187Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "butex",
+    "sourceId": "home-butex-https-www-butex-edu-bd",
+    "url": "https://www.butex.edu.bd/",
+    "message": "BUTEX homepage matches the stored link fingerprint.",
+    "at": "2026-12-05T19:32:31.419Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "butex",
+    "sourceId": "found-butex-https-www-butex-edu-bd-feed",
+    "url": "https://www.butex.edu.bd/feed",
+    "message": "BUTEX linked page is unchanged.",
+    "at": "2026-12-05T19:32:33.071Z"
+  },
+  {
+    "level": "error",
+    "type": "fail",
+    "universityId": "iut",
+    "sourceId": "found-iut-ttp-admission-iutoic-dhaka-edu-admission-roadmap",
+    "url": "http://admission.iutoic-dhaka.edu/admission-roadmap",
+    "message": "IUT linked page failed: HTTP 503. Will try again next cycle. This is not an unchanged page.",
+    "at": "2026-12-05T19:32:34.243Z"
+  },
+  {
+    "level": "info",
+    "type": "connect",
+    "universityId": "bou",
+    "sourceId": "home-bou-https-www-bou-ac-bd",
+    "url": "https://www.bou.ac.bd/",
+    "message": "Connecting to Bangladesh Open University official homepage.",
+    "at": "2026-12-05T19:32:34.254Z"
   },
   {
     "level": "info",
@@ -951,7 +1131,16 @@
     "sourceId": "home-bou-https-www-bou-ac-bd",
     "url": "https://www.bou.ac.bd/",
     "message": "BOU homepage matches the stored link fingerprint.",
-    "at": "2026-12-05T17:03:49.229Z"
+    "at": "2026-12-05T19:32:41.037Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "butex",
+    "sourceId": "found-butex--aa-e0-a6-b0-e0-a6-bf-e0-a6-ac-e0-a6-b0-e0-a7-8d",
+    "url": "https://www.butex.edu.bd/%e0%a6%aa%e0%a6%b0%e0%a7%80%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a6%be-%e0%a6%b6%e0%a7%81%e0%a6%b0%e0%a7%81%e0%a6%b0-%e0%a6%b8%e0%a6%ae%e0%a7%9f-%e0%a6%aa%e0%a6%b0%e0%a6%bf%e0%a6%ac%e0%a6%b0%e0%a7%8d",
+    "message": "BUTEX linked page is unchanged.",
+    "at": "2026-12-05T19:32:41.692Z"
   },
   {
     "level": "info",
@@ -960,7 +1149,7 @@
     "sourceId": "found-bou-https-www-bou-ac-bd-noticeboard-admission",
     "url": "https://www.bou.ac.bd/NoticeBoard/Admission",
     "message": "BOU linked page is unchanged.",
-    "at": "2026-12-05T17:03:50.653Z"
+    "at": "2026-12-05T19:32:42.339Z"
   },
   {
     "level": "info",
@@ -969,34 +1158,52 @@
     "sourceId": "found-bou-https-www-bou-ac-bd-bou-admission",
     "url": "https://www.bou.ac.bd/BOU/Admission",
     "message": "BOU linked page is unchanged.",
-    "at": "2026-12-05T17:03:52.006Z"
+    "at": "2026-12-05T19:32:43.678Z"
   },
   {
     "level": "info",
     "type": "connect",
-    "universityId": "nsu",
-    "sourceId": "home-nsu-https-www-northsouth-edu",
-    "url": "https://www.northsouth.edu/",
-    "message": "Connecting to North South University official homepage.",
-    "at": "2026-12-05T17:03:52.019Z"
-  },
-  {
-    "level": "error",
-    "type": "fail",
-    "universityId": "nsu",
-    "sourceId": "home-nsu-https-www-northsouth-edu",
-    "url": "https://www.northsouth.edu/",
-    "message": "NSU homepage failed: HTTP 403. A response that is not a readable document is not a successful check.",
-    "at": "2026-12-05T17:04:04.974Z"
+    "universityId": "iau",
+    "sourceId": "home-iau-https-www-iau-edu-bd",
+    "url": "https://www.iau.edu.bd/",
+    "message": "Connecting to Islamic Arabic University official homepage.",
+    "at": "2026-12-05T19:32:43.688Z"
   },
   {
     "level": "info",
-    "type": "connect",
-    "universityId": "bracu",
-    "sourceId": "home-bracu-https-www-bracu-ac-bd",
-    "url": "https://www.bracu.ac.bd/",
-    "message": "Connecting to BRAC University official homepage.",
-    "at": "2026-12-05T17:04:04.988Z"
+    "type": "no_change",
+    "universityId": "butex",
+    "sourceId": "found-butex--b9-e0-a7-87-e0-a6-b0-e0-a7-a7-e0-a7-af-e0-a7-a7",
+    "url": "https://www.butex.edu.bd/%e0%a6%85%e0%a6%a7%e0%a6%bf%e0%a6%ad%e0%a7%81%e0%a6%95%e0%a7%8d%e0%a6%a4-%e0%a6%95%e0%a6%b2%e0%a7%87%e0%a6%9c%e0%a6%b8%e0%a6%ae%e0%a7%82%e0%a6%b9%e0%a7%87%e0%a6%b0-%e0%a7%a7%e0%a7%af-%e0%a7%a7",
+    "message": "BUTEX linked page is unchanged.",
+    "at": "2026-12-05T19:32:50.995Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "butex",
+    "sourceId": "found-butex-g-undergraduate-admission-l1-t1-2026-27-circular",
+    "url": "https://www.butex.edu.bd/bsc-in-textile-engineering-undergraduate-admission-l1-t1-2026-27-circular",
+    "message": "BUTEX linked page is unchanged.",
+    "at": "2026-12-05T19:32:53.778Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "butex",
+    "sourceId": "found-butex--mba-in-textiles-program-10th-batch-2nd-semester",
+    "url": "https://www.butex.edu.bd/re-admission-notice-of-mba-in-textiles-program-10th-batch-2nd-semester",
+    "message": "BUTEX linked page is unchanged.",
+    "at": "2026-12-05T19:32:56.583Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "butex",
+    "sourceId": "found-butex-cancellation-notice-bsc-in-textile-engineering-7",
+    "url": "https://www.butex.edu.bd/admission-cancellation-notice-bsc-in-textile-engineering-7",
+    "message": "BUTEX linked page is unchanged.",
+    "at": "2026-12-05T19:32:59.271Z"
   },
   {
     "level": "error",
@@ -1005,7 +1212,43 @@
     "sourceId": "home-kmu-https-www-shmu-ac-bd",
     "url": "https://www.shmu.ac.bd/",
     "message": "KMU homepage failed: timeout. Will try again next cycle. This is not an unchanged page.",
-    "at": "2026-12-05T17:04:07.776Z"
+    "at": "2026-12-05T19:33:00.436Z"
+  },
+  {
+    "level": "info",
+    "type": "connect",
+    "universityId": "nsu",
+    "sourceId": "home-nsu-https-www-northsouth-edu",
+    "url": "https://www.northsouth.edu/",
+    "message": "Connecting to North South University official homepage.",
+    "at": "2026-12-05T19:33:00.447Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "butex",
+    "sourceId": "found-butex-c-in-textile-engineering-l4-t2-session-2024-25-2",
+    "url": "https://www.butex.edu.bd/re-admission-notice-of-b-sc-in-textile-engineering-l4-t2-session-2024-25-2",
+    "message": "BUTEX linked page is unchanged.",
+    "at": "2026-12-05T19:33:02.135Z"
+  },
+  {
+    "level": "info",
+    "type": "connect",
+    "universityId": "bracu",
+    "sourceId": "home-bracu-https-www-bracu-ac-bd",
+    "url": "https://www.bracu.ac.bd/",
+    "message": "Connecting to BRAC University official homepage.",
+    "at": "2026-12-05T19:33:02.146Z"
+  },
+  {
+    "level": "error",
+    "type": "fail",
+    "universityId": "nsu",
+    "sourceId": "home-nsu-https-www-northsouth-edu",
+    "url": "https://www.northsouth.edu/",
+    "message": "NSU homepage failed: HTTP 403. A response that is not a readable document is not a successful check.",
+    "at": "2026-12-05T19:33:03.154Z"
   },
   {
     "level": "info",
@@ -1014,7 +1257,7 @@
     "sourceId": "home-iub-https-www-iub-edu-bd",
     "url": "https://www.iub.edu.bd/",
     "message": "Connecting to Independent University, Bangladesh official homepage.",
-    "at": "2026-12-05T17:04:07.789Z"
+    "at": "2026-12-05T19:33:03.165Z"
   },
   {
     "level": "error",
@@ -1023,34 +1266,7 @@
     "sourceId": "home-bracu-https-www-bracu-ac-bd",
     "url": "https://www.bracu.ac.bd/",
     "message": "BRACU homepage failed: HTTP 403. A response that is not a readable document is not a successful check.",
-    "at": "2026-12-05T17:04:08.832Z"
-  },
-  {
-    "level": "error",
-    "type": "fail",
-    "universityId": "aust",
-    "sourceId": "found-aust-us-of-undergraduate-admission-test-for-fall-2022",
-    "url": "http://admission.aust.edu/syllabus-of-undergraduate-admission-test-for-fall-2022",
-    "message": "AUST linked page failed: HTTP 404. The registered URL looks broken.",
-    "at": "2026-12-05T17:04:11.164Z"
-  },
-  {
-    "level": "info",
-    "type": "no_change",
-    "universityId": "aiub",
-    "sourceId": "found-aiub-exam-except-llb-b-pharm-of-spring-2026-27-slot-1",
-    "url": "https://www.aiub.edu/admission-test-written-exam-except-llb--b-pharm-of-spring-2026-27-slot-1",
-    "message": "AIUB linked page is unchanged.",
-    "at": "2026-12-05T17:04:13.825Z"
-  },
-  {
-    "level": "info",
-    "type": "no_change",
-    "universityId": "aiub",
-    "sourceId": "found-aiub-on-of-spring-2026-27-slot-2-only-for-llb-b-pharm",
-    "url": "https://www.aiub.edu/seat-plan-for-admission-test-written-examination-of-spring-2026-27-slot-2--only-for-llb--b-pharm",
-    "message": "AIUB linked page is unchanged.",
-    "at": "2026-12-05T17:04:15.039Z"
+    "at": "2026-12-05T19:33:03.167Z"
   },
   {
     "level": "error",
@@ -1059,7 +1275,88 @@
     "sourceId": "home-iau-https-www-iau-edu-bd",
     "url": "https://www.iau.edu.bd/",
     "message": "IAU homepage failed: fetch failed. Will try again next cycle. This is not an unchanged page.",
-    "at": "2026-12-05T17:04:20.105Z"
+    "at": "2026-12-05T19:33:03.344Z"
+  },
+  {
+    "level": "info",
+    "type": "connect",
+    "universityId": "aiub",
+    "sourceId": "home-aiub-https-www-aiub-edu",
+    "url": "https://www.aiub.edu/",
+    "message": "Connecting to American International University-Bangladesh official homepage.",
+    "at": "2026-12-05T19:33:03.354Z"
+  },
+  {
+    "level": "error",
+    "type": "fail",
+    "universityId": "aust",
+    "sourceId": "found-aust-us-of-undergraduate-admission-test-for-fall-2022",
+    "url": "http://admission.aust.edu/syllabus-of-undergraduate-admission-test-for-fall-2022",
+    "message": "AUST linked page failed: HTTP 404. The registered URL looks broken.",
+    "at": "2026-12-05T19:33:05.120Z"
+  },
+  {
+    "level": "info",
+    "type": "connect",
+    "universityId": "ewu",
+    "sourceId": "home-ewu-https-www-ewubd-edu",
+    "url": "https://www.ewubd.edu/",
+    "message": "Connecting to East West University official homepage.",
+    "at": "2026-12-05T19:33:05.131Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "aiub",
+    "sourceId": "home-aiub-https-www-aiub-edu",
+    "url": "https://www.aiub.edu/",
+    "message": "AIUB homepage matches the stored link fingerprint.",
+    "at": "2026-12-05T19:33:05.425Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "aiub",
+    "sourceId": "found-aiub-exam-except-llb-b-pharm-of-spring-2026-27-slot-1",
+    "url": "https://www.aiub.edu/admission-test-written-exam-except-llb--b-pharm-of-spring-2026-27-slot-1",
+    "message": "AIUB linked page is unchanged.",
+    "at": "2026-12-05T19:33:06.594Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "ewu",
+    "sourceId": "home-ewu-https-www-ewubd-edu",
+    "url": "https://www.ewubd.edu/",
+    "message": "EWU homepage matches the stored link fingerprint.",
+    "at": "2026-12-05T19:33:07.705Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "aiub",
+    "sourceId": "found-aiub-on-of-spring-2026-27-slot-2-only-for-llb-b-pharm",
+    "url": "https://www.aiub.edu/seat-plan-for-admission-test-written-examination-of-spring-2026-27-slot-2--only-for-llb--b-pharm",
+    "message": "AIUB linked page is unchanged.",
+    "at": "2026-12-05T19:33:07.760Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "aiub",
+    "sourceId": "found-aiub-6-27-except-llb-b-pharm-of-spring-2026-27-slot-1",
+    "url": "https://www.aiub.edu/admission-test-written-result-and-viva-schedule-of-spring-2026-27-except-llb--b-pharm-of-spring-2026-27-slot-1",
+    "message": "AIUB linked page is unchanged.",
+    "at": "2026-12-05T19:33:08.931Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "aiub",
+    "sourceId": "found-aiub-chedule-of-spring-2026-27llb-b-pharm-only-slot-2",
+    "url": "https://www.aiub.edu/admission-test-written-result-and-viva-schedule-of-spring-2026-27llb--b-pharm-only-slot-2",
+    "message": "AIUB linked page is unchanged.",
+    "at": "2026-12-05T19:33:10.098Z"
   },
   {
     "level": "info",
@@ -1068,7 +1365,7 @@
     "sourceId": "found-uiu-https-www-uiu-ac-bd-sitemap-xml",
     "url": "https://www.uiu.ac.bd/sitemap.xml",
     "message": "UIU linked page is unchanged.",
-    "at": "2026-12-05T17:04:23.885Z"
+    "at": "2026-12-05T19:33:13.452Z"
   },
   {
     "level": "info",
@@ -1077,7 +1374,7 @@
     "sourceId": "found-diu-https-daffodilvarsity-edu-bd-sitemap-xml",
     "url": "https://daffodilvarsity.edu.bd/sitemap.xml",
     "message": "DIU linked page is unchanged.",
-    "at": "2026-12-05T17:04:26.253Z"
+    "at": "2026-12-05T19:33:14.790Z"
   },
   {
     "level": "info",
@@ -1086,7 +1383,7 @@
     "sourceId": "home-uap-https-www-uap-bd-edu",
     "url": "https://www.uap-bd.edu/",
     "message": "Skipping UAP: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:04:26.265Z"
+    "at": "2026-12-05T19:33:14.801Z"
   },
   {
     "level": "info",
@@ -1095,7 +1392,7 @@
     "sourceId": "home-ulab-https-ulab-edu-bd",
     "url": "https://ulab.edu.bd/",
     "message": "Connecting to University of Liberal Arts Bangladesh official homepage.",
-    "at": "2026-12-05T17:04:26.277Z"
+    "at": "2026-12-05T19:33:14.811Z"
   },
   {
     "level": "info",
@@ -1104,7 +1401,16 @@
     "sourceId": "home-ulab-https-ulab-edu-bd",
     "url": "https://ulab.edu.bd/",
     "message": "ULAB homepage matches the stored link fingerprint.",
-    "at": "2026-12-05T17:04:33.067Z"
+    "at": "2026-12-05T19:33:16.230Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "ulab",
+    "sourceId": "found-ulab-https-ulab-edu-bd-notice-board",
+    "url": "https://ulab.edu.bd/notice-board",
+    "message": "ULAB linked page is unchanged.",
+    "at": "2026-12-05T19:33:17.771Z"
   },
   {
     "level": "info",
@@ -1113,7 +1419,7 @@
     "sourceId": "found-ulab--undergraduate-admission-test-result-spring-2027",
     "url": "https://ulab.edu.bd/2026/12/04/undergraduate-admission-test-result-spring-2027",
     "message": "ULAB linked page is unchanged.",
-    "at": "2026-12-05T17:04:36.271Z"
+    "at": "2026-12-05T19:33:19.214Z"
   },
   {
     "level": "info",
@@ -1122,7 +1428,7 @@
     "sourceId": "home-iubat-https-www-iubat-edu",
     "url": "https://www.iubat.edu/",
     "message": "Skipping IUBAT: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:04:36.284Z"
+    "at": "2026-12-05T19:33:19.224Z"
   },
   {
     "level": "info",
@@ -1131,7 +1437,7 @@
     "sourceId": "home-bubt-https-www-bubt-edu-bd",
     "url": "https://www.bubt.edu.bd/",
     "message": "Skipping BUBT: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:04:36.297Z"
+    "at": "2026-12-05T19:33:19.234Z"
   },
   {
     "level": "info",
@@ -1140,7 +1446,7 @@
     "sourceId": "home-seu-https-www-seu-edu-bd",
     "url": "https://www.seu.edu.bd/",
     "message": "Connecting to Southeast University official homepage.",
-    "at": "2026-12-05T17:04:37.838Z"
+    "at": "2026-12-05T19:33:20.287Z"
   },
   {
     "level": "error",
@@ -1149,7 +1455,7 @@
     "sourceId": "home-seu-https-www-seu-edu-bd",
     "url": "https://www.seu.edu.bd/",
     "message": "SEU homepage failed: HTTP 403. A response that is not a readable document is not a successful check.",
-    "at": "2026-12-05T17:04:38.893Z"
+    "at": "2026-12-05T19:33:21.259Z"
   },
   {
     "level": "info",
@@ -1158,7 +1464,7 @@
     "sourceId": "found-iiuc-https-web-iiuc-ac-bd-home-test-result",
     "url": "https://web.iiuc.ac.bd/home/test-result",
     "message": "IIUC linked page is unchanged.",
-    "at": "2026-12-05T17:04:39.937Z"
+    "at": "2026-12-05T19:33:22.232Z"
   },
   {
     "level": "error",
@@ -1167,7 +1473,7 @@
     "sourceId": "found-iiuc-https-www-iiuc-ac-bd-home-notice-1149",
     "url": "https://www.iiuc.ac.bd/home/notice/1149",
     "message": "IIUC linked page failed: HTTP 404. The registered URL looks broken.",
-    "at": "2026-12-05T17:04:40.954Z"
+    "at": "2026-12-05T19:33:23.105Z"
   },
   {
     "level": "error",
@@ -1176,7 +1482,7 @@
     "sourceId": "found-iiuc-https-www-iiuc-ac-bd-web-notice-1440",
     "url": "https://www.iiuc.ac.bd/web/notice/1440",
     "message": "IIUC linked page failed: HTTP 500. A response that is not a readable document is not a successful check.",
-    "at": "2026-12-05T17:04:42.208Z"
+    "at": "2026-12-05T19:33:24.343Z"
   },
   {
     "level": "error",
@@ -1185,7 +1491,7 @@
     "sourceId": "found-iiuc-https-www-iiuc-ac-bd-web-notice-1442",
     "url": "https://www.iiuc.ac.bd/web/notice/1442",
     "message": "IIUC linked page failed: HTTP 500. A response that is not a readable document is not a successful check.",
-    "at": "2026-12-05T17:04:43.455Z"
+    "at": "2026-12-05T19:33:25.557Z"
   },
   {
     "level": "info",
@@ -1194,7 +1500,7 @@
     "sourceId": "home-uits-https-www-uits-edu-bd",
     "url": "https://www.uits.edu.bd/",
     "message": "Skipping UITS: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:04:43.469Z"
+    "at": "2026-12-05T19:33:25.568Z"
   },
   {
     "level": "info",
@@ -1203,7 +1509,7 @@
     "sourceId": "home-puc-https-www-puc-ac-bd",
     "url": "https://www.puc.ac.bd/",
     "message": "Skipping PUC: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:04:43.481Z"
+    "at": "2026-12-05T19:33:25.578Z"
   },
   {
     "level": "info",
@@ -1212,34 +1518,7 @@
     "sourceId": "home-lus-https-www-lus-ac-bd",
     "url": "https://www.lus.ac.bd/",
     "message": "Connecting to Leading University official homepage.",
-    "at": "2026-12-05T17:04:43.493Z"
-  },
-  {
-    "level": "error",
-    "type": "fail",
-    "universityId": "nu",
-    "sourceId": "home-nu-https-www-nu-edu-bd",
-    "url": "https://www.nu.edu.bd/",
-    "message": "NU homepage failed: timeout. Will try again next cycle. This is not an unchanged page.",
-    "at": "2026-12-05T17:04:43.494Z"
-  },
-  {
-    "level": "info",
-    "type": "no_change",
-    "universityId": "eastern",
-    "sourceId": "found-eastern-https-www-easternuni-edu-bd-sitemap-xml",
-    "url": "https://www.easternuni.edu.bd/sitemap.xml",
-    "message": "EU linked page is unchanged.",
-    "at": "2026-12-05T17:04:44.465Z"
-  },
-  {
-    "level": "info",
-    "type": "connect",
-    "universityId": "baust",
-    "sourceId": "home-baust-https-www-baust-edu-bd",
-    "url": "https://www.baust.edu.bd/",
-    "message": "Connecting to Bangladesh Army University of Science and Technology official homepage.",
-    "at": "2026-12-05T17:04:44.478Z"
+    "at": "2026-12-05T19:33:25.588Z"
   },
   {
     "level": "error",
@@ -1248,7 +1527,34 @@
     "sourceId": "home-lus-https-www-lus-ac-bd",
     "url": "https://www.lus.ac.bd/",
     "message": "LUS homepage failed: HTTP 403. A response that is not a readable document is not a successful check.",
-    "at": "2026-12-05T17:04:45.680Z"
+    "at": "2026-12-05T19:33:27.581Z"
+  },
+  {
+    "level": "error",
+    "type": "fail",
+    "universityId": "nu",
+    "sourceId": "home-nu-https-www-nu-edu-bd",
+    "url": "https://www.nu.edu.bd/",
+    "message": "NU homepage failed: timeout. Will try again next cycle. This is not an unchanged page.",
+    "at": "2026-12-05T19:33:28.518Z"
+  },
+  {
+    "level": "info",
+    "type": "connect",
+    "universityId": "baust",
+    "sourceId": "home-baust-https-www-baust-edu-bd",
+    "url": "https://www.baust.edu.bd/",
+    "message": "Connecting to Bangladesh Army University of Science and Technology official homepage.",
+    "at": "2026-12-05T19:33:28.530Z"
+  },
+  {
+    "level": "info",
+    "type": "no_change",
+    "universityId": "eastern",
+    "sourceId": "found-eastern-https-www-easternuni-edu-bd-sitemap-xml",
+    "url": "https://www.easternuni.edu.bd/sitemap.xml",
+    "message": "EU linked page is unchanged.",
+    "at": "2026-12-05T19:33:28.678Z"
   },
   {
     "level": "info",
@@ -1257,7 +1563,7 @@
     "sourceId": "home-stamford-https-www-stamforduniversity-edu-bd",
     "url": "https://www.stamforduniversity.edu.bd/",
     "message": "Skipping SUB: last check is still inside its revisit window.",
-    "at": "2026-12-05T17:04:45.693Z"
+    "at": "2026-12-05T19:33:28.689Z"
   },
   {
     "level": "warn",
@@ -1266,25 +1572,52 @@
     "sourceId": "missing-gst",
     "url": null,
     "message": "GST Cluster — General, Science and Technology has no official website on file. Skipped. Not marked unchanged.",
-    "at": "2026-12-05T17:04:45.705Z"
+    "at": "2026-12-05T19:33:28.698Z"
+  },
+  {
+    "level": "info",
+    "type": "connect",
+    "universityId": "agri",
+    "sourceId": "home-agri-https-www-sau-edu-bd",
+    "url": "https://www.sau.edu.bd/",
+    "message": "Connecting to Agricultural Cluster — nine universities official homepage.",
+    "at": "2026-12-05T19:33:28.707Z"
+  },
+  {
+    "level": "info",
+    "type": "fetched",
+    "universityId": "agri",
+    "sourceId": "home-agri-https-www-sau-edu-bd",
+    "url": "https://www.sau.edu.bd/",
+    "message": "Retrieved AGRI homepage.",
+    "at": "2026-12-05T19:33:28.707Z"
   },
   {
     "level": "info",
     "type": "no_change",
+    "universityId": "agri",
+    "sourceId": "home-agri-https-www-sau-edu-bd",
+    "url": "https://www.sau.edu.bd/",
+    "message": "No new documents on AGRI.",
+    "at": "2026-12-05T19:33:28.712Z"
+  },
+  {
+    "level": "info",
+    "type": "connect",
     "universityId": "agri",
     "sourceId": "found-agri-https-www-sau-edu-bd-admission",
     "url": "https://www.sau.edu.bd/admission",
-    "message": "AGRI linked page is unchanged.",
-    "at": "2026-12-05T17:04:45.717Z"
+    "message": "Opening linked page for AGRI: Admission",
+    "at": "2026-12-05T19:33:28.715Z"
   },
   {
     "level": "info",
-    "type": "no_change",
+    "type": "connect",
     "universityId": "agri",
     "sourceId": "found-agri-https-www-sau-edu-bd-home-notices",
     "url": "https://www.sau.edu.bd/home/notices",
-    "message": "AGRI linked page is unchanged.",
-    "at": "2026-12-05T17:04:45.717Z"
+    "message": "Opening linked page for AGRI: Notice",
+    "at": "2026-12-05T19:33:28.720Z"
   },
   {
     "level": "info",
@@ -1293,7 +1626,7 @@
     "sourceId": "home-dghs-https-www-dghs-gov-bd",
     "url": "https://www.dghs.gov.bd/",
     "message": "Connecting to Medical and Dental Admission — DGHS official homepage.",
-    "at": "2026-12-05T17:04:45.729Z"
+    "at": "2026-12-05T19:33:28.736Z"
   },
   {
     "level": "info",
@@ -1302,7 +1635,7 @@
     "sourceId": "home-baust-https-www-baust-edu-bd",
     "url": "https://baust.edu.bd/",
     "message": "Retrieved BAUST homepage.",
-    "at": "2026-12-05T17:04:45.737Z"
+    "at": "2026-12-05T19:33:29.862Z"
   },
   {
     "level": "info",
@@ -1311,7 +1644,7 @@
     "sourceId": "home-baust-https-www-baust-edu-bd",
     "url": "https://www.baust.edu.bd/",
     "message": "No new documents on BAUST.",
-    "at": "2026-12-05T17:04:45.740Z"
+    "at": "2026-12-05T19:33:29.864Z"
   },
   {
     "level": "info",
@@ -1320,7 +1653,7 @@
     "sourceId": "found-baust-tices-admission-notice-winter-2027-limited-seats",
     "url": "https://baust.edu.bd/archive/notices/admission-notice-winter-2027-limited-seats",
     "message": "Opening linked page for BAUST: Admission Notice: Winter 2027 (Limited Seats) 30/11/2026",
-    "at": "2026-12-05T17:04:45.743Z"
+    "at": "2026-12-05T19:33:29.866Z"
   },
   {
     "level": "info",
@@ -1329,16 +1662,7 @@
     "sourceId": "found-baust-rchive-notices-admission-test-result-winter-2027",
     "url": "https://baust.edu.bd/archive/notices/admission-test-result-winter-2027",
     "message": "Opening linked page for BAUST: Admission Test Result (Winter 2027)",
-    "at": "2026-12-05T17:04:46.056Z"
-  },
-  {
-    "level": "error",
-    "type": "fail",
-    "universityId": "ewu",
-    "sourceId": "found-ewu-https-result-ewubd-edu",
-    "url": "https://result.ewubd.edu/",
-    "message": "EWU linked page failed: timeout. Will try again next cycle. This is not an unchanged page.",
-    "at": "2026-12-05T17:04:46.854Z"
+    "at": "2026-12-05T19:33:30.117Z"
   },
   {
     "level": "info",
@@ -1347,7 +1671,7 @@
     "sourceId": "home-dghs-https-www-dghs-gov-bd",
     "url": "https://www.dghs.gov.bd/",
     "message": "DGHS homepage matches the stored link fingerprint.",
-    "at": "2026-12-05T17:04:48.609Z"
+    "at": "2026-12-05T19:33:31.141Z"
   },
   {
     "level": "error",
@@ -1356,7 +1680,16 @@
     "sourceId": "found-dghs-https-csc-dghs-gov-bd-acr-notices",
     "url": "https://csc.dghs.gov.bd/acr/notices",
     "message": "DGHS linked page failed: HTTP 403. A response that is not a readable document is not a successful check.",
-    "at": "2026-12-05T17:04:50.257Z"
+    "at": "2026-12-05T19:33:32.789Z"
+  },
+  {
+    "level": "error",
+    "type": "fail",
+    "universityId": "ewu",
+    "sourceId": "found-ewu-https-result-ewubd-edu",
+    "url": "https://result.ewubd.edu/",
+    "message": "EWU linked page failed: timeout. Will try again next cycle. This is not an unchanged page.",
+    "at": "2026-12-05T19:33:39.506Z"
   },
   {
     "level": "error",
@@ -1365,7 +1698,7 @@
     "sourceId": "home-iub-https-www-iub-edu-bd",
     "url": "https://www.iub.edu.bd/",
     "message": "IUB homepage failed: timeout. Will try again next cycle. This is not an unchanged page.",
-    "at": "2026-12-05T17:05:12.296Z"
+    "at": "2026-12-05T19:34:07.663Z"
   },
   {
     "level": "info",
@@ -1374,6 +1707,6 @@
     "sourceId": null,
     "url": null,
     "message": "Discovery cycle finished. Checked 299, reached 262, failed 37. No admission date was published.",
-    "at": "2026-12-05T17:05:12.309Z"
+    "at": "2026-12-05T19:34:07.675Z"
   }
 ]
