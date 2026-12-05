@@ -1,5 +1,23 @@
 [
   {
+    "id": "0ca016788a3a84af",
+    "headline": "আর্মি আইবিএ সিলেটে বিবিএ ভর্তি পরীক্ষা ৩০ জানুয়ারি",
+    "summary": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালসের (বিইউপি) অধিভুক্ত আর্মি ইনস্টিটিউট অব বিজনেস অ্যাডমিনিস্ট্রেশন (এআইবিএ) সিলেটের বিবিএ প্রোগ্রামে ২০২৬-২৭ শিক্ষাবর্ষে ভর্তি কার্যক্রম শুরু হয়েছে।",
+    "sourceId": "prothom-alo",
+    "sourceName": "Prothom Alo",
+    "sourceUrl": "https://www.prothomalo.com/education/admission/k3sarbqno4",
+    "sourceCategory": "news",
+    "platform": "web",
+    "verification": "reported",
+    "publishedAt": "2026-12-05T05:13:54.000Z",
+    "discoveredAt": "2026-12-05T07:31:25.477Z",
+    "contentHash": "0ca016788a3a84afa07db2562a8421a62f159b6a834e7c367846ca88f9583659",
+    "importance": "normal",
+    "origin": "crawled",
+    "classifier": "heuristic",
+    "aiModel": null
+  },
+  {
     "id": "9ddfaa128c33973a",
     "headline": "Two new private medical colleges get govt nod, two others regain approval",
     "summary": "None of the four included in admission circular for next academic session",
