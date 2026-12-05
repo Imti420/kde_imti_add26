@@ -23421,5 +23421,33 @@
     "shortName": "BUTEX",
     "downloaded": false,
     "disposition": "new"
+  },
+  {
+    "url": "https://www.iu.ac.bd/public/images/notice/5a751facb399027f872e450b1adf7fd4.pdf",
+    "foundOn": "https://www.iu.ac.bd/",
+    "foundAt": "2026-12-05T11:12:12.297Z",
+    "title": "Dissemination of Chinese government scholarship 2027-2028 (type A) CIRCULAR AND POSTERS · 05",
+    "kind": "pdf",
+    "score": 10,
+    "sameSite": true,
+    "id": "iu:https://www.iu.ac.bd/public/images/notice/5a751facb399027f872e450b1adf7fd4.pdf",
+    "universityId": "iu",
+    "shortName": "IU",
+    "downloaded": false,
+    "disposition": "new"
+  },
+  {
+    "url": "https://www.bmu.ac.bd/notice/2029?from=all",
+    "foundOn": "https://www.bmu.ac.bd/",
+    "foundAt": "2026-12-05T11:12:59.094Z",
+    "title": "05 Dec 2026 Admission Test Result of MD/MS Phase-A Residency Program March 2027 (Faculty of Basic Science &amp; Paraclinical Science) NEW",
+    "kind": "page",
+    "score": 12,
+    "sameSite": true,
+    "id": "bmu-med:https://www.bmu.ac.bd/notice/2029?from=all",
+    "universityId": "bmu-med",
+    "shortName": "BMU",
+    "downloaded": false,
+    "disposition": "new"
   }
 ]

@@ -43,7 +43,7 @@
     },
     {
       "origin": "https://www.juniv.edu",
-      "fetchedAt": "2026-12-04T06:05:48.637Z",
+      "fetchedAt": "2026-12-05T11:12:06.915Z",
       "body": "User-agent: *\nDisallow:\n"
     },
     {
@@ -53,7 +53,7 @@
     },
     {
       "origin": "https://www.iu.ac.bd",
-      "fetchedAt": "2026-12-04T06:05:51.992Z",
+      "fetchedAt": "2026-12-05T11:12:10.712Z",
       "body": null
     },
     {
@@ -83,7 +83,7 @@
     },
     {
       "origin": "https://www.bu.ac.bd",
-      "fetchedAt": "2026-12-04T06:06:04.763Z",
+      "fetchedAt": "2026-12-05T11:12:16.172Z",
       "body": "User-agent: *\r\nDisallow: \r\n"
     },
     {
@@ -183,12 +183,12 @@
     },
     {
       "origin": "https://www.sau.ac.bd",
-      "fetchedAt": "2026-12-04T06:06:51.153Z",
+      "fetchedAt": "2026-12-05T11:12:41.417Z",
       "body": null
     },
     {
       "origin": "https://www.hau.ac.bd",
-      "fetchedAt": "2026-12-04T06:06:58.052Z",
+      "fetchedAt": "2026-12-05T11:12:47.051Z",
       "body": "User-agent: *\nDisallow:\n"
     },
     {
