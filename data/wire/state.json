@@ -1,8 +1,8 @@
 {
   "version": 1,
   "intervalMinutes": 55,
-  "lastStartedAt": "2026-12-05T07:31:25.477Z",
-  "lastCompletedAt": "2026-12-05T07:32:04.043Z",
+  "lastStartedAt": "2026-12-05T17:05:56.852Z",
+  "lastCompletedAt": "2026-12-05T17:06:32.727Z",
   "lastStatus": "completed",
   "note": "Wire cycle finished. 1 new headline. 1 source failed. 5 sources were not opened because automated access is not authorised. News is not a circular."
 }
