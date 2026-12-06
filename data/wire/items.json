@@ -1,5 +1,23 @@
 [
   {
+    "id": "88b9e602e8f3a35d",
+    "headline": "স্কুলে ভর্তির আবেদন চলছে, লটারি ও পরীক্ষা যেভাবে হবে",
+    "summary": null,
+    "sourceId": "prothom-alo",
+    "sourceName": "Prothom Alo",
+    "sourceUrl": "https://www.prothomalo.com/education/admission/tra9xcfjxh",
+    "sourceCategory": "news",
+    "platform": "web",
+    "verification": "reported",
+    "publishedAt": "2026-12-06T02:29:20.000Z",
+    "discoveredAt": "2026-12-06T03:53:31.783Z",
+    "contentHash": "88b9e602e8f3a35db4f72aa34206913e309f4de328a9ca1a8fe596590943dac8",
+    "importance": "normal",
+    "origin": "crawled",
+    "classifier": "heuristic",
+    "aiModel": null
+  },
+  {
     "id": "895cdb186c9a3995",
     "headline": "Dhaka University IBA admission test for 2026-27 academic year held",
     "summary": "The vice-chancellor also urged parents not to put their children under any form of mental pressure over admission test results.",
