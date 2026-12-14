@@ -4,6 +4,7 @@ import type { CalendarEvent } from "@/lib/calendar";
 import { monthMatrix } from "@/lib/calendar";
 import { cn } from "@/lib/cn";
 import { formatDay, relativeDay, todayISO } from "@/lib/dates";
+import { SceneArt, sceneKeyFor, type SceneKey } from "@/components/board-scenes";
 
 type BoardFilter = "all" | "exam" | "end" | "mock" | "mine";
 
@@ -27,40 +28,38 @@ function labelFor(e: CalendarEvent, past: boolean): string {
   return "NOTE";
 }
 
-function styleFor(
-  e: CalendarEvent,
-  past: boolean,
-  night: boolean,
-): { bg: string; fg: string; border: string; small: boolean; accent: string } {
-  const k = boardKind(e.kind);
-  if (e.personal && !past)
-    return { bg: "#FFF0A8", fg: "#141210", border: "#141210", small: false, accent: "#FF5A4F" };
-  if (past)
-    return { bg: "var(--bc-pastbg)", fg: "var(--bc-pastfg)", border: "transparent", small: true, accent: "#8A8478" };
-  if (k === "mock" && e.kind === "coach-eng")
-    return { bg: "#CFE0F2", fg: "#0B2F57", border: "#14477F", small: true, accent: "#14477F" };
-  if (k === "mock")
-    return { bg: "#E5D8F2", fg: "#3D1E63", border: "#6A3FA0", small: true, accent: "#6A3FA0" };
-  if (k === "exam")
-    return {
-      bg: "#141210",
-      fg: "#FBF7EC",
-      border: night ? "#F3EDDF" : "#141210",
-      small: false,
-      accent: "#FF5A4F",
-    };
-  if (k === "end") return { bg: "#B50D0D", fg: "#FFFFFF", border: "#B50D0D", small: false, accent: "#FFB4A2" };
-  if (k === "admit") return { bg: "#F6D2A8", fg: "#3A1A00", border: "#B4530A", small: false, accent: "#B4530A" };
-  return { bg: "#FBF7EC", fg: "#141210", border: "#141210", small: false, accent: "#141210" };
+function displayName(e: CalendarEvent): string {
+  if (e.personal) return "YOU";
+  if (e.kind === "coach-eng") return "ENGG";
+  if (e.kind === "coach-varsity") return "VARSITY";
+  return (e.shortName || "DESK").toUpperCase();
 }
 
-function heroStyle(e: CalendarEvent): { bg: string; fg: string; border: string } {
-  if (e.personal) return { bg: "#FFF0A8", fg: "#141210", border: "#141210" };
+function unitText(e: CalendarEvent): string {
+  // Prefer short action fragment for card subtitle
+  const a = e.action || "";
+  if (a.length <= 22) return a;
+  return a.slice(0, 20) + "…";
+}
+
+/** Colors from the redesign mock */
+function cardStyle(e: CalendarEvent, past: boolean, night: boolean) {
   const k = boardKind(e.kind);
-  if (k === "exam") return { bg: "#141210", fg: "#FBF7EC", border: "#141210" };
-  if (k === "end") return { bg: "#B50D0D", fg: "#FFFFFF", border: "#B50D0D" };
-  if (k === "admit") return { bg: "#F6D2A8", fg: "#3A1A00", border: "#B4530A" };
-  return { bg: "#FBF7EC", fg: "#141210", border: "#141210" };
+  if (e.personal && !past)
+    return { bg: "#FFF0A8", fg: "#141210", border: "#141210", accent: "#FF5A4F", pill: false };
+  if (past)
+    return { bg: "var(--bc-pastbg)", fg: "var(--bc-pastfg)", border: "transparent", accent: "#8A8478", pill: true };
+  if (k === "mock" && e.kind === "coach-eng")
+    return { bg: "#CFE0F2", fg: "#0B2F57", border: "#14477F", accent: "#14477F", pill: true };
+  if (k === "mock")
+    return { bg: "#E5D8F2", fg: "#3D1E63", border: "#6A3FA0", accent: "#6A3FA0", pill: true };
+  if (k === "exam")
+    return { bg: "#141210", fg: "#FBF7EC", border: night ? "#F3EDDF" : "#141210", accent: "#FF5A4F", pill: false };
+  if (k === "end")
+    return { bg: "#B50D0D", fg: "#FFFFFF", border: "#B50D0D", accent: "#FFB4A2", pill: false };
+  if (k === "admit")
+    return { bg: "#F6D2A8", fg: "#3A1A00", border: "#B4530A", accent: "#B4530A", pill: false };
+  return { bg: "#FBF7EC", fg: "#141210", border: "#141210", accent: "#141210", pill: false };
 }
 
 export function BoardCalendar({
@@ -104,31 +103,20 @@ export function BoardCalendar({
   const hero = useMemo(() => {
     const upcoming = events
       .filter((e) => e.day >= today && boardKind(e.kind) !== "mock")
-      .sort((a, b) => {
-        if (a.day !== b.day) return a.day.localeCompare(b.day);
-        if (a.personal !== b.personal) return a.personal ? -1 : 1;
-        const rank = (e: CalendarEvent) => {
-          const k = boardKind(e.kind);
-          if (k === "exam") return 0;
-          if (k === "end") return 1;
-          if (k === "admit") return 2;
-          return 3;
-        };
-        return rank(a) - rank(b);
-      });
+      .sort((a, b) => a.day.localeCompare(b.day) || (a.personal === b.personal ? 0 : a.personal ? -1 : 1));
     const picks: CalendarEvent[] = [];
     const take = (pred: (e: CalendarEvent) => boolean) => {
       const hit = upcoming.find((e) => pred(e) && !picks.includes(e));
       if (hit) picks.push(hit);
     };
-    take((e) => e.personal);
     take((e) => boardKind(e.kind) === "exam");
     take((e) => boardKind(e.kind) === "end");
-    take((e) => boardKind(e.kind) === "admit");
+    take((e) => boardKind(e.kind) === "exam");
+    take((e) => boardKind(e.kind) === "admit" || e.personal);
     while (picks.length < 4) {
-      const next = upcoming.find((e) => !picks.includes(e));
-      if (!next) break;
-      picks.push(next);
+      const n = upcoming.find((e) => !picks.includes(e));
+      if (!n) break;
+      picks.push(n);
     }
     return picks.slice(0, 4);
   }, [events, today]);
@@ -151,7 +139,7 @@ export function BoardCalendar({
           type="search"
           className="bc-search"
           aria-label="Search calendar"
-          placeholder="Search: DU, BUET, Agri, personal…"
+          placeholder="Search: DU, BUET, Agri…"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
         />
@@ -163,9 +151,8 @@ export function BoardCalendar({
       {hero.length > 0 ? (
         <div className="bc-hero">
           {hero.map((e, i) => {
-            const st = heroStyle(e);
-            const rel = relativeDay(e.day);
-            const kicker = `${labelFor(e, false)} · ${formatDay(e.day).toUpperCase()}`;
+            const st = cardStyle(e, false, night);
+            const scene = sceneKeyFor(e.universityId, e.kind);
             return (
               <button
                 key={e.id}
@@ -174,16 +161,15 @@ export function BoardCalendar({
                 style={{ background: st.bg, color: st.fg, borderColor: st.border }}
                 onClick={() => onPickDay(e.day, e.id)}
               >
-                <div className="bc-hero-art" aria-hidden>
-                  <span className="bc-hero-dot" />
-                  {e.personal ? <span className="bc-hero-badge">YOURS</span> : null}
-                </div>
+                <SceneArt scene={scene} className="bc-hero-art" />
                 <div className="bc-hero-body">
-                  <p className="bc-hero-kicker">{kicker}</p>
-                  <p className="bc-hero-when">{rel}</p>
+                  <p className="bc-hero-kicker">
+                    {labelFor(e, false)} · {formatDay(e.day).toUpperCase()}
+                  </p>
+                  <p className="bc-hero-when">{relativeDay(e.day)}</p>
                   <p className="bc-hero-what">
-                    {e.shortName ? `${e.shortName} · ` : ""}
-                    {e.action}
+                    {displayName(e)}
+                    {e.action ? ` · ${e.action}` : ""}
                   </p>
                 </div>
               </button>
@@ -218,8 +204,16 @@ export function BoardCalendar({
             const items = filtered
               .filter((e) => e.day === day)
               .sort((a, b) => {
-                if (a.personal !== b.personal) return a.personal ? -1 : 1;
-                return 0;
+                // posters first, personal first, mocks last
+                const score = (e: CalendarEvent) => {
+                  if (e.personal) return 0;
+                  const k = boardKind(e.kind);
+                  if (k === "mock") return 3;
+                  if (k === "exam") return 1;
+                  if (k === "end") return 1;
+                  return 2;
+                };
+                return score(a) - score(b);
               });
             const isToday = day === today;
             const isSelected = selected === day;
@@ -243,22 +237,21 @@ export function BoardCalendar({
                   isSelected && "bc-day--sel",
                 )}
               >
-                <button
-                  type="button"
-                  className="bc-day-head"
-                  onClick={() => onPickDay(day, items[0]?.id ?? null)}
-                >
+                <button type="button" className="bc-day-head" onClick={() => onPickDay(day, items[0]?.id ?? null)}>
                   <span className="bc-day-num">
                     {Number(day.slice(8))}
                     {isToday ? <i>TODAY</i> : null}
                   </span>
                   {items.some((e) => e.personal) ? <span className="bc-day-mine">★</span> : null}
                 </button>
+
                 <div className="bc-day-stack">
-                  {items.slice(0, 5).map((e) => {
-                    const st = styleFor(e, past, night);
-                    const poster = !st.small;
+                  {items.slice(0, 4).map((e) => {
+                    const st = cardStyle(e, past, night);
+                    const scene = sceneKeyFor(e.universityId, e.kind);
                     const open = openId === e.id;
+                    const isPill = st.pill || past;
+
                     return (
                       <div
                         key={e.id}
@@ -273,44 +266,38 @@ export function BoardCalendar({
                       >
                         <button
                           type="button"
-                          className={cn(
-                            "bc-chip lift",
-                            poster ? "bc-chip--poster" : "bc-chip--small",
-                            past && "bc-chip--past",
-                            e.personal && "bc-chip--mine",
-                          )}
-                          style={{
-                            background: st.bg,
-                            color: st.fg,
-                            borderColor: st.border,
-                          }}
+                          className={cn("bc-card lift", isPill ? "bc-card--pill" : "bc-card--poster", e.personal && "bc-card--mine")}
+                          style={{ background: st.bg, color: st.fg, borderColor: st.border }}
                           onClick={() => onPickDay(day, e.id)}
                           onFocus={() => setOpenId(e.id)}
                           onBlur={() => setOpenId((id) => (id === e.id ? null : id))}
                         >
-                          {poster ? (
+                          {!isPill ? (
                             <>
-                              <span className="bc-chip-bar" style={{ background: st.accent }} />
-                              <span className="bc-chip-body">
-                                <span className="bc-chip-row">
-                                  <span className="bc-chip-name">{e.shortName ?? (e.personal ? "YOU" : "DESK")}</span>
-                                  {e.action ? <span className="bc-chip-unit">{e.action}</span> : null}
+                              <SceneArt scene={scene} className="bc-card-art" />
+                              <span className="bc-card-meta">
+                                <span className="bc-card-title">
+                                  <b>{displayName(e)}</b>
+                                  {unitText(e) ? <em>{unitText(e)}</em> : null}
                                 </span>
-                                <span className="bc-chip-label">{labelFor(e, past)}</span>
+                                <span className="bc-card-label">{labelFor(e, past)}</span>
                               </span>
                             </>
                           ) : (
-                            <span className="bc-chip-small-inner">
-                              <span className="bc-chip-name">{e.shortName ?? (e.personal ? "YOU" : "DESK")}</span>
-                              <span className="bc-chip-label">{labelFor(e, past)}</span>
+                            <span className="bc-pill-inner">
+                              <span className="bc-pill-gem" aria-hidden>
+                                ◆
+                              </span>
+                              <span className="bc-pill-name">{displayName(e)}</span>
+                              <span className="bc-pill-tag">{labelFor(e, past)}</span>
                             </span>
                           )}
                         </button>
+
                         {open ? (
                           <div className="bc-pop" role="tooltip" style={{ borderColor: st.accent }}>
                             <strong>
-                              {e.shortName ?? (e.personal ? "Personal" : "Desk")}
-                              {e.action ? ` · ${e.action}` : ""}
+                              {e.title || `${displayName(e)}${e.action ? " · " + e.action : ""}`}
                             </strong>
                             <span>
                               {labelFor(e, past)} · {formatDay(e.day)}
@@ -322,9 +309,6 @@ export function BoardCalendar({
                                 {line}
                               </span>
                             ))}
-                            {e.notes && !e.reqLines.includes(e.notes) ? (
-                              <span className="bc-pop-line">{e.notes.slice(0, 140)}</span>
-                            ) : null}
                             {e.circularId ? (
                               <Link
                                 to="/circulars/$id"
@@ -343,9 +327,9 @@ export function BoardCalendar({
                       </div>
                     );
                   })}
-                  {items.length > 5 ? (
-                    <button type="button" className="bc-more" onClick={() => onPickDay(day, items[5]?.id ?? null)}>
-                      +{items.length - 5} more
+                  {items.length > 4 ? (
+                    <button type="button" className="bc-more" onClick={() => onPickDay(day, items[4]?.id ?? null)}>
+                      +{items.length - 4}
                     </button>
                   ) : null}
                 </div>
