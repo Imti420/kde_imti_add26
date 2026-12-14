@@ -19,6 +19,7 @@ import { cn } from "@/lib/cn";
 import { formatDay, relativeDay, todayISO } from "@/lib/dates";
 import { usePersonal } from "@/lib/store";
 import { useT } from "@/lib/i18n";
+import { BoardCalendar } from "@/components/board-calendar";
 
 export const Route = createFileRoute("/calendar")({
   head: () => ({ meta: [{ title: "Calendar — ADMISSION//26" }] }),
@@ -219,80 +220,13 @@ function CalendarPage() {
 
       {/* MONTH VIEW — phone-first grid */}
       {view === "month" ? (
-        <div className="cal-month overflow-visible rounded-[1.1rem] border-[3px] border-ink bg-paper shadow-[5px_5px_0_0_var(--color-ink)]">
-          <div className="grid grid-cols-7 border-b-2 border-ink bg-panel">
-            {WEEKDAY_KEYS.map((key) => (
-              <p
-                key={key}
-                className="py-2 text-center font-mono text-[11px] font-semibold tracking-widest text-mute"
-              >
-                {t(`cal.wd.${key}`)}
-              </p>
-            ))}
-          </div>
-          <div className="grid grid-cols-7">
-            {monthDays.map((day) => {
-              const inMonth = day.startsWith(monthKey);
-              const items = events.filter((event) => event.day === day);
-              const isToday = day === today;
-              const isSelected = selected === day;
-              const count = items.length;
-              return (
-                <button
-                  key={day}
-                  type="button"
-                  onClick={() => pickDay(day, items[0]?.id ?? null)}
-                  className={cn(
-                    "cal-day relative flex min-h-[3.35rem] flex-col items-center justify-start gap-0.5 border-b border-r border-ink/15 p-1 pt-1.5 transition-colors active:bg-yellow/40 md:min-h-[109px] md:items-stretch md:p-1.5",
-                    !inMonth && "cal-day--out",
-                    day < today && inMonth && "cal-day--past",
-                    items.some((e) => e.kind === "closes") && inMonth && "cal-day--deadline",
-                    isSelected && "z-[1] cal-day--selected",
-                    isToday && "cal-day--today",
-                  )}
-                >
-                  <span
-                    className={cn(
-                      "inline-flex h-7 w-7 items-center justify-center rounded-full font-mono text-sm font-bold tabular-nums md:h-8 md:w-8 md:text-base",
-                      isToday && "bg-accent text-onaccent shadow-[2px_2px_0_0_var(--color-ink)]",
-                      isSelected && !isToday && "bg-ink text-paper",
-                    )}
-                  >
-                    {Number(day.slice(8))}
-                  </span>
-                  {/* Mobile: count badge */}
-                  {count > 0 ? (
-                    <span
-                      className={cn(
-                        "mt-0.5 flex h-4 min-w-4 items-center justify-center rounded-full px-1 font-mono text-[10px] font-bold leading-none md:hidden",
-                        items.some((e) => toneFor(e.kind) === "accent")
-                          ? "bg-accent text-onaccent"
-                          : items.some((e) => toneFor(e.kind) === "ink")
-                            ? "bg-ink text-paper"
-                            : items.some((e) => toneFor(e.kind) === "varsity")
-                              ? "bg-[var(--color-varsity)] text-[var(--color-onvarsity)]"
-                              : items.some((e) => toneFor(e.kind) === "eng")
-                                ? "bg-[var(--color-eng)] text-[var(--color-oneng)]"
-                                : "bg-signal text-onaccent",
-                      )}
-                    >
-                      {count}
-                    </span>
-                  ) : null}
-                  {/* Desktop: chips */}
-                  <span className="cal-day-chips mt-1 hidden w-full flex-col gap-[3px] md:flex">
-                    {items.slice(0, 4).map((event) => (
-                      <EventChip key={event.id} event={event} compact />
-                    ))}
-                    {count > 4 ? (
-                      <span className="font-mono text-[10px] font-bold text-mute">+{count - 4}</span>
-                    ) : null}
-                  </span>
-                </button>
-              );
-            })}
-          </div>
-        </div>
+        <BoardCalendar
+          events={events}
+          cursor={cursor}
+          today={today}
+          selected={selected}
+          onPickDay={pickDay}
+        />
       ) : null}
 
       {/* WEEK VIEW — horizontal snap on mobile */}

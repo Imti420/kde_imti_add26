@@ -1394,6 +1394,363 @@ article:has([class*="NUKE"]) {
   }
 }
 
+
+/* —— Board calendar (poster layout) —— */
+.bc {
+  --bc-page: #EFE9DA;
+  --bc-ink: #141210;
+  --bc-cell: #FBF7EC;
+  --bc-dim: #E9E3D3;
+  --bc-line: #CFC7B3;
+  --bc-muted: #5C574C;
+  --bc-today: #FFF0A8;
+  --bc-due: #FBE0D8;
+  --bc-pastbg: #DCD6C6;
+  --bc-pastfg: #4F4A41;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  color: var(--bc-ink);
+}
+.bc--night {
+  --bc-page: #121110;
+  --bc-ink: #F3EDDF;
+  --bc-cell: #1F1D1A;
+  --bc-dim: #181715;
+  --bc-line: #3A362F;
+  --bc-muted: #ADA695;
+  --bc-today: #4A4013;
+  --bc-due: #3A1C19;
+  --bc-pastbg: #34312B;
+  --bc-pastfg: #C2BBAA;
+  color: var(--bc-ink);
+}
+.bc .lift {
+  transition: transform 0.18s cubic-bezier(0.2, 0.9, 0.3, 1.4), box-shadow 0.18s ease;
+  box-shadow: 3px 4px 0 rgba(0, 0, 0, 0.22);
+}
+.bc .lift:hover,
+.bc .lift:focus-visible {
+  transform: translateY(-4px) rotate(-0.8deg);
+  box-shadow: 6px 9px 0 rgba(0, 0, 0, 0.2);
+}
+.bc-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+.bc-mark {
+  background: #141210;
+  color: #fbf7ec;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.45rem;
+  line-height: 1;
+  padding: 0.55rem 0.75rem;
+  border-radius: 12px;
+}
+.bc-mark span { color: #ff5a4f; }
+.bc-search {
+  flex: 1 1 220px;
+  min-width: 0;
+  height: 3rem;
+  border: 2px solid var(--bc-ink);
+  border-radius: 14px;
+  background: var(--bc-cell);
+  color: var(--bc-ink);
+  padding: 0 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+}
+.bc-btn {
+  height: 3rem;
+  padding: 0 1.1rem;
+  border: 2px solid var(--bc-ink);
+  border-radius: 14px;
+  background: var(--bc-cell);
+  color: var(--bc-ink);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+.bc-hero {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+.bc-hero-card {
+  flex: 1 1 200px;
+  min-height: 9.5rem;
+  border-radius: 20px;
+  border: 3px solid;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  cursor: pointer;
+}
+.bc-hero-card--wide { flex: 2 1 280px; }
+.bc-hero-art {
+  flex: 1;
+  min-height: 3.2rem;
+  background: color-mix(in srgb, currentColor 8%, transparent);
+  position: relative;
+}
+.bc-hero-dot {
+  position: absolute;
+  right: 12%;
+  top: 20%;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, currentColor 18%, transparent);
+}
+.bc-hero-body { padding: 0.75rem 0.9rem 0.95rem; }
+.bc-hero-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  opacity: 0.85;
+}
+.bc-hero-when {
+  margin-top: 0.25rem;
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 800;
+  line-height: 1;
+  text-transform: uppercase;
+}
+.bc-hero-what {
+  margin-top: 0.35rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.15;
+}
+.bc-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+.bc-filter {
+  height: 2.2rem;
+  padding: 0 0.85rem;
+  border: 2px solid var(--bc-ink);
+  border-radius: 999px;
+  background: var(--bc-cell);
+  color: var(--bc-ink);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+.bc-filter--on {
+  background: var(--bc-ink);
+  color: var(--bc-page);
+}
+.bc-month-label {
+  margin-left: auto;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.bc-grid-wrap {
+  border: 3px solid var(--bc-ink);
+  border-radius: 18px;
+  overflow: hidden;
+  background: var(--bc-cell);
+  box-shadow: 5px 5px 0 0 var(--bc-ink);
+}
+.bc-wd {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  border-bottom: 2px solid var(--bc-ink);
+  background: color-mix(in srgb, var(--bc-dim) 80%, var(--bc-cell));
+}
+.bc-wd p {
+  padding: 0.55rem 0.2rem;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--bc-muted);
+}
+.bc-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+}
+.bc-day {
+  min-height: 6.2rem;
+  padding: 0.4rem;
+  border-right: 1px solid var(--bc-line);
+  border-bottom: 1px solid var(--bc-line);
+  background: var(--bc-cell);
+  color: var(--bc-ink);
+  text-align: left;
+  vertical-align: top;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  cursor: pointer;
+}
+.bc-day:nth-child(7n) { border-right: 0; }
+.bc-day--out { opacity: 0.4; background: var(--bc-dim); }
+.bc-day--past { background: color-mix(in srgb, var(--bc-dim) 55%, var(--bc-cell)); }
+.bc-day--due { background: var(--bc-due); }
+.bc-day--today {
+  background: var(--bc-today);
+  box-shadow: inset 0 0 0 3px var(--bc-ink);
+}
+.bc-day--sel { box-shadow: inset 0 0 0 2px var(--bc-ink); }
+.bc-day-num {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.bc-day-num i {
+  font-style: normal;
+  font-size: 0.55rem;
+  letter-spacing: 0.12em;
+  padding: 0.1rem 0.35rem;
+  border-radius: 999px;
+  background: var(--bc-ink);
+  color: var(--bc-page);
+}
+.bc-day-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.22rem;
+  width: 100%;
+}
+.bc-chip {
+  position: relative;
+  border: 2px solid;
+  border-radius: 8px;
+  padding: 0.2rem 0.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.05rem;
+  min-width: 0;
+}
+.bc-chip--small {
+  min-height: 1.55rem;
+  justify-content: center;
+}
+.bc-chip--poster {
+  min-height: 3.6rem;
+  padding: 0.35rem 0.4rem;
+}
+.bc-chip--past { text-decoration: line-through; opacity: 0.85; }
+.bc-chip-label {
+  font-family: var(--font-mono);
+  font-size: 0.52rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  opacity: 0.9;
+}
+.bc-chip-name {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 800;
+  line-height: 1;
+  text-transform: uppercase;
+}
+.bc-chip--small .bc-chip-name { font-size: 0.78rem; }
+.bc-chip-action {
+  font-size: 0.68rem;
+  font-weight: 600;
+  line-height: 1.15;
+  opacity: 0.92;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.bc-more {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  font-weight: 700;
+  color: var(--bc-muted);
+}
+.bc-pop {
+  position: absolute;
+  z-index: 40;
+  left: 0;
+  top: calc(100% + 6px);
+  width: min(240px, 70vw);
+  padding: 0.65rem 0.75rem;
+  border: 2px solid var(--bc-ink);
+  border-radius: 12px;
+  background: #1a1815;
+  color: #f3eddf;
+  box-shadow: 5px 5px 0 rgba(0,0,0,0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  text-decoration: none;
+  text-align: left;
+}
+.bc-pop strong {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+.bc-pop-meta {
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.1em;
+  color: #ada695;
+}
+.bc-pop-line {
+  font-size: 0.72rem;
+  line-height: 1.25;
+  color: #e8e1d2;
+}
+.bc-pop-link {
+  margin-top: 0.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #ffb4a2;
+  text-decoration: none;
+}
+.bc-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem 1.1rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--bc-muted);
+}
+.bc-legend span { display: inline-flex; align-items: center; gap: 0.4rem; }
+.bc-legend i {
+  width: 1rem;
+  height: 1rem;
+  border-radius: 4px;
+  border: 2px solid transparent;
+  display: inline-block;
+}
+@media (max-width: 720px) {
+  .bc-day { min-height: 4.2rem; }
+  .bc-chip--poster { min-height: 2.6rem; }
+  .bc-hero-card { min-height: 7.5rem; }
+  .bc-chip-action { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bc .lift, .bc .lift:hover { transition: none; transform: none; }
+}
+
 /* —— Agent 05: uni mark + PDF reader —— */
 .uni-mark {
   box-shadow: 3px 3px 0 0 var(--color-ink);
