@@ -4,7 +4,7 @@ import type { CalendarEvent } from "@/lib/calendar";
 import { monthMatrix } from "@/lib/calendar";
 import { cn } from "@/lib/cn";
 import { formatDay, relativeDay, todayISO } from "@/lib/dates";
-import { SceneArt, sceneKeyFor, type SceneKey } from "@/components/board-scenes";
+import { SceneArt, sceneKeyFor } from "@/components/board-scenes";
 
 type BoardFilter = "all" | "exam" | "end" | "mock" | "mine";
 
