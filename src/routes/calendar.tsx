@@ -97,6 +97,12 @@ function CalendarPage() {
     setSelected(day);
     setActiveId(firstId ?? null);
     setSheetOpen(true);
+    // Bring personal / day panel into view under the board
+    if (typeof document !== "undefined") {
+      requestAnimationFrame(() => {
+        document.getElementById("cal-day-panel")?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      });
+    }
   };
 
   const download = () => {
@@ -338,10 +344,8 @@ function CalendarPage() {
 
       {/* Selected day panel — always visible, sheet-like on mobile */}
       <div
-        className={cn(
-          "cal-sheet mt-4 overflow-hidden rounded-[1.1rem] border-[3px] border-ink bg-paper shadow-[5px_5px_0_0_var(--color-ink)]",
-          !sheetOpen && view === "month" && "max-md:hidden",
-        )}
+        id="cal-day-panel"
+        className="cal-sheet mt-4 overflow-hidden rounded-[1.1rem] border-[3px] border-ink bg-paper shadow-[5px_5px_0_0_var(--color-ink)]"
       >
         <div className="flex items-center justify-between gap-2 border-b-2 border-ink bg-panel px-4 py-3">
           <div>
@@ -379,6 +383,7 @@ function CalendarPage() {
                     <span className="mt-1 block font-mono text-[10px] tracking-widest text-mute">
                       {event.confidenceLabel}
                       {event.time ? ` · ${event.time}` : ""}
+                      {event.personal ? <span className="event-personal-flag">PERSONAL</span> : null}
                     </span>
                   </button>
                   {active?.id === event.id ? <EventDetail event={event} /> : null}
@@ -389,8 +394,9 @@ function CalendarPage() {
         </div>
       </div>
 
-      {/* Personal event form */}
-      <div className="mt-5">
+      {/* Personal event form — always under the day panel */}
+      <div className="mt-5 rounded-[1.1rem] border-[3px] border-ink bg-panel p-4 shadow-[4px_4px_0_0_var(--color-ink)]">
+        <p className="mb-2 font-mono text-[10px] font-bold tracking-widest text-mute">PERSONAL DESK · LOCAL ONLY</p>
         <EventForm
           hydrated={hydrated}
           universities={[...byId.values()]}
