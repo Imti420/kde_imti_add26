@@ -12,7 +12,7 @@ export const watchItems: WatchItem[] = [
   {
     id: "medical-18dec",
     title: "Medical test · 18 Dec 10:00",
-    body: "Combined MBBS/BDS national test Friday 18 December 2026, 10:00–11:15. Admit-card window was 14–17 Dec on the DGME line — download before the gate closes.",
+    body: "Combined MBBS/BDS national test Friday 18 December 2026, 10:00–11:15 at 17 centres. Admit-card download OPEN TODAY through 17 Dec on dgme.teletalk.com.bd — colour print required; arrive by 09:30; no phones.",
     sourceLabel: "DGME circular desk · 14 Dec 2026",
     sourceUrl: "https://dgme.gov.bd/",
     published: "2026-12-14",
