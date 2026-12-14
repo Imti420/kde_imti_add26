@@ -152,14 +152,14 @@ export const seedCirculars: Circular[] = [
     universityId: "du",
     title: "University of Dhaka undergraduate admission 2026–27",
     summary:
-      "DU APPLICATIONS CLOSED (11–28 Nov 2026). Unit tests next: IBA 5 Dec · Science 12 Dec · Arts/Law/Social 19 Dec · Fine Arts 22 Dec · Business 26 Dec. Admit cards: IBA/Science from 2 Dec 15:00; Arts/Business/Fine Arts from 7 Dec 15:00 (desk report). About 6,125 seats.",
+      "DU APPLICATIONS CLOSED (11–28 Nov). IBA held 5 Dec (1st-phase result out · communication assessment 17 Dec). Science held 12 Dec. Still ahead: Arts/Law/Social 19 Dec 11:00 · Fine Arts 22 Dec 11:00 · Business 26 Dec 11:00. About 6,125 seats.",
     system: "own",
     publication: "notice",
     confidence: "notice",
     confidenceNote:
       "29 Nov desk: application window ended 28 Nov 23:59 after 3-day extension for HSC re-scrutiny eligibles. December test grid unchanged. Appellate Division stay (23 Nov) left the calendar intact.",
     sources: [STAR_DU, TBS_DU, DU_PORTAL, SEATS_COMP, STAR_CLASH],
-    updatedOn: "2026-11-29",
+    updatedOn: "2026-12-14",
     applicationOpens: "2026-11-11",
     opensAt: "12:00",
     applicationCloses: "2026-11-28",
@@ -634,14 +634,14 @@ export const seedCirculars: Circular[] = [
     universityId: "dghs",
     title: "MBBS and BDS admission test 2026–27",
     summary:
-      "DGME CIRCULAR LIVE: online applications open (from ~25 Nov) through 3 December 2026 23:59; fee ৳1,000 via Teletalk by 4 December 23:59. Combined MBBS/BDS test 18 December 2026, 10:00–11:15. Admit cards 14–17 December. One national paper for public and private medical/dental colleges.",
+      "DGME CIRCULAR LOCKED. Apps closed 3 Dec · fee closed 4 Dec. ADMIT CARDS DOWNLOAD 14–17 Dec (open now) on dgme.teletalk.com.bd. Combined MBBS/BDS test Friday 18 Dec 2026, 10:00–11:15 at 17 centres. One national paper for public and private medical/dental colleges.",
     system: "medical",
     publication: "circular",
     confidence: "notice",
     confidenceNote:
       "Circular published ~25 Nov 2026 (Daily Star 25 Nov; Dhaka Tribune 26 Nov). Apps to 3 Dec; fee to 4 Dec; test 18 Dec locked. BMDC national policy also published 24 Nov.",
     sources: [OBS_MED, BDNEWS_MED, SUN_MED, STAR_RETAKE, DAILYBD_MED],
-    updatedOn: "2026-11-29",
+    updatedOn: "2026-12-14",
     applicationOpens: "2026-11-25",
     opensAt: "18:30",
     applicationCloses: "2026-12-03",
@@ -662,10 +662,10 @@ export const seedCirculars: Circular[] = [
       },
     ],
     notes: [
-      "Originally targeted 4 Dec; slipped past HSC result delay and BCS written on 11 Dec.",
-      "HSC retake starts 1 Dec; results hoped end-December — retakers are largely locked out of this cycle unless ministry intervenes.",
-      "Formal circular still pending as of 9 Nov desk pass.",
-      "18 Dec medical line also appears on Engineering MT coaching routines; formal DGME circular still thin on this desk.",
+      "Circular published 25 Nov 2026. Apps closed 3 Dec; fee closed 4 Dec.",
+      "Admit cards download OPEN 14–17 Dec on dgme.teletalk.com.bd — print colour copy before Friday.",
+      "Test Friday 18 Dec 10:00–11:15 at 17 centres nationwide; arrive by 09:30; no phones/watches.",
+      "HSC retakers largely locked out this cycle unless ministry intervenes.",
     ],
   }),
 C({
