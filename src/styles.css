@@ -1486,54 +1486,75 @@ article:has([class*="NUKE"]) {
   font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase;
 }
 
-/* Soft month grid like the mock */
+/* Desktop month grid — classic contiguous calendar */
 .bc-grid-wrap {
-  border-radius: 18px;
+  border: 3px solid var(--bc-ink);
+  border-radius: 14px;
   overflow: visible;
-  background: transparent;
+  background: var(--bc-cell);
+  box-shadow: 5px 5px 0 0 var(--bc-ink);
   position: relative;
   z-index: 2;
 }
 .bc-wd {
-  display: grid; grid-template-columns: repeat(7, 1fr);
-  margin-bottom: 0.35rem;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  margin-bottom: 0;
+  border-bottom: 2px solid var(--bc-ink);
+  background: color-mix(in srgb, var(--bc-dim) 75%, var(--bc-cell));
 }
 .bc-wd p {
-  padding: 0.4rem 0.2rem; text-align: center;
-  font-family: var(--font-mono); font-size: 0.68rem; font-weight: 700;
-  letter-spacing: 0.12em; color: var(--bc-muted);
+  padding: 0.55rem 0.2rem;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--bc-muted);
+  border-right: 1px solid var(--bc-line);
 }
+.bc-wd p:last-child { border-right: 0; }
 .bc-grid {
   display: grid;
   grid-template-columns: repeat(7, 1fr);
-  gap: 8px;
+  gap: 0;
   overflow: visible;
 }
 .bc-day {
-  min-height: 9.5rem;
-  padding: 0.45rem;
-  border-radius: 16px;
-  border: 1px solid var(--bc-line);
+  min-height: 7.5rem;
+  padding: 0.35rem;
+  border-radius: 0;
+  border: 0;
+  border-right: 1px solid var(--bc-line);
+  border-bottom: 1px solid var(--bc-line);
   background: var(--bc-cell);
   color: var(--bc-ink);
   display: flex;
   flex-direction: column;
-  gap: 0.3rem;
+  gap: 0.22rem;
   position: relative;
   z-index: 1;
   overflow: visible;
 }
+.bc-day:nth-child(7n) { border-right: 0; }
 .bc-day:hover,
 .bc-day:focus-within { z-index: 40; }
-.bc-day--out { opacity: 0.35; background: var(--bc-dim); }
-.bc-day--past { background: color-mix(in srgb, var(--bc-dim) 70%, var(--bc-cell)); }
+.bc-day--out {
+  opacity: 0.42;
+  background: var(--bc-dim);
+}
+.bc-day--past {
+  background: color-mix(in srgb, var(--bc-dim) 55%, var(--bc-cell));
+}
 .bc-day--due { background: var(--bc-due); }
 .bc-day--today {
   background: var(--bc-today);
-  border: 3px solid var(--bc-ink);
-  box-shadow: none;
+  box-shadow: inset 0 0 0 3px var(--bc-ink);
 }
-.bc-day--sel { outline: 2px solid var(--bc-ink); outline-offset: 1px; }
+.bc-day--sel {
+  box-shadow: inset 0 0 0 2px var(--bc-ink);
+  background: color-mix(in srgb, var(--bc-today) 55%, var(--bc-cell));
+}
 .bc-day-head {
   display: flex; align-items: center; justify-content: space-between;
   background: transparent; border: 0; padding: 0; color: inherit; cursor: pointer; width: 100%;
@@ -1567,7 +1588,7 @@ article:has([class*="NUKE"]) {
   display: flex;
   flex-direction: column;
 }
-.bc-card--poster { min-height: 5.6rem; }
+.bc-card--poster { min-height: 0; }
 .bc-card--pill {
   min-height: 1.75rem;
   border-radius: 999px;
@@ -1575,7 +1596,7 @@ article:has([class*="NUKE"]) {
   align-items: center;
 }
 .bc-card-art {
-  height: 3.1rem;
+  height: 2.4rem;
   width: 100%;
   flex-shrink: 0;
 }
@@ -1670,6 +1691,10 @@ article:has([class*="NUKE"]) {
   display: flex;
   flex-direction: column;
   gap: 1.1rem;
+}
+@media (min-width: 768px) {
+  .bc-phone-list { display: none !important; }
+  .bc-grid-wrap { display: block !important; }
 }
 .bc-empty {
   font-family: var(--font-mono);
