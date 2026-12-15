@@ -317,7 +317,8 @@ export function BoardCalendar({
       </div>
 
       {/* Desktop / tablet month grid */}
-      <div className="bc-grid-wrap max-md:hidden">
+      <div className="bc-grid-scroll max-md:hidden">
+      <div className="bc-grid-wrap">
 
         <div className="bc-wd">
           {["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"].map((d) => (
@@ -463,6 +464,7 @@ export function BoardCalendar({
             );
           })}
         </div>
+      </div>
       </div>
 
       <div className="bc-legend" aria-label="Legend">
