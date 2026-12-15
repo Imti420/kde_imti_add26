@@ -97,12 +97,7 @@ function CalendarPage() {
     setSelected(day);
     setActiveId(firstId ?? null);
     setSheetOpen(true);
-    // Bring personal / day panel into view under the board
-    if (typeof document !== "undefined") {
-      requestAnimationFrame(() => {
-        document.getElementById("cal-day-panel")?.scrollIntoView({ behavior: "smooth", block: "nearest" });
-      });
-    }
+    // Do not auto-scroll — jarring on phone when tapping cards
   };
 
   const download = () => {
@@ -141,7 +136,7 @@ function CalendarPage() {
       />
 
       {/* Sticky mobile-first control dock */}
-      <div className="cal-dock sticky top-0 z-20 -mx-1 mb-3 border-[3px] border-ink bg-paper/95 px-2 py-2 shadow-[4px_4px_0_0_var(--color-ink)] backdrop-blur-md md:static md:mx-0 md:shadow-none md:backdrop-blur-none">
+      <div className="cal-dock relative z-10 -mx-1 mb-3 border-[3px] border-ink bg-paper px-2 py-2 shadow-[4px_4px_0_0_var(--color-ink)] md:mx-0">
         <div className="flex items-center gap-2">
           <button
             type="button"

@@ -121,6 +121,30 @@ export function BoardCalendar({
     return picks.slice(0, 4);
   }, [events, today]);
 
+  const phoneDays = useMemo(() => {
+    const map = new Map<string, CalendarEvent[]>();
+    for (const e of filtered) {
+      const list = map.get(e.day) ?? [];
+      list.push(e);
+      map.set(e.day, list);
+    }
+    return [...map.entries()]
+      .sort((a, b) => a[0].localeCompare(b[0]))
+      .map(([day, items]) => ({
+        day,
+        items: items.sort((a, b) => {
+          const score = (ev: CalendarEvent) => {
+            if (ev.personal) return 0;
+            const k = boardKind(ev.kind);
+            if (k === "mock") return 3;
+            if (k === "exam" || k === "end") return 1;
+            return 2;
+          };
+          return score(a) - score(b);
+        }),
+      }));
+  }, [filtered]);
+
   const filters: { id: BoardFilter; label: string }[] = [
     { id: "all", label: "ALL" },
     { id: "exam", label: "EXAMS" },
@@ -192,7 +216,109 @@ export function BoardCalendar({
         <p className="bc-month-label">{monthLabel}</p>
       </div>
 
-      <div className="bc-grid-wrap">
+      {/* Phone: full-width poster list so art stays readable */}
+      <div className="bc-phone-list md:hidden">
+        {phoneDays.length === 0 ? (
+          <p className="bc-empty">No events match this filter.</p>
+        ) : (
+          phoneDays.map(({ day, items }) => {
+            const past = day < today;
+            const isToday = day === today;
+            return (
+              <section
+                key={day}
+                className={cn("bc-phone-day", isToday && "bc-phone-day--today", past && "bc-phone-day--past")}
+              >
+                <header className="bc-phone-day-head">
+                  <div>
+                    <p className="bc-phone-day-rel">{isToday ? "TODAY" : relativeDay(day)}</p>
+                    <h3 className="bc-phone-day-date">{formatDay(day)}</h3>
+                  </div>
+                  <button type="button" className="bc-phone-day-open" onClick={() => onPickDay(day, items[0]?.id ?? null)}>
+                    DAY PANEL
+                  </button>
+                </header>
+                <div className="bc-phone-stack">
+                  {items.map((e) => {
+                    const st = cardStyle(e, past, night);
+                    const scene = sceneKeyFor(e.universityId, e.kind);
+                    const isPill = st.pill || (past && boardKind(e.kind) === "mock");
+                    const open = openId === e.id;
+                    return (
+                      <div key={e.id} className={cn("bc-chip-wrap", open && "bc-chip-wrap--open")}>
+                        <button
+                          type="button"
+                          className={cn(
+                            "bc-card lift",
+                            isPill ? "bc-card--pill" : "bc-card--poster bc-card--phone",
+                            e.personal && "bc-card--mine",
+                          )}
+                          style={{ background: st.bg, color: st.fg, borderColor: st.border }}
+                          onClick={() => {
+                            setOpenId((id) => (id === e.id ? null : e.id));
+                            onPickDay(day, e.id);
+                          }}
+                        >
+                          {!isPill ? (
+                            <>
+                              <SceneArt scene={scene} className="bc-card-art bc-card-art--phone" />
+                              <span className="bc-card-meta">
+                                <span className="bc-card-title">
+                                  <b>{displayName(e)}</b>
+                                  {unitText(e) ? <em>{unitText(e)}</em> : null}
+                                </span>
+                                <span className="bc-card-label">{labelFor(e, past)}</span>
+                                {e.time ? <span className="bc-card-time">{e.time}</span> : null}
+                              </span>
+                            </>
+                          ) : (
+                            <span className="bc-pill-inner">
+                              <span className="bc-pill-gem" aria-hidden>
+                                ◆
+                              </span>
+                              <span className="bc-pill-name">{displayName(e)}</span>
+                              <span className="bc-pill-tag">{labelFor(e, past)}</span>
+                            </span>
+                          )}
+                        </button>
+                        {open ? (
+                          <div className="bc-pop bc-pop--phone" role="dialog" style={{ borderColor: st.accent }}>
+                            <strong>{e.title || `${displayName(e)}${e.action ? " · " + e.action : ""}`}</strong>
+                            <span>
+                              {labelFor(e, past)} · {formatDay(e.day)}
+                              {e.time ? ` · ${e.time}` : ""}
+                            </span>
+                            <span className="bc-pop-meta">{e.confidenceLabel}</span>
+                            {e.reqLines.slice(0, 3).map((line) => (
+                              <span key={line} className="bc-pop-line">
+                                {line}
+                              </span>
+                            ))}
+                            {e.circularId ? (
+                              <Link
+                                to="/circulars/$id"
+                                params={{ id: e.circularId }}
+                                className="bc-pop-link"
+                                onClick={(ev) => ev.stopPropagation()}
+                              >
+                                OPEN CIRCULAR →
+                              </Link>
+                            ) : null}
+                          </div>
+                        ) : null}
+                      </div>
+                    );
+                  })}
+                </div>
+              </section>
+            );
+          })
+        )}
+      </div>
+
+      {/* Desktop / tablet month grid */}
+      <div className="bc-grid-wrap hidden md:block">
+
         <div className="bc-wd">
           {["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"].map((d) => (
             <p key={d}>{d}</p>

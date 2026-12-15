@@ -212,7 +212,7 @@ export function Shell({ children }: { children: ReactNode }) {
         </aside>
 
         <div className="min-w-0 pb-[calc(4.6rem+env(safe-area-inset-bottom))] md:pb-0">
-          <header className="sticky top-0 z-30 border-b-[3px] border-ink bg-paper/95 backdrop-blur-md">
+          <header className="relative z-30 border-b-[3px] border-ink bg-paper md:sticky md:top-0 md:bg-paper/95 md:backdrop-blur-md">
             <div className="flex items-center gap-1.5 px-2.5 py-2 md:hidden">
               {searchOpen ? (
                 <div className="relative min-w-0 flex-1">
